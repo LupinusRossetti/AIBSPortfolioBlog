@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 504,
+  "sfw:iris": 506,
   "sfw:fiona": 452,
-  "sfw:lupinus": 572,
+  "sfw:lupinus": 576,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -58,6 +58,19 @@
    "h": 1280
   },
   {
+   "id": "dc67b31a5e07",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の夜の台所でホットチョコにマシュマロを",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/iris/dc67b31a5e07.webp",
+   "thumb": "images/gallery-sns/sfw/iris/dc67b31a5e07_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "d99aec4a2466",
    "char": "lupinus",
    "nsfw": false,
@@ -67,6 +80,19 @@
    "date": "2026-11-29",
    "src": "images/gallery-sns/sfw/lupinus/d99aec4a2466.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/d99aec4a2466_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c6f8f7c73d12",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のボードゲームカフェの丸いテーブル。木のブロックを積んだ高いタワーから、アイリスが舌の先を少し出して人さし指で一本",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/lupinus/c6f8f7c73d12.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c6f8f7c73d12_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -97,6 +123,19 @@
    "h": 1280
   },
   {
+   "id": "48c6daf56a8a",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "青空の運動会。玉入れの籠を見上げて、両手いっぱいの紅白の玉を跳びながら投げ上げる。舞い上がる玉が逆光できらめき、赤いハチ",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/iris/48c6daf56a8a.webp",
+   "thumb": "images/gallery-sns/sfw/iris/48c6daf56a8a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "48233a343531",
    "char": "iris",
    "nsfw": false,
@@ -123,6 +162,19 @@
    "h": 1280
   },
   {
+   "id": "37a1b6b46d21",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のクリスマスのくつ下と5つの贈り",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/lupinus/37a1b6b46d21.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/37a1b6b46d21_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "2beac6f19031",
    "char": "fiona",
    "nsfw": false,
@@ -136,6 +188,19 @@
    "h": 1280
   },
   {
+   "id": "1e00c9b52981",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "ガラス工房の吹きガラス体験。長い竿の先でオレンジに光るガラス玉に、フィオナがほっぺをふくらませて息を吹きこみ、横のルピナ",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/lupinus/1e00c9b52981.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/1e00c9b52981_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "1ba544e4d8b0",
    "char": "iris",
    "nsfw": false,
@@ -145,6 +210,19 @@
    "date": "2026-11-29",
    "src": "images/gallery-sns/sfw/iris/1ba544e4d8b0.webp",
    "thumb": "images/gallery-sns/sfw/iris/1ba544e4d8b0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "178762bcd781",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "いい(11)ふく(29)の日の冬の朝の並木道。白いケーブル編みのニットセーターに、赤いタータンチェックの長いマフラーをく",
+   "date": "2026-11-29",
+   "src": "images/gallery-sns/sfw/lupinus/178762bcd781.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/178762bcd781_t.webp",
    "w": 720,
    "h": 1280
   },

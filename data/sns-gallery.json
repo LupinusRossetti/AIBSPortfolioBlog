@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:fiona": 457,
-  "sfw:lupinus": 579,
-  "sfw:iris": 509,
+  "sfw:lupinus": 581,
+  "sfw:fiona": 458,
+  "sfw:iris": 510,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "c4b276ed1e10",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#癖の解放",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/lupinus/c4b276ed1e10.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c4b276ed1e10_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "aa0e0ac92131",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#フィギュアスケート",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/lupinus/aa0e0ac92131.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/aa0e0ac92131_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "95497f67f031",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#フィギュアスケート 3",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/fiona/95497f67f031.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/95497f67f031_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "8758208ec67d",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#フィギュアスケート 2",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/iris/8758208ec67d.webp",
+   "thumb": "images/gallery-sns/sfw/iris/8758208ec67d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "bf4a4d07dc3b",
    "char": "fiona",

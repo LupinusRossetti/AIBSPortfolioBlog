@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:fiona": 454,
-  "sfw:lupinus": 578,
-  "sfw:iris": 507,
+  "sfw:fiona": 457,
+  "sfw:lupinus": 579,
+  "sfw:iris": 509,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "bf4a4d07dc3b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の夜のおそば屋さんで湯気の立つおそばに",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/fiona/bf4a4d07dc3b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/bf4a4d07dc3b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "b42d3a99bbb5",
    "char": "fiona",
@@ -55,6 +68,58 @@
    "src": "images/gallery-sns/sfw/lupinus/994edc352aa0.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/994edc352aa0_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9836541755c6",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の深夜の自室。部屋着にパーカーを羽織ったフィオナが、ヒーターの前にしゃがんで、ぬくもったふわふわのブランケットをぎゅっ",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/fiona/9836541755c6.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/9836541755c6_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8d2451d8f4a8",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "姉妹でゲーム対戦",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/lupinus/8d2451d8f4a8.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/8d2451d8f4a8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7720a01dde48",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の小さなガラス工房。作業机のバーナーの青い炎の前で、フィオナが細いガラス棒を炎にかざし、とろりと溶けた水色のガラス",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/fiona/7720a01dde48.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/7720a01dde48_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "54717d838c2f",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子を透きとおる飴細工にするプロンプ",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/iris/54717d838c2f.webp",
+   "thumb": "images/gallery-sns/sfw/iris/54717d838c2f_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
@@ -93,6 +158,19 @@
    "date": "2026-11-30",
    "src": "images/gallery-sns/sfw/fiona/392b2a7ca001.webp",
    "thumb": "images/gallery-sns/sfw/fiona/392b2a7ca001_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "058234d822ed",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "絵本の日にちなんで、開いた絵本と読み聞か",
+   "date": "2026-11-30",
+   "src": "images/gallery-sns/sfw/iris/058234d822ed.webp",
+   "thumb": "images/gallery-sns/sfw/iris/058234d822ed_t.webp",
    "w": 720,
    "h": 1280
   },

@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 517,
-  "sfw:fiona": 464,
-  "sfw:lupinus": 586,
+  "sfw:iris": 519,
+  "sfw:fiona": 465,
+  "sfw:lupinus": 588,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -71,6 +71,32 @@
    "h": 1280
   },
   {
+   "id": "e62ca15b7d20",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子だけで作った万華鏡をのぞいてみる",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/lupinus/e62ca15b7d20.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/e62ca15b7d20_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "d89d9ac13870",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝、一面に凍った山の湖の上。氷に開けた丸い穴の前の赤いテントの入り口で、アイリスが短い釣りざおをくいっと上げると",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/iris/d89d9ac13870.webp",
+   "thumb": "images/gallery-sns/sfw/iris/d89d9ac13870_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "c4b276ed1e10",
    "char": "lupinus",
    "nsfw": false,
@@ -80,6 +106,19 @@
    "date": "2026-12-01",
    "src": "images/gallery-sns/sfw/lupinus/c4b276ed1e10.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/c4b276ed1e10_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b26e9bd07245",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "映画の日のお昼。レトロな映画館のロビーの、赤いじゅうたんを敷いた金の手すりの階段の前で、フィオナが大きなポップコーンのカ",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/fiona/b26e9bd07245.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/b26e9bd07245_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -253,6 +292,19 @@
    "h": 1280
   },
   {
+   "id": "301dc1e2d0f9",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の屋外スケートリンク。電飾のアーチの下で、まん中のフィオナがおそるおそる氷に立ち、左右のルピナスとアイリスの腕にし",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/lupinus/301dc1e2d0f9.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/301dc1e2d0f9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "2653a57673f8",
    "char": "lupinus",
    "nsfw": false,
@@ -301,6 +353,19 @@
    "date": "2026-12-01",
    "src": "images/gallery-sns/sfw/iris/06831fc146ae.webp",
    "thumb": "images/gallery-sns/sfw/iris/06831fc146ae_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "041a8d89fdaf",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の午後の屋内プールの水球の試合。アイリスが水しぶきの中から腰まで飛び上がり、黄色いボールを片手で高くかかげて、ゴールへ",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/iris/041a8d89fdaf.webp",
+   "thumb": "images/gallery-sns/sfw/iris/041a8d89fdaf_t.webp",
    "w": 720,
    "h": 1280
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
   {
    "id": "ep196_20261128_0642",
@@ -162,12 +162,28 @@
    "thumb": "images/gallery-videos/20261110_gyoza.jpg"
   },
   {
+   "id": "20261109_yudetamago",
+   "video_id": "sW8DiJsc-0Q",
+   "url": "https://youtube.com/shorts/sW8DiJsc-0Q",
+   "title": "ゆで卵の殻 つるんとむきたいだけなのに",
+   "date": "2026-11-09",
+   "thumb": "images/gallery-videos/20261109_yudetamago.jpg"
+  },
+  {
    "id": "20261108_gesture",
    "video_id": "K2UrWLmvAcs",
    "url": "https://youtube.com/shorts/K2UrWLmvAcs",
    "title": "ジェスチャーゲーム 声を出さずに伝えるだけなのに",
    "date": "2026-11-08",
    "thumb": "images/gallery-videos/20261108_gesture.jpg"
+  },
+  {
+   "id": "20261106_kakurenbo",
+   "video_id": "WiJnNoEwzE4",
+   "url": "https://youtube.com/shorts/WiJnNoEwzE4",
+   "title": "かくれんぼ ぜったい見つからない場所なのに",
+   "date": "2026-11-06",
+   "thumb": "images/gallery-videos/20261106_kakurenbo.jpg"
   },
   {
    "id": "20261105_badminton",

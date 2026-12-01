@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:iris": 517,
-  "sfw:fiona": 463,
+  "sfw:fiona": 464,
   "sfw:lupinus": 586,
   "sfw:three": 14
  },
@@ -262,6 +262,19 @@
    "date": "2026-12-01",
    "src": "images/gallery-sns/sfw/lupinus/2653a57673f8.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/2653a57673f8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1706a2e03c51",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#癖の解放 3",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/fiona/1706a2e03c51.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/1706a2e03c51_t.webp",
    "w": 720,
    "h": 1280
   },

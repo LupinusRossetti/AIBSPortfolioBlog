@@ -25,7 +25,7 @@
  "counts": {
   "sfw:lupinus": 581,
   "sfw:fiona": 458,
-  "sfw:iris": 510,
+  "sfw:iris": 511,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -80,6 +80,19 @@
    "date": "2026-12-01",
    "src": "images/gallery-sns/sfw/iris/8758208ec67d.webp",
    "thumb": "images/gallery-sns/sfw/iris/8758208ec67d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "784abaccc1cf",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#癖の解放 2",
+   "date": "2026-12-01",
+   "src": "images/gallery-sns/sfw/iris/784abaccc1cf.webp",
+   "thumb": "images/gallery-sns/sfw/iris/784abaccc1cf_t.webp",
    "w": 720,
    "h": 1280
   },

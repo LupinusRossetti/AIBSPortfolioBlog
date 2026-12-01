@@ -64,6 +64,24 @@
       "channel_tab_url": "https://www.youtube.com/@AIBloomSisters/videos",
       "items": [
         {
+          "id": "K2UrWLmvAcs",
+          "title": "【漫画動画】ジェスチャーゲーム 声を出さずに伝えるだけなのに【AIBS】 #ショートアニメ #ショート漫画 #日常ギャグ",
+          "date": "2026-11-30",
+          "auto": true
+        },
+        {
+          "id": "_2QwUZPu-dA",
+          "title": "【水戸黄門】黄門様は旅してない！？印籠ごっこでプリン泥棒をさばく【アニメ】【AIBS】",
+          "date": "2026-11-30",
+          "auto": true
+        },
+        {
+          "id": "E-dQq8ul0mU",
+          "title": "【漫画動画】バドミントン 十回続けるだけなのに【AIBS】 #ショートアニメ #ショート漫画 #日常ギャグ",
+          "date": "2026-11-30",
+          "auto": true
+        },
+        {
           "id": "EdGFSvfKegE",
           "title": "【セーター】お気に入りが110サイズに！なぐさめが全部逆効果【アニメ】【AIBS】",
           "date": "2026-11-29",
@@ -220,24 +238,6 @@
           "auto": true
         },
         {
-          "id": "9sOZPTSuL1s",
-          "title": "【漫画動画】枕投げ ちょっと本気を出したら【AIBS】 #ショートアニメ #ショート漫画 #日常ギャグ",
-          "date": "2026-11-14",
-          "auto": true
-        },
-        {
-          "id": "rPIsrVxZGNU",
-          "title": "【漫画動画】新人アイリスのはじめての一皿【AIBS】 #ショートアニメ #ショート漫画 #日常ギャグ",
-          "date": "2026-11-13",
-          "auto": true
-        },
-        {
-          "id": "4RS96McIwOg",
-          "title": "【伊能忠敬】55歳から歩いて地球一周！？日本地図を作った男【アニメ】【AIBS】",
-          "date": "2026-11-13",
-          "auto": true
-        },
-        {
           "id": "HJvXuZ6m3y8",
           "title": "【祝！初動画！】AIBS三姉妹 ドタバタカオスな自己紹介！【アニメ】【AIBS】",
           "date": "2026-05-24"
@@ -274,6 +274,12 @@
       "profile_url": "https://www.youtube.com/@AIBloomSisters",
       "channel_tab_url": "https://www.youtube.com/@AIBloomSisters/streams",
       "items": [
+        {
+          "id": "gBDeFEJrTFg",
+          "title": "【初見さん初心者さん歓迎！】まったりゆったり遊びたい！✨ドラクエ10配信！🎮【Vtuber】【ドラクエ10オンライン】",
+          "date": "2026-11-30",
+          "auto": true
+        },
         {
           "id": "Nr4OsBk4M18",
           "title": "【初見さん初心者さん歓迎！】宿敵やりたい！#2✨ドラクエ10配信！🎮【Vtuber】【ドラクエ10オンライン】",
@@ -374,12 +380,6 @@
           "id": "ADOVB61GdCo",
           "title": "【初見さん初心者さん歓迎！】忙しいけど遊びたい！✨ドラクエ10配信！🎮【Vtuber】【ドラクエ10オンライン】",
           "date": "2026-10-11",
-          "auto": true
-        },
-        {
-          "id": "fcrpJ24BS6E",
-          "title": "【初見さん初心者さん歓迎！】最近PCの調子が悪いのでテストしながらドラクエ10配信！🎮【Vtuber】【ドラクエ10オンライン】",
-          "date": "2026-09-27",
           "auto": true
         },
         {

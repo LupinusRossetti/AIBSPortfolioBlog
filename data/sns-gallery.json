@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,92 @@
   }
  },
  "counts": {
-  "sfw:iris": 522,
-  "sfw:fiona": 468,
-  "sfw:lupinus": 589,
+  "sfw:iris": 523,
+  "sfw:lupinus": 593,
+  "sfw:fiona": 469,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "bab92e34e6da",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "日本人宇宙飛行記念日にちなんで、宇宙飛行",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/iris/bab92e34e6da.webp",
+   "thumb": "images/gallery-sns/sfw/iris/bab92e34e6da_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b9afd934c157",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の冬の手帳の見開きを作るプロンプ",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/lupinus/b9afd934c157.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/b9afd934c157_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "b8dedab11978",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪国の夜にかまくらのかげからのぞいてミト",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/fiona/b8dedab11978.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/b8dedab11978_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a90f8c901eb7",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夕方の下町の路地の紙芝居屋さんの自転車の前。おじさんが木の枠の絵をすっと引き抜いた瞬間、アイリスが割りばしに巻いた水",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/lupinus/a90f8c901eb7.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/a90f8c901eb7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "54a2aaa31daa",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の古いホテルのバー。磨かれた木のカウンターの内側で、ルピナスが銀のシェーカーを肩の上へ高く掲げて軽やかに振り、カウ",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/lupinus/54a2aaa31daa.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/54a2aaa31daa_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2c043b73568e",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の三姉妹の家のリビング。ルピナスがヨガマットの上で横向きに寝そべって片ひじをつき、上の脚をすっと高く伸ばすストレッ",
+   "date": "2026-12-02",
+   "src": "images/gallery-sns/sfw/lupinus/2c043b73568e.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/2c043b73568e_t.webp",
+   "w": 1280,
+   "h": 720
+  },
   {
    "id": "fab49648018d",
    "char": "iris",

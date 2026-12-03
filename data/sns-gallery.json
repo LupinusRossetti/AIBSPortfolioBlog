@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 601,
-  "sfw:fiona": 477,
-  "sfw:iris": 527,
+  "sfw:fiona": 480,
+  "sfw:lupinus": 604,
+  "sfw:iris": 530,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "c5fc5f41c91d",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#◯◯屋ちちぷい支店 3",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/c5fc5f41c91d.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/c5fc5f41c91d_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "c4a7b0b55740",
    "char": "lupinus",
@@ -55,6 +68,19 @@
    "src": "images/gallery-sns/sfw/fiona/ba654695e0fe.webp",
    "thumb": "images/gallery-sns/sfw/fiona/ba654695e0fe_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b6ba84290d08",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#◯◯屋ちちぷい支店",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/b6ba84290d08.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/b6ba84290d08_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -84,6 +110,19 @@
    "h": 1280
   },
   {
+   "id": "81a483f9d9c3",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷいの楽しみ方",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/81a483f9d9c3.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/81a483f9d9c3_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
    "id": "800704cc1e36",
    "char": "fiona",
    "nsfw": false,
@@ -97,6 +136,19 @@
    "h": 1280
   },
   {
+   "id": "738fa87d67da",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#巨乳 3",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/738fa87d67da.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/738fa87d67da_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "65a7fc7b3c51",
    "char": "fiona",
    "nsfw": false,
@@ -106,6 +158,45 @@
    "date": "2026-12-03",
    "src": "images/gallery-sns/sfw/fiona/65a7fc7b3c51.webp",
    "thumb": "images/gallery-sns/sfw/fiona/65a7fc7b3c51_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "61be87dd5675",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#巨乳 2",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/iris/61be87dd5675.webp",
+   "thumb": "images/gallery-sns/sfw/iris/61be87dd5675_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "5e68eba5cf67",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#◯◯屋ちちぷい支店 2",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/iris/5e68eba5cf67.webp",
+   "thumb": "images/gallery-sns/sfw/iris/5e68eba5cf67_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "542c63f47e58",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#コスモ2起床",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/542c63f47e58.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/542c63f47e58_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -136,6 +227,19 @@
    "h": 1280
   },
   {
+   "id": "1d8244370a9e",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷいの楽しみ方 3",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/1d8244370a9e.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/1d8244370a9e_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "1b19a9e8bd29",
    "char": "lupinus",
    "nsfw": false,
@@ -158,6 +262,19 @@
    "date": "2026-12-03",
    "src": "images/gallery-sns/sfw/lupinus/08ab511956bb.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/08ab511956bb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "029824aa62c8",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷいの楽しみ方 2",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/iris/029824aa62c8.webp",
+   "thumb": "images/gallery-sns/sfw/iris/029824aa62c8_t.webp",
    "w": 720,
    "h": 1280
   },

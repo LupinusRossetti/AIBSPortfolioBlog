@@ -23,14 +23,40 @@
   }
  },
  "counts": {
-  "sfw:iris": 526,
-  "sfw:fiona": 475,
-  "sfw:lupinus": 598,
+  "sfw:lupinus": 601,
+  "sfw:fiona": 477,
+  "sfw:iris": 527,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "c4a7b0b55740",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 銭湯の湯上がりに腰に手をあてて瓶の牛乳を",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/c4a7b0b55740.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c4a7b0b55740_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "ba654695e0fe",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "深夜のラジオ局の小さなブース。紺のジャケットのフィオナがヘッドホンをつけてマイクに顔を寄せ、届いたお便りを読み終えて、オ",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/ba654695e0fe.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/ba654695e0fe_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "87379c5b1078",
    "char": "iris",
@@ -42,6 +68,19 @@
    "src": "images/gallery-sns/sfw/iris/87379c5b1078.webp",
    "thumb": "images/gallery-sns/sfw/iris/87379c5b1078_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "8486874fce22",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "カレンダーの日のお昼。冬晴れの三姉妹の家の居間で、ルピナスが赤いリボンを結んだ新しい年のカレンダーを胸にぎゅっと抱え、壁",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/8486874fce22.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/8486874fce22_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -58,6 +97,19 @@
    "h": 1280
   },
   {
+   "id": "65a7fc7b3c51",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の森の小さな診療所。フィオナが朝いちばんに窓辺の薬棚のガラス瓶を背の順に並べ替えていて、いちばん上の段へ最後の一本",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/65a7fc7b3c51.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/65a7fc7b3c51_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "3abc4ce0e735",
    "char": "fiona",
    "nsfw": false,
@@ -68,6 +120,32 @@
    "src": "images/gallery-sns/sfw/fiona/3abc4ce0e735.webp",
    "thumb": "images/gallery-sns/sfw/fiona/3abc4ce0e735_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "2d4fdb1a9aad",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の柄の手ぬぐいを作るプロンプト（",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/iris/2d4fdb1a9aad.webp",
+   "thumb": "images/gallery-sns/sfw/iris/2d4fdb1a9aad_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "1b19a9e8bd29",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜のクリスマスマーケット。木の屋台の灯りの前で、アイリスがマシュマロを山もりにしたホットチョコのカップを高くかかげて",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/1b19a9e8bd29.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/1b19a9e8bd29_t.webp",
+   "w": 720,
    "h": 1280
   },
   {

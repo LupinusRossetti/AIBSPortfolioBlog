@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:iris": 525,
-  "sfw:lupinus": 597,
-  "sfw:fiona": 473,
+  "sfw:iris": 526,
+  "sfw:fiona": 475,
+  "sfw:lupinus": 598,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "87379c5b1078",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#コスモ2起床 2",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/iris/87379c5b1078.webp",
+   "thumb": "images/gallery-sns/sfw/iris/87379c5b1078_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "800704cc1e36",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#コスモ2起床 3",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/800704cc1e36.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/800704cc1e36_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "3abc4ce0e735",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#抹茶 3",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/fiona/3abc4ce0e735.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/3abc4ce0e735_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "08ab511956bb",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#抹茶",
+   "date": "2026-12-03",
+   "src": "images/gallery-sns/sfw/lupinus/08ab511956bb.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/08ab511956bb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "bab92e34e6da",
    "char": "iris",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,131 @@
   }
  },
  "counts": {
-  "sfw:fiona": 480,
-  "sfw:lupinus": 604,
-  "sfw:iris": 530,
+  "sfw:lupinus": 607,
+  "sfw:iris": 533,
+  "sfw:fiona": 483,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "f31937a7e7be",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/lupinus/f31937a7e7be.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/f31937a7e7be_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b36bc4c936d0",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技 2",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/b36bc4c936d0.webp",
+   "thumb": "images/gallery-sns/sfw/iris/b36bc4c936d0_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "a78ff624e285",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ポスター 3",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/fiona/a78ff624e285.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/a78ff624e285_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a323103a2c40",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/lupinus/a323103a2c40.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/a323103a2c40_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "97b12a5bbda0",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ポスター 2",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/97b12a5bbda0.webp",
+   "thumb": "images/gallery-sns/sfw/iris/97b12a5bbda0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7fa515c5c0fd",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ポスター",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/lupinus/7fa515c5c0fd.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/7fa515c5c0fd_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "271135c5a4ed",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県 2",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/271135c5a4ed.webp",
+   "thumb": "images/gallery-sns/sfw/iris/271135c5a4ed_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "133ef9f4affc",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県 3",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/fiona/133ef9f4affc.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/133ef9f4affc_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "02adf668b857",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技 3",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/fiona/02adf668b857.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/02adf668b857_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "c5fc5f41c91d",
    "char": "fiona",

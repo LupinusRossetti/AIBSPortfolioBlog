@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,79 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 608,
-  "sfw:iris": 533,
-  "sfw:fiona": 483,
+  "sfw:lupinus": 612,
+  "sfw:iris": 538,
+  "sfw:fiona": 485,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "f4875a6fb219",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の瀬の昼の三姉妹の家の居間。大掃除の日、アイリスが脚立のてっぺんで背のびして天井の照明のほこりをはたきでぱたぱた払い、",
+   "date": "2026-12-05",
+   "src": "images/gallery-sns/sfw/lupinus/f4875a6fb219.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/f4875a6fb219_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c1dac81060c4",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "朝の台所で、おたまを片手にお鍋をのぞきこんだルピナスが、ふわっと立ちのぼる湯気に前髪を持ち上げられて、片目をつむって小さ",
+   "date": "2026-12-05",
+   "src": "images/gallery-sns/sfw/lupinus/c1dac81060c4.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c1dac81060c4_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "99ee6fd95d63",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "師走の足早な街角にちなんで。年の瀬の夜の駅前の商店街、年末の買い出しの紙袋を片手に下げたアイリスが、赤いチェックのマフラ",
+   "date": "2026-12-05",
+   "src": "images/gallery-sns/sfw/iris/99ee6fd95d63.webp",
+   "thumb": "images/gallery-sns/sfw/iris/99ee6fd95d63_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "86c823e268a4",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "夜のプラネタリウム。いちばん後ろの寝そべれる丸いシートにあおむけになったルピナスが、ドームいっぱいの星空を見上げて、流れ",
+   "date": "2026-12-05",
+   "src": "images/gallery-sns/sfw/lupinus/86c823e268a4.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/86c823e268a4_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "4b70ddb73dc2",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の夕方の公園でブランコに座り両足を夕焼",
+   "date": "2026-12-05",
+   "src": "images/gallery-sns/sfw/fiona/4b70ddb73dc2.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/4b70ddb73dc2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f31937a7e7be",
    "char": "lupinus",
@@ -42,6 +107,58 @@
    "src": "images/gallery-sns/sfw/lupinus/f31937a7e7be.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/f31937a7e7be_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "ec5385a4cd3a",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のこけしを作るプロンプト（GPT",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/ec5385a4cd3a.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ec5385a4cd3a_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "e4416a3a5ac7",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 凍った池のほとりにしゃがんで氷のかけらを",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/e4416a3a5ac7.webp",
+   "thumb": "images/gallery-sns/sfw/iris/e4416a3a5ac7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c50abc83b2e7",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のボウリング場。アイリスが投げたボールがゆっくりゆっくり転がって、最後の一本だけがぐらぐら揺れているのを、アイリス",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/lupinus/c50abc83b2e7.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c50abc83b2e7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "bbab95be2445",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロポーズの日のお昼。冬晴れの公園の噴水の前で、フィオナが片ひざをついて、ふたを開けた小さな指輪の箱をこちらへ差し出し、",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/fiona/bbab95be2445.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/bbab95be2445_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -69,6 +186,19 @@
    "thumb": "images/gallery-sns/sfw/fiona/a78ff624e285_t.webp",
    "w": 720,
    "h": 1280
+  },
+  {
+   "id": "a5f28539961a",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝のベッド。鳴りつづける目覚まし時計へ手を伸ばしたまま、星柄の黄色いパジャマのアイリスが、ふとんから半分はみ出して横",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/a5f28539961a.webp",
+   "thumb": "images/gallery-sns/sfw/iris/a5f28539961a_t.webp",
+   "w": 1280,
+   "h": 720
   },
   {
    "id": "a323103a2c40",
@@ -120,6 +250,19 @@
    "src": "images/gallery-sns/sfw/iris/271135c5a4ed.webp",
    "thumb": "images/gallery-sns/sfw/iris/271135c5a4ed_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "230c520c1381",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の体育館の卓球台。稲妻柄の赤いユニフォームのアイリスが、台の向こうから飛んでくる白い球へ大きく踏みこんで、ラケット",
+   "date": "2026-12-04",
+   "src": "images/gallery-sns/sfw/iris/230c520c1381.webp",
+   "thumb": "images/gallery-sns/sfw/iris/230c520c1381_t.webp",
+   "w": 720,
    "h": 1280
   },
   {

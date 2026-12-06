@@ -64,6 +64,12 @@
       "channel_tab_url": "https://www.youtube.com/@AIBloomSisters/videos",
       "items": [
         {
+          "id": "phI0kjAiDkw",
+          "title": "【郵便局】読めない年賀状【アニメ】【AIBS】",
+          "date": "2026-12-05",
+          "auto": true
+        },
+        {
           "id": "VdXumNiJVl8",
           "title": "【おでん】寝落ちで決着！味しみ対決【アニメ】【AIBS】",
           "date": "2026-12-04",
@@ -232,12 +238,6 @@
           "auto": true
         },
         {
-          "id": "D5aH3f2st5s",
-          "title": "【漫画動画】早口言葉 3回続けて言えたら勝ち！【AIBS】 #ショートアニメ #ショート漫画 #日常ギャグ",
-          "date": "2026-11-18",
-          "auto": true
-        },
-        {
           "id": "HJvXuZ6m3y8",
           "title": "【祝！初動画！】AIBS三姉妹 ドタバタカオスな自己紹介！【アニメ】【AIBS】",
           "date": "2026-05-24"
@@ -274,6 +274,18 @@
       "profile_url": "https://www.youtube.com/@AIBloomSisters",
       "channel_tab_url": "https://www.youtube.com/@AIBloomSisters/streams",
       "items": [
+        {
+          "id": "n-nNUWM5Evo",
+          "title": "【初見さん歓迎！】新米モンスターマスター🔰戦闘はGランクモンスターのみ縛り⛓️ドラクエモンスターズ4配信！🎮【Vtuber】【DQM4】",
+          "date": "2026-12-05",
+          "auto": true
+        },
+        {
+          "id": "-Fjp2GZDkf0",
+          "title": "【初見さん歓迎！】#2 新米モンスターマスター🔰ドラクエモンスターズ4配信！🎮【Vtuber】【DQM4】",
+          "date": "2026-12-05",
+          "auto": true
+        },
         {
           "id": "AjIdSkqeJ_g",
           "title": "【初見さん歓迎！】新米モンスターマスター🔰ドラクエモンスターズ4配信！🎮【Vtuber】【DQM4】",
@@ -368,18 +380,6 @@
           "id": "y9JVxiwhcbU",
           "title": "【初見さん初心者さん歓迎！】バージョンアップ後の作業雑談！ドラクエ10配信！🎮【Vtuber】【ドラクエ10オンライン】",
           "date": "2026-10-18",
-          "auto": true
-        },
-        {
-          "id": "BgF95GPn7E4",
-          "title": "【初見/初心者大歓迎！】🌟久々に遊んでみる！⚔🕹️GBVSR配信！🎮【Vtuber】【GBVSR】",
-          "date": "2026-10-17",
-          "auto": true
-        },
-        {
-          "id": "eAcWpBQFMVM",
-          "title": "【初見さん初心者さん歓迎！】ドラクエ10でテスト配信！🎮【Vtuber】【ドラクエ10オンライン】",
-          "date": "2026-10-17",
           "auto": true
         },
         {

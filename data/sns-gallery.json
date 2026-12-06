@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,53 @@
   }
  },
  "counts": {
+  "sfw:iris": 541,
+  "sfw:fiona": 486,
   "sfw:lupinus": 614,
-  "sfw:iris": 539,
-  "sfw:fiona": 485,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "48107722ef4b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#露天風呂 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/48107722ef4b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/48107722ef4b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3ab4aaf6319d",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#露天風呂 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/3ab4aaf6319d.webp",
+   "thumb": "images/gallery-sns/sfw/iris/3ab4aaf6319d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0efd3b820ba8",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#露天風呂 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/0efd3b820ba8.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/0efd3b820ba8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f4875a6fb219",
    "char": "lupinus",

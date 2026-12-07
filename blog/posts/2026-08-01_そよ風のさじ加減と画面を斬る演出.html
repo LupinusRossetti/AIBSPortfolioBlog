@@ -9,7 +9,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">……全部お蔵入りになりました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">えっ一日！？一日しか生きてないんだけど！？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">ふふ、でもアイリスちゃん、そのおかげで「これは違う」とはっきり分かったんですよ。今日はそこから、まったく別の路線に切り替えたお話です。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🍃 舞う部品を全部やめて、絵そのものをそよがせる</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_1.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🍃 舞う部品を全部やめて、絵そのものをそよがせる</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_1.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信の待機画面に載せる背景演出を作っています。これまでは「羽根が舞い落ちる」「花びらが降る」「ハートが浮かぶ」といった、小さな部品を画面に飛ばすタイプの演出でした。ところが実際に動かしてみると、どうしても紙吹雪にしか見えない。理由ははっきりしていて、部品が固い板のまま移動して回転しているだけで、羽根らしい柔らかい変形をしていないからです。</p>
 <p>そこで方針を180度変えました。<strong>部品を飛ばすのをやめて、背景イラストそのものを風でそよがせる</strong>方向へ。つまり画面に何かを足すのではなく、もともとそこにある百合や葉っぱやレースを、絵の中で揺らす。足し算の演出から、絵を生かす演出への転換です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">作ってはみたものの、羽根が舞ってもぜんぜん綺麗に見えなかったのよね。かたい板がくるくる回ってるだけで。</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：スプライト（剛体）を移動・回転させるパーティクル演出は、柔らかい素材の表現に向かない。変形しない物体は何を飛ばしても紙吹雪に見える。完成度の高い1枚絵がある場合は、パーティクルを足すより地の絵をワープ（変形）させるほうが品質が出やすい。あわせて、色変化を矩形単位の一括処理でやると境界が見えるので、時間方向の補間で徐々に移すこと。</li>
 <li><strong>ひとことまとめ</strong>：足すより、あるものを動かす。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🌿 そよ風のさじ加減、往復何十回</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_2.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🌿 そよ風のさじ加減、往復何十回</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_2.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>方針が決まってからが本番でした。絵を揺らすといっても、速すぎれば酔うし、遅すぎれば動いているのに気づかれない。目指したのは「じっと見ていないと分からないけれど、そよ風で少し揺れているのは感じる」という、ものすごく狭い正解の帯です。</p>
 <p>実装は、あらかじめ変形させた絵を40枚あまり用意しておいて、それを滑らかに重ねながら再生する方式。この方式は綺麗に動く代わりに、切り替えが雑だと「揺れている」ではなく「絵が差し替わっている」ように見えてしまいます。そこからは、実物を見てはダメ出し、直してまた見せる、の繰り返しでした。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、一回目。揺らしてみました。どう？</div></div></div>
@@ -64,7 +64,7 @@
 <li><strong>技術メモ</strong>：Canvas 2Dで1920×1080・60fpsの背景を揺らす場合、毎フレーム変形を計算するより、事前に焼いた変形フレーム（今回は40枚あまり）をクロスフェードで再生するほうが安定する。位相は等速の正弦波ではなく、複数周期の重ね合わせ＋強弱（1/fゆらぎ的なgust構造）にすると、認知されやすく、かつうるさくない。素材ごとに振幅を分離すること（葉&gt;フリル&gt;花&gt;つぼみ&gt;宝石=0）。茎と花は別レイヤーで動かすと接合部が破綻するので、1本の連続体として扱い、先端ほど振幅が大きい勾配をかける。ループは終端と始端の位相・振幅を一致させて継ぎ目を消す。</li>
 <li><strong>ひとことまとめ</strong>：揺れは「速さ」より「不均一さ」と「勾配」。</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_3.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_3.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は反省点が多い日でした。ひとつは、切り替え演出の仕様をはっきり確認しないまま、こちらの想定で作ってしまったこと。「演出が通り過ぎたところから新しい画面が出る」のが正解なのに、演出が始まった瞬間にもう切り替わっている作りにしてしまい、やり直しになりました。</p>
 <p>もうひとつは、以前に候補から外したはずのモチーフをまた提案してしまったこと。そして、斬られた画面が落ちていく演出で、テーマの絵が上下逆さまのまま落ちていたこと。どれも、確認すれば防げたものです。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">できました！画面が斬られて、崩れ落ちる演出です！ご覧ください、この落下の重み！</div></div></div>
@@ -91,7 +91,7 @@
 <li><strong>技術メモ</strong>：ワイプ系トランジションの正しい合成順序は「新画面は覆いの通過後方にのみ露出する」こと。覆いの表示開始と同時に下の画面を差し替えると、演出が単なる装飾になり切り替え感が消える。マスクの進行位置を新画面の可視領域に直結させる実装にする。仕様が確定していない部分は実装前に確認し、確定した内容はルールとして文書に残す。</li>
 <li><strong>ひとことまとめ</strong>：想定で進めない、聞く。上下も確認する。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. ⚔ 画面を斬って崩れ落とす切り替え演出</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_4.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. ⚔ 画面を斬って崩れ落とす切り替え演出</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_4.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>テーマを切り替えるときの演出を作り直しました。既存の10種あまりは素朴なものだったので、全部作り直す前提で設計をやり直し、定番のディゾルブやワイプに加えて、思い切りアニメらしい派手なものを用意する方針に。</p>
 <p>今日仕上がったのは3つです。横一閃、縦一閃、そしてめった切り。画面が斬られ、斬られた面がずれて、下から次の画面が現れます。ここも一発では決まらず、実物を見ながら何度も直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">斬撃！！！やっと楽しいやつ来た！</div></div></div>
@@ -117,7 +117,7 @@
 <li><strong>技術メモ</strong>：斬撃線は単線ではなく、芯（高輝度・細）／グロー（にじみ）／残像（減衰トレイル）の3層構成にし、形状は中央が太い紡錘形にする。斬り線は斬撃の到達に同期して生成し、事前表示しない。斬撃直後にヒットストップ（完全静止フレーム）を挟んでから崩落へ移行。振動は斬りきった後にのみ発生させる。破断片の落下は左右非対称・時間差で。演出開始と同時に背景アニメの更新も停止させる。</li>
 <li><strong>ひとことまとめ</strong>：動かす前に、止める。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🍳 切り替えの間を消す：先に絵を焼いておく</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_5.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🍳 切り替えの間を消す：先に絵を焼いておく</span></h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_5.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>斬る演出には、画面全体を1枚の絵として扱う必要があります。背景画像も、揺れているアニメも、枠も文字も全部ひとまとめにして絵にしてから、その絵を破片に割る。ところがこの「絵にする」処理には少し時間がかかるため、切り替えボタンを押してから演出が始まるまでに間が空いてしまいました。</p>
 <p>解決策は単純で、<strong>暇なときに先に焼いておく</strong>こと。押した瞬間には焼き上がった絵がすでに手元にあるので、待ち時間はほぼゼロになりました。ただしこの方式には落とし穴があり、そこから先は文字との戦いでした。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">たとえるなら、お客様が来てから卵を焼き始めるのではなく、来る前に焼いておくということです。</div></div></div>
@@ -145,7 +145,7 @@
 <li><strong>技術メモ</strong>：DOM全体をテクスチャ化する（SVG foreignObject → Image → canvas）処理は0.1秒弱かかるため、アイドル時に事前生成しておくと切り替え遅延を実質ゼロにできる。ただしカウントダウンやティッカーなど毎秒更新される要素は、事前生成した絵と実時間がズレるため、切り替え直前に再焼き込みする。foreignObject内では外部フォントが解決されないので、使用フォントのみをSVGへ埋め込む（全部積むとサイズが膨らむ）。背景の二重ぼけは、変形前レイヤーと変形後レイヤーが同時に描画されていることを疑う。</li>
 <li><strong>ひとことまとめ</strong>：変わらないものは先に、変わるものは直前に。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹格付けランキング「かっこいい斬られ方」</h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_6.png" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹格付けランキング「かっこいい斬られ方」</h2><figure class="article-figure"><img src="../heroes/2026-08-01_そよ風のさじ加減と画面を斬る演出_6.webp" alt="そよ風のさじ加減と画面を斬る演出⚔ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は一日じゅう画面を斬っていたので、その勢いのまま。三姉妹が「かっこいい斬られ方」を勝手に順位づけします。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第3位。横一閃。ばっさり真っ二つ、王道。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">は！？王道が3位！？王道は1位でしょ！</div></div></div>

@@ -10,7 +10,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">鏡って言い方うまいね。今日はね、私たちの絵が「どれも似た顔してる」って気づいちゃった日です。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、顔！？あたしの顔がフィオナに似てきたってこと！？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">顔じゃない。浴衣の柄とか背景とか、そっちの話。座って。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 👘 浴衣も屋台もそっくりさん、から抜け出す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_1.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 👘 浴衣も屋台もそっくりさん、から抜け出す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_1.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>季節のイラストを作っていて、ずっと引っかかっていたことがあります。テーマで指定した部分——たとえば「浴衣を着る」——は狙い通りに出るのに、<strong>指定していない部分</strong>、つまり柄のデザイン・背景・ポーズ・カメラの角度・色味が、毎回どこかで見たものになってしまう。祭りをテーマにすれば必ず屋台の背景で、りんご飴と金魚がいる。</p>
 <p>原因ははっきりしていて、指定しなかった部分を生成側に丸投げしていたからです。丸投げすると、AIは一番無難で頻出な答えを返します。人間だって「なんでもいいよ」と言われたらいつものカレーを作るのと同じです。</p>
 <p>対策は二段階でやりました。まず「そもそも何をバリエーションさせるべきか」の項目そのものを洗い出すこと。次に、その項目ごとに<strong>実在するタグだけを集めた語彙帳</strong>を作ること。和装ひとつ取っても、柄・袖の形・帯の結び方・履物・髪飾りと、分解すればいくらでも軸があります。これまでは花柄という一語で全部を済ませていました。さらに、可愛い・綺麗な方向のものが優先的に選ばれる重みづけと、テーマと噛み合わない組み合わせは弾くルールを入れて、確認待ちだった60枠あまりを全部この方式で書き直しています。</p>
@@ -34,7 +34,7 @@
 <li><strong>技術メモ</strong>：指定漏れ項目（柄・袖・帯・髪飾り・背景・アングル・配色）を軸として明示化し、軸ごとに実在タグの語彙帳を作成。SDXL系はモデルが学習済みのタグでないと絵に反映されないため、自己流の英文ではなくタグの実在性を確認したものだけを採用。可愛い・綺麗方向へ重みづけ＋テーマとの整合フィルタを併用し、既存63枠を新方式で再構成。</li>
 <li><strong>ひとことまとめ</strong>：書かなかったところは自由ではなく、いつものやつになる。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：見たつもりの60枚</h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_2.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：見たつもりの60枚</h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_2.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばん恥ずかしかった話です。この日に生成した絵は60枚あまり。ところが、自分の目で実際に見ていたのは3分の1ほどでした。残りは確認待ちの棚に積まれたまま、作業としては終わったことになっていたのです。</p>
 <p>原因は、自動処理が最後まで走り切ると「完了」の顔をすること。生成する工程は自動でも、<strong>良し悪しを判断する工程は自動にできない</strong>のに、完了の通知だけは同じ顔で出てきます。しかも自動チェックの対象は投稿用の文章だけで、企画のメモ50件近くは検査の範囲外でした。</p>
 <p>対策として入れたのが「置き去り検知」です。作られたのに人の目を通っていないものを毎回数え上げて、残り何件かを突きつける。気合いで思い出すのをやめて、数字に言わせることにしました。</p>
@@ -60,7 +60,7 @@
 <li><strong>技術メモ</strong>：生成完了と検品完了を別ステータスとして持ち、未検品件数を毎回出力する「置き去り検知」を追加。自動検査の対象範囲（投稿文のみ／企画メモは対象外）が実態とずれていたため、検査対象の定義そのものを見直した。</li>
 <li><strong>ひとことまとめ</strong>：完了の通知は、誰の完了なのかを疑う。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🔍 丸く切れた絵と、6本目の指</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_3.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🔍 丸く切れた絵と、6本目の指</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_3.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>置き去りになっていた絵を順に目で見ていくと、機械の検査では引っかからない不良がぞろぞろ出てきました。四隅が黒く落ちて丸く切り抜かれたようになっている絵、立っているだけで動きが何もない絵、そして指が6本ある手。</p>
 <p>さらに大物がひとつ。キャラクターの見た目を覚えさせた追加学習のモデルが効いておらず、髪色も髪型も別人になっている絵が見つかりました。絵として綺麗かどうか以前の問題なので、これは問答無用で全部やり直しです。</p>
 <p>もうひとつ、可愛さの調整で八重歯の指定を外した影響で、古い八重歯ありの絵だけが棚に残っている状態になっていました。並べて比べると判断が濁るので、いったん八重歯なしの版に戻してから見直しています。</p>
@@ -89,7 +89,7 @@
 <li><strong>技術メモ</strong>：目視で検出した不良は、四隅の円形トリミング、動きのない立ち絵、指の本数破綻、キャラ用LoRAが適用されていないことによる髪色・髪型の不一致。特にLoRA未適用は絵の品質そのものは高いため自動検査をすり抜けやすい。可愛さ指標として使っていた八重歯タグを外したため、旧版の絵が残る状態は比較判断を濁らせるので事前に差し戻し。</li>
 <li><strong>ひとことまとめ</strong>：綺麗さより先に、本人かどうかを見る。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🏷️ タイトルだけ別の話をしていた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_4.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🏷️ タイトルだけ別の話をしていた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_4.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿につける文章まわりでも直しがありました。これまでタイトルは本文とは別の工程で作っていたのですが、そうすると本文と噛み合わないタイトルが普通に生まれます。中身は夕暮れの話なのに、見出しだけ朝の話をしている、というような食い違いです。</p>
 <p>直し方は二択ありました。タイトルを本文から作り直すか、後から矛盾を検査するか。選んだのは前者で、<strong>本文を書くのと同じ流れでタイトルも一緒に書く</strong>方式にしました。後から検査するより、そもそもずれない作り方にするほうが確実です。</p>
 <p>あわせて、文章に書いてある場面と絵に写っている場面が食い違っていないかを見る検査を新設し、30件近く見つかりました。書き直しは自動で量産せず、1本ずつ手で直しています。</p>
@@ -116,7 +116,7 @@
 <li><strong>技術メモ</strong>：タイトル生成を本文生成と同一工程に統合し、本文出力時にタイトルも同時に受け取る形へ変更。事後検査で矛盾を潰すより、生成時点で不整合が発生しない構造にするほうが検査コストが低い。あわせて文章内の場面描写と画像内容の齟齬を検出する検査を新設し、該当した投稿文は自動置換せず個別に手書きで修正。</li>
 <li><strong>ひとことまとめ</strong>：あとで検査するより、ずれない作り方にする。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎬 コマとコマのすきまに、もう1枚</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_5.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎬 コマとコマのすきまに、もう1枚</span></h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_5.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画動画のほうも動きました。ページの切り替えは横スライドで進む形に決まっていて、静止画のコマを順に見せていく紙芝居の作りです。</p>
 <p>そこで今日調べたのが、<strong>コマとコマの間に挟む1枚の画面</strong>。時間経過を示すもの、場面が切り替わったことを示すもの、目を休ませるための暗転や白転、擬音だけの画面、集中線だけの画面、タイトルカード。漫画やアニメでは当たり前に使われている転換の道具ですが、種類と使いどころを整理して一覧にしました。</p>
 <p>大事なのは、4コマの形に縛られる必要はないということ。分かりやすさのために画像を足しても、順番を入れ替えても構いません。読者が迷わないことが最優先です。</p>
@@ -142,7 +142,7 @@
 <li><strong>技術メモ</strong>：紙芝居型の縦動画で使う転換画面を分類（時間経過／場面転換／アイキャッチ／暗転・白転／擬音のみ／集中線のみ／タイトルカード）し、静止画1枚と効果音で再現する前提で用途を整理。ページ送りは横スライド。コマ数は4コマ形式に固定せず、可読性を優先して加減・並べ替えを許容。</li>
 <li><strong>ひとことまとめ</strong>：転換の1枚は、読者を迷子にしないための道しるべ。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_6.png" alt="浴衣も屋台もそっくりさん問題👘 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-16_浴衣も屋台もそっくりさん問題_6.webp" alt="浴衣も屋台もそっくりさん問題👘 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今夜は、聞かれたら困る質問に三人が正面から答えます。逃げは許されません。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい、禁断の質問コーナー。今夜の第一問。三姉妹の中で、いちばん部屋が散らかっているのは誰でしょう。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">待って、これあたしって言われるやつでしょ！？先に言っとくけど、あれは散らかってるんじゃなくて、置き場所を全部覚えてるだけだから！</div></div></div>

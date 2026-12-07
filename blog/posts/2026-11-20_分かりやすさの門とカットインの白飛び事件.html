@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">みかんの次は何が没になるの？あたしのおやつ？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">アイリスちゃん、今日は没ではなく作り直しのお話です。台本を「誰にでも分かる」ように磨いた一日でした。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">それと、小物がドーンと飛び出す新しい演出も。最後にはちょっと恥ずかしい失敗談もあるから、お楽しみにね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 誰にでも分かる台本へ！分かりやすさの門5つ🚪</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_1.png" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 誰にでも分かる台本へ！分かりやすさの門5つ🚪</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_1.webp" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のアニメ動画には、実際にホールで遊ぶパチンコ回と、有名な口調をまねて日常をこなすモノマネ回があります。でも振り返ってみると「専門用語が多い」「元ネタを知らないと笑えない」「なぜそうなるのか分からない」という弱点がありました。そこで、プロの放送作家さんたちのやり方を参考に台本の作り方を見直し、2本とも一から作り直しました。さらに、そのルールのうち5つを、台本ができた瞬間に機械が自動でチェックする『門』にしています。門自体も別の目で意地悪にレビューしてもらい、見逃しや誤検出を10件近く直しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">じゃあ今日はクイズ形式でいこうか。第1問、動画の最初の十数秒でやらなきゃいけないことは何でしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はいっ！かわいく自己紹介！</div></div></div>
@@ -34,7 +34,7 @@
 <li><strong>技術メモ</strong>：台本の各行（話す人・表示する台詞・モノマネ役の情報）を読んで、冒頭数行に目的があるか、2回以上出る専門語の直後に言い換えがあるか、呼び名のゆれ、1行あたりの数字の数、モノマネ対象の早期提示を判定するゲートを実装。誤検出と見逃しは敵対的レビューで洗い出し、壊すと赤になる試験で固定した。背景が自動選択のときに場面と食い違わないよう、ジャンル別の背景ゲートも追加</li>
 <li><strong>ひとことまとめ</strong>：分かりやすさは気合いではなく、機械が見張れるルールにすると崩れない</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 小物がドーンと飛び出すカットイン🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_2.png" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 小物がドーンと飛び出すカットイン🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_2.webp" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>会話アニメは立ち絵の掛け合いが中心なので、物語のカギになる小物（縮んだセーターなど）が言葉だけで流れてしまいがちでした。そこで、台本に印を付けた行で、小物だけを描いた絵を一瞬大きく見せる『カットイン』を自動で入れる仕組みを作りました。動き方は10種類あまりの型を棚にそろえて場面に合わせて選び、新しい型が生まれたら棚に追加。効果音も棚から選んで、絵が着地する瞬間に音の頭がぴったり合うようにしています。作った絵も棚に保存して、次の回で使い回せるようにしました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">じゃあ実況しまーす！アイリス選手、縮んだセーターを持って画面の外からスタンバイ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">台本に印がある行に来ました。ここで棚から動きの型を選びます。今回は、横からスッと滑り込んでピタッと止まる型ですね。</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：台本の cutin 印→画像生成AIで背景なしの小物単体の絵を作成し、素材棚に保存して再利用。動きは10種類あまりの型を棚化し、新しい型は棚に追加される設計。効果音は波形の立ち上がりを着地フレームに合わせる。画面効果の後のレイヤーとして重ね、吹き出し領域を回避。仕上げ直前に生成して数と間隔を調整し、試験20本前後で固定</li>
 <li><strong>ひとことまとめ</strong>：見せ場は絵と動きと音の3つが同じ瞬間にそろうと気持ちいい</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_3.png" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_3.webp" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>カットインを試しに焼いてみたら、絵が着地する瞬間に入れていた白いフラッシュが強すぎて、ちょうどそこにあった吹き出しまで真っ白に飛ばしてしまい、ほんの一瞬だけ台詞が読めなくなっていました。さらに、スマホ向けの縦型ショートでは横長の絵が画面の外にはみ出す問題も。どちらも直して、もう一度起きたら試験が赤くなるようにしています。ついでに、動画の題を変えたのに、画面に出す題の札だけ古い文字のままだった、という失敗も見つかりました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">まぶしっ！って思ったら、台詞が消えてた！フラッシュに食べられた！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">すみません……着地をかっこよく見せたくて、白い光を思いきり強くしてしまったんです。吹き出しは避けたのに、光のほうが吹き出しに乗ってしまって。</div></div></div>
@@ -76,7 +76,7 @@
 <li><strong>技術メモ</strong>：着地時の白フラッシュを吹き出し領域にかからないよう制御し、外すと赤になる試験を追加。縦型（ショート）では長辺を横幅の約82%に制限し、端寄せの型は内側へオフセット。題の札は生成時点の最新タイトルから描画するよう修正</li>
 <li><strong>ひとことまとめ</strong>：試し焼きで目を凝らすと、一瞬の消失も見つかる</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 場面転換は一息おいてから🌙</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_4.png" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 場面転換は一息おいてから🌙</span></h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_4.webp" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>動画の途中に入るアイキャッチや、最後のエンディングに切り替わるところが「入り方が雑」と感じられていました。そこで、切り替わる手前で一息おいて映像を少し暗くし、BGMも止まる直前に1秒ほどかけてフェードアウトさせるようにしました。テレビ番組でCMに入る前の、あのふっと間がある感じを目指しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">ねえねえ、テレビってさ、CMの前にちょっとだけ静かになるよね。あれ、あたし好きなんだよね。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">分かります。あの一瞬で「あ、ひと区切りなんだな」って心の準備ができるんですよね。</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：アイキャッチ・エンディング直前に短い間を挿入し映像をディップトゥブラック気味に暗転、BGMは停止の約1秒前からフェードアウト。急なカットによる違和感を軽減</li>
 <li><strong>ひとことまとめ</strong>：切り替えは間とフェードで丁寧に</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_5.png" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-20_分かりやすさの門とカットインの白飛び事件_5.webp" alt="分かりやすさの門とカットインの白飛び事件💥 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日のお悩みはこちら。『好きなことを人に説明すると、つい専門用語ばかりになって相手がぽかんとしてしまいます。どうしたら伝わりますか？』</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はいはい！簡単だよ、勢いで押し切る！分かんなくても楽しそうなら伝わる！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">うーん、気持ちは伝わるかもしれないけど、中身は置いてけぼりかも。</div></div></div>

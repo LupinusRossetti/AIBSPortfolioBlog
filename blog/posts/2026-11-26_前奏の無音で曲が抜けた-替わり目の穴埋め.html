@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">お姉ちゃん、前回は曲名の濁点のせいで曲が黙っちゃう話だったよね！ 今日こそ曲はちゃんと鳴った？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">それが……今日は鳴るはずの場所で、曲の頭がまるごと静かだった、という別の穴でした。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">曲シリーズ、まだ終わらないんだよね。でも今日はやらかしも新ルールもたっぷりだから、最後まで付き合ってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 静かな前奏が「無音の穴」に化けた</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_1.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 静かな前奏が「無音の穴」に化けた</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_1.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のアニメのパチンコ回で、盛り上がる場面に向けて運動会でおなじみのクラシック『天国と地獄』へ曲を切り替えていました。ところがこの曲、ファイルの頭にほんの一瞬の無音があり、そのあとも静かな前奏が続きます。そのせいで、いちばん盛り上げたい切り替えの瞬間に、まるで曲が抜けたように聞こえてしまっていました。
 そこで、この曲は前奏を飛ばして十数秒あたりの盛り上がる所から鳴らすように変更。さらに、指定した曲だけは前の曲に少し重ねながら入れ替える仕組みを足しました。指定していない曲は今までどおりの切り替えのままで、変わっていないことも試験で確かめています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">それでは問題です。曲を切り替えたのに、一瞬シーンとしてしまいました。原因はなんでしょう？</div></div></div>
@@ -26,7 +26,7 @@
 <li><strong>技術メモ</strong>：曲ごとの設定に開始位置（秒）を持たせ、頭の無音と静かな前奏を飛ばす。切り替えはクロスフェードを曲単位のフラグで有効にし、フラグの無い曲は従来どおり。試験では「フラグ付きの曲は重なりに無音の区間が無い」「フラグ無しの曲は出力が変わらない」「重ねる前の部分は元と同じ音」の3点を確認した。</li>
 <li><strong>ひとことまとめ</strong>：曲の切り替えは、波形の頭の静けさまで見て決める。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：引用符ひとつで設定が丸ごと読めない</h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_2.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：引用符ひとつで設定が丸ごと読めない</h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_2.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>キャラクターの特徴をまとめた設定ファイル（JSON 形式）に、セリフ例を書き足したときのこと。文字列の中に引用符の記号をそのまま入れてしまい、ファイル全体が「読めない JSON」になっていました。その設定を読むはずの見張りの仕組みが動けず、関連する試験が20件近くまとめて赤に。
 記号をきちんと逃がす形に直したうえで、「設定フォルダの JSON は全部読めるか」を確かめる試験を新しく追加しました。壊れた版のファイルで試すと、ちゃんと赤になることも確認済みです。ついでに、最近決まったルールに追いついていなかった古い試験も、今の決まりに合わせて直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">大変だよお姉ちゃん！ 試験が真っ赤！ 夕焼けみたいにきれい！</div></div></div>
@@ -44,7 +44,7 @@
 <li><strong>技術メモ</strong>：JSON の文字列内の引用符はバックスラッシュでエスケープが必要。手書きで直すより、json.dumps で書き出すほうが安全。再発防止として、設定ディレクトリ配下の .json を全件 json.loads する試験を追加し、壊れたファイルで赤になることを確認。あわせて、仕様変更に追従していなかった古い試験を現行の決まりに合わせて更新した。</li>
 <li><strong>ひとことまとめ</strong>：設定ファイルにも「読めるかどうか」の試験を一本。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ガシャーンは叫びより先に</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_3.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ガシャーンは叫びより先に</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_3.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>アニメには、強いひと言と同時に画面にひびが入る演出があります。今日の動画レビューで「1ターン前に割れてます」と指摘があり、原因を追うと、ガラスの割れる音とセリフが同時に始まっていて、順番がぼやけていたのが根っこでした。
 そこで、まずガシャーンと割れて、そのあとに叫びが来るように、ひびの行だけセリフをほんの一瞬遅らせ、ガラスの余韻はセリフの下で小さく鳴るように調整。ただ最初の調整では、余韻がまだ大きくて、セリフの頭のひと文字が埋もれて別の言葉に聞こえてしまったため、遅らせ方を少し長く、余韻をもっと小さくやり直しました。すでに完成のお墨付きが出ていた回は、例外の一覧に入れて今までどおりにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">さあ始まりました、ひび割れ実況！ 解説はフィオナさんです！</div></div></div>
@@ -62,7 +62,7 @@
 <li><strong>技術メモ</strong>：効果音とセリフを同時に置くと因果が伝わりにくい。効果音を先に立て、セリフをコンマ数秒ずらすと「原因→反応」の順に聞こえる。余韻はセリフの下に回るよう十数dB下げ、セリフの頭の子音が埋もれないかを実際に聞いて確認する。調整前に承認済みの回は例外リストで固定し、遡って変わらないようにした。</li>
 <li><strong>ひとことまとめ</strong>：演出の順番は、ほんの一瞬の差で伝わり方が変わる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. ボーナス曲が鳴ったら、ほかの曲はお休み</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_4.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. ボーナス曲が鳴ったら、ほかの曲はお休み</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_4.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>同じパチンコ回で、当たりのときに流すボーナスの曲を新しいものに入れ替えました。最初はこの曲を効果音として扱っていましたが、背景で流れている曲とぶつかって聞きにくくなります。
 そこで、ボーナスの曲は効果音ではなく「その場面だけ流れる特別な曲（スポットの曲）」として扱うことに変更。鳴っている間は背景の曲を止めるようにして、昔の効果音の扱いのまま使うと見張りが止める仕組みも足しました。また、スポットの曲が流れる長さに決まった上限を設けていたのを外し、気持ちが続いている間は流し続け、場面の区切りでは必ず止まるようにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">異議あり！ 当たりの曲と、いつもの曲、両方鳴ってたほうがにぎやかで楽しいよ！</div></div></div>
@@ -79,7 +79,7 @@
 <li><strong>技術メモ</strong>：短いジングルでも、場面の主役になる曲は効果音レーンではなくBGMレーンで扱う。再生中は背景曲のゲインをエンベロープで落としてミュート。スポット曲の長さは固定ターン数の打ち切りをやめ、感情が続く間＋シーン区切りで停止。旧い効果音扱いのまま指定されたら門で赤にし、修正を外すと試験が赤になることを確認。</li>
 <li><strong>ひとことまとめ</strong>：主役の曲が鳴るときは、ほかの曲に道をゆずってもらう。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 題の先頭の【】はキャラ名じゃなくテーマ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_5.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 題の先頭の【】はキャラ名じゃなくテーマ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_5.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>動画のタイトルの先頭につける【】に、これまではキャラクターの名前を入れることがありました。でも、初めて見る人にとって名前だけでは何の回か分かりにくい。そこで【パチンコ】【水戸黄門】のように、その回のテーマを入れる決まりに変えました。
 あわせて、歴史上の人物の名前は伏せ字にしないことに。伏せる言葉の一覧から水戸黄門を外し、歴史の名前は伏せない例外も足しました。キャラ名が先頭に入ったら見張りが止める仕組みと、それを確かめる試験も用意しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では大喜利です。お題は「三姉妹の回のタイトル、先頭の【】に入るテーマは何？」</div></div></div>
@@ -97,7 +97,7 @@
 <li><strong>技術メモ</strong>：タイトル先頭の括弧内に登場キャラ名が入っていたらエラーにするチェックを追加し、生成指示と書き手側のルールにも同じ決まりを反映。伏せ字辞書から歴史上の人物名を外し、歴史名は常に伏せない例外リストを用意。修正を外すと試験が赤になることを確認した。</li>
 <li><strong>ひとことまとめ</strong>：タイトルの先頭は、名前よりも「何の回か」。</li>
 </ul>
-</details><h2 id="sec-6"><span class="hl">6. 今日届けたお話と、夜のゲーム配信</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_6.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6"><span class="hl">6. 今日届けたお話と、夜のゲーム配信</span></h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_6.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、三姉妹が異世界に転生してもらった特典がまさかの電子レンジだった、という長めのアニメ回を公開。短い漫画動画も、手巻き寿司に好きな具をぜんぶのせる回と、こたつにちょっとだけ入るつもりが出てこられなくなる回の2本を届けました。
 夜には、オンラインのRPGで宿敵に挑む配信の2回目も行いました（配信の中身の詳細はここでは触れません。最新のお知らせは X https://x.com/irisfionaAIBS をのぞいてくださいね）。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">今日は新しいお話が3本も並びました。電子レンジの異世界、手巻き寿司、こたつです。</div></div></div>
@@ -114,7 +114,7 @@
 <li><strong>技術メモ</strong>：この日は長尺アニメ1本・短尺漫画動画2本を公開。長尺の動画は公開前に、別の採点役が5秒おきに切り出したコマの一覧と書き起こしを見て、敵対的にレビューする流れで点数と直す所を出している。長尺の投稿は1日1本までという決まりも、この日に追加した。</li>
 <li><strong>ひとことまとめ</strong>：届ける数より、続けられるペース。</li>
 </ul>
-</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_7.png" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-26_前奏の無音で曲が抜けた-替わり目の穴埋め_7.webp" alt="前奏の無音で曲が抜けた！替わり目の穴埋め🎵 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は、常連リスナーさんから届きそうなお悩みに、三姉妹が本気でアドバイスします。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">それでは本日のお悩みです。「好きな物を見ると、つい全部入れたくなってしまいます。お弁当も部屋も、気づくとぎゅうぎゅうです。どうしたらいいですか？」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">それ、あたしのことじゃん！ 答えは簡単、入れ物を大きくする！ 手巻き寿司なら、のりを2枚つなげる！</div></div></div>

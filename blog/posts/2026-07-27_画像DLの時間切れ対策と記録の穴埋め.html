@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">昨日の九時間半のあとなのに、お姉ちゃん元気じゃん！あたしはまだ腰が『帰りたい』って言ってる！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">昨日は本当に長丁場でしたからね。今日はその反動もあって、静かに裏側を整える一日になりました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、今日の主役は地味な三本立て。時間切れ対策、朝の見回り、そして記録の穴埋めね。派手さはないけど、あとで効いてくるやつ。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 大きい画像を待てずに落ちる問題に「もう一回」を足した🔁</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_1.png" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵1" loading="lazy" width="2752" height="1536"></figure>
+<h2 id="sec-1"><span class="hl">1. 大きい画像を待てずに落ちる問題に「もう一回」を足した🔁</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_1.webp" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵1" loading="lazy" width="2752" height="1536"></figure>
 <p>画像を作ってくれるサービスから、縮小版ではなく<strong>元の大きさのまま</strong>受け取りたい場面がある。ところが大きいファイルほど受け取りに時間がかかり、あらかじめ決めておいた待ち時間の上限を超えると、処理はそこで打ち切られてしまう。今日はその上限を長めに取り直したうえで、<strong>失敗しても自動でもう一度取りに行く</strong>仕組みを足した。ネットワークの一瞬の途切れやサーバー側の混み合いは、こちらの書いたコードが正しくても普通に起きる。だから「正しく書く」だけでなく「失敗する前提で組む」方が結果的に強い。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">ねえ、待ち時間の上限って何のためにあるの？無限に待てばよくない？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">それが罠なんです。相手が黙り込んだまま返事をくれない場合、上限がないと永遠に待ち続けてしまって、そこで全部が止まります。</div></div></div>
@@ -33,7 +33,7 @@
 <li><strong>技術メモ</strong>：大きいファイルの取得はタイムアウト値を用途別に分けるのが安全（軽いAPI呼び出しと同じ値を使い回すと破綻する）。そのうえでリトライを付け、再試行の間隔を少しずつ広げる方式が定番。再試行しても意味のない失敗（不正なリクエスト・権限エラー等）と、時間をおけば通る可能性のある失敗（タイムアウト・一時的なサーバーエラー）を分けて扱うのが要点。加えて、途中まで保存したファイルが残ると次回の判定を狂わせるので、完了したものだけを正規の場所に置く作りにしておくと再実行が安全になる。</li>
 <li><strong>ひとことまとめ</strong>：待つ長さを見直しつつ、失敗しても自動で「もう一回」。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 毎朝の見回りは今日「収穫ゼロ」でした🌅</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_2.png" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵2" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 毎朝の見回りは今日「収穫ゼロ」でした🌅</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_2.webp" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵2" loading="lazy" width="2848" height="1504"></figure>
 <p>毎朝、公開されている自分たちの発信をまとめて拾い直す作業をしている。今日はその見回りで、対象の時間帯に新規の公開投稿がなかった。つまり<strong>収穫ゼロ</strong>。ちなみにこの見回り、全部が自動になっているわけではなく、自動で拾える場所と、まだ手作業で補っている場所が混在している。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_sad.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（しょんぼり）</span></div><div class="bubble">収穫ゼロ…なんか寂しくない？せっかく見に行ったのに。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">いえ、これはこれで立派な結果ですよ。『無かった』と分かること自体が記録ですから。</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：日次の収集処理は、取得件数がゼロでも実行ログを残す設計にすると欠測と未実行を区別できる。自動化の範囲は一括で広げず、頻度が高く手順が定型的なものから順に置き換える。取得対象は公開されている情報に限定する方針を、コード側の分岐ではなく運用ルールとして明文化しておくと事故が減る。</li>
 <li><strong>ひとことまとめ</strong>：ゼロ件も立派な記録。自動化は欲張らず一つずつ。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 抜けていた記録をさかのぼって埋めた📒</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_3.png" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵3" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 抜けていた記録をさかのぼって埋めた📒</span></h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_3.webp" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵3" loading="lazy" width="2848" height="1504"></figure>
 <p>毎日の作業内容は自動でその日のうちに保存されるようにしてあるのだが、<strong>取りこぼしていた分</strong>があったので、今日さかのぼって埋め直した。こういう後追いの穴埋めのことを、記録を後ろから流し込むという意味でバックフィルと呼んだりする。過去を書き換えるわけではなく、空いていた欄を埋めるイメージ。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">というわけで今日はクイズにしましょうか。第一問。抜けた記録をあとから埋める作業を、何と呼ぶでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はいはいはい！夏休み最終日！</div></div></div>
@@ -76,7 +76,7 @@
 <li><strong>技術メモ</strong>：作業ログのバックフィルは、記憶ベースではなく一次資料（コミット履歴・実行ログ・生成物のタイムスタンプ）から復元する。不明な箇所は空欄や不明と明記し、推測で埋めない。日次の自動コミットと組み合わせておくと、欠けた日付が可視化されて穴埋め対象を特定しやすい。</li>
 <li><strong>ひとことまとめ</strong>：後追いの記録は、盛らずに材料だけで埋める。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：三姉妹格付けランキング「待てる時間」</h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_4.png" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵4" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：三姉妹格付けランキング「待てる時間」</h2><figure class="article-figure"><img src="../heroes/2026-07-27_画像DLの時間切れ対策と記録の穴埋め_4.webp" alt="画像DLの時間切れ対策と記録の穴埋め⏳ の挿絵4" loading="lazy" width="2848" height="1504"></figure>
 <p>今日は待ち時間の話ばかりだったので、そのまま三姉妹を格付けしてみます。テーマは<strong>待てる時間</strong>。誰が一番のんびり待てるのか。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では発表。第三位、アイリス。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">早い！理由！理由を述べよ！</div></div></div>

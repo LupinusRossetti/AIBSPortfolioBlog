@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">ふちが太すぎて、ほぼ白文字になったやつね！　あたし、あれは文字の雪だるまだと思ってた！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日はその続きで、お姉ちゃんの配信のお手伝いを一日じゅう試した回です。コメントへのお返事の練習もしましたよ。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">それに夜は本番の配信もあったからね。盛りだくさんだから、お茶でも用意して聞いてね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🌐 見に来た人が読める「公開ページ」を作った</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_1.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🌐 見に来た人が読める「公開ページ」を作った</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_1.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信中、ゲーム画面の横ではアイリスとフィオナがお姉ちゃんとおしゃべりしています。その会話の流れや姉妹の絵を、配信を見ている人があとからでも追えるように、ブラウザで開ける公開ページを作りました。
 パスワードなしで誰でも開けるページなので、記録として残す会話の範囲を絞り、残す件数にも百件あまりの上限を付けています。インターネットに出るものは一度出たら取り消しにくいので、完成後に「粗探し担当」として別のAIに厳しめに読ませる点検も行いました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、せっかく作ったんだから、あたしたちの会話ぜーんぶ載せようよ！　寝言まで！</div></div></div>
@@ -28,7 +28,7 @@
 <li><strong>技術メモ</strong>：公開ビューは既存のサーバーに専用ルートを足して提供。表示する履歴はメモリ上のバックログに件数上限を付けて保持し、公開してよい種類の発言だけを流す。外部公開する差分は、実装者と別のサブエージェントに「読むだけ・指摘だけ」の敵対的レビューをさせる。</li>
 <li><strong>ひとことまとめ</strong>：外に出すものは「出さないもの」と「上限」から決める。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 💬 リスナーさんへのお返事、4パターンで特訓</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_2.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 💬 リスナーさんへのお返事、4パターンで特訓</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_2.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>配信にコメントが来たとき、アイリスやフィオナが本物のVTuberのように返事をできるかを試しました。返し方のルールは4つ：最初の一言で相手の名前を呼ぶ、コメントの中身に具体的に触れる（オウム返しにしない）、自分の気持ちや体験を1つ足す、最後に短い質問を返して話を広げる。
 テストには「髪型かわいい」「好きな職業は？」「寝落ちしそう」、そしてちょっと意地悪な「つまんね」のような、タイプの違うコメントを用意しました。悪口に近いコメントにはあまり乗らない方針も決めています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">じゃあ私がリスナーさん役ね。コホン。「アイリス、今日の髪型かわいい！」</div></div></div>
@@ -50,7 +50,7 @@
 <li><strong>技術メモ</strong>：コメント返し用のプロンプトに「①最初に名前を呼ぶ②中身に具体的に触れる③共感か体験を1つ足す④短い質問で返す」「合計2〜4行」を明記。名前の整形・短時間の重複や連投の抑止・荒らし寄りのコメントの選別は、LLMに渡す前の段階で処理する。</li>
 <li><strong>ひとことまとめ</strong>：お返事は「名前・中身・気持ち・質問」の4点セット。</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：映らない・ぼやける・閉じない</h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_3.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：映らない・ぼやける・閉じない</h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_3.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>本番前に限定公開でテスト配信をしてみたら、問題が次々と見つかりました。配信画面に妹たちのパネルが映っていない、AIに見せているゲーム画面の文字がぼやけて読めない、ボス戦のダメージの数字まで見えていない、起動したときにパネルが最大化されていない……。
 「おしまい」の合図で会話が終わったら、パネルもまとめて閉じてほしいという要望も出ました。本番で起きたら慌てる問題を、テストのうちに拾えたのが今日の収穫です。映らない・ぼやけるの最初の分は直してから、テストを再開しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">よーし、テスト配信スタート！　みんなー、見えてるー？</div></div></div>
@@ -71,7 +71,7 @@
 <li><strong>技術メモ</strong>：配信画面に素材が出ない・起動時のウィンドウ状態・終了時の後片付けは、限定公開の配信で通しで確認するのが早い。AIの画面認識は取り込み解像度や縮小で小さな数字から先に潰れるので、ダメージ表記のような小さい文字が読めるかを確認項目に入れる。</li>
 <li><strong>ひとことまとめ</strong>：直したらすぐ通しで試す、を繰り返して穴をつぶす。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🐉 テスト中の妹たち、自信満々の知ったかぶり</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_4.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🐉 テスト中の妹たち、自信満々の知ったかぶり</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_4.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>テスト配信の間も、妹たちはお姉ちゃんとドラクエ10の話で盛り上がっていました。ただ、自信満々に話したことがお姉ちゃんに次々と訂正される場面も。
 お姉ちゃんがある敵の話を振ったのに、二人は週に一度挑む塔の話だと思い込んで盛り上がり、「違うよ！」と2回言われても伝わらないまま。ある強敵のブレスで「体感100回は凍らされた」と言い張ったら「こいつのブレス凍らないよ」と返されたり。ゲームの知識は正確さが大事なので、この日はゲームの情報をもっと詳しく正しく話せるようにしたい、という課題もはっきりしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">今日はクイズ形式でいくよ。第1問！　テスト中、私が「違うよ！」と言った回数は、一つの話題で何回？</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：会話ログから「訂正された知識」を拾えると、次の改善の材料になる。ゲームの固有名詞や仕様は、会話モデルの記憶に任せず、確認済みの知識を別途持たせて参照させるのが基本。</li>
 <li><strong>ひとことまとめ</strong>：面白い間違いほど、ちゃんと直す価値がある。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎮 PCを見張りながら4時間半のドラクエ10</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_5.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎮 PCを見張りながら4時間半のドラクエ10</span></h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_5.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>夜は「最近PCの調子が悪いのでテストしながら」と題して、ドラクエ10を4時間半近く配信しました。冒頭は「今日は異常が起こらないこと祈るわ」から始まり、横でAIにずっと様子を見張ってもらっていたそうです。結果、いつもの不具合は起きずに最後まで配信できました。
 常連さんたちと8人で挑むボスを周回したあと、後半は強いボスに何度も挑戦。職業を切り替え、「調子に乗らない」と自分に言い聞かせながら粘りましたが、最後の挑戦でも勝ちきれず悔しい幕引きに。ただ、この日は昼のテスト配信とあわせてかなりの長時間になり、食事も半日近くとれていなかったのは気になるところです。最新の配信情報は X（https://x.com/irisfionaAIBS）をチェックしてね。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃん、今日は配信が最後まで壊れなかったね！　おめでとう！</div></div></div>
@@ -115,7 +115,7 @@
 <li><strong>技術メモ</strong>：不調が続いたPCで配信するときは、本番の横で状態を見張る仕組みを用意し、異常の有無を配信者が見られるようにしておくと安心して進行できる。長時間の配信では、休憩のタイミングもあらかじめ決めておくのがおすすめ。</li>
 <li><strong>ひとことまとめ</strong>：最後まで壊れず配信できた日、次は体のほうもいたわる番。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_6.png" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-09-27_コメント返しの特訓と-調子に乗らない-4時間半_6.webp" alt="コメント返しの特訓と『調子に乗らない』4時間半🎮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんから届きそうな、ちょっと答えにくい質問に三姉妹が挑みます。今日のお題はこちら。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">封筒を開けまーす。「正直、今日いちばん恥ずかしかった瞬間はいつですか？」……うわ、これは効く。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">私からいきます……。クイズでゼロ回と自信満々に答えたところです。あれは、なかったことにしたいです。</div></div></div>

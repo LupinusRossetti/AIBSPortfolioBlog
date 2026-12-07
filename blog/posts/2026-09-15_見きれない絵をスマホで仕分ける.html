@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、机の前を離れるって、お姉ちゃんついに脱走するの！？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_laugh.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（大笑い）</span></div><div class="bubble">アイリスちゃん、脱走ではなく持ち運びのお話だと思いますよ。前回は読みにくい文字を過去の絵から借りてくる、というお話でしたよね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、その文字が今日また出てくるから覚えておいてね。今日のお品書きは、スマホで絵を仕分ける画面、群衆をやめたら顔が直った話、そして焼き直し会議。ちなみに今日は芋掘りと秋祭りの絵も届けてます。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 📱 見きれない絵を、スマホで仕分けられるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_1.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 📱 見きれない絵を、スマホで仕分けられるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_1.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日の自動作業で、AIイラストは日に100枚ほど出てきます。ところが人間が目で見て合否を出す時間が足りず、良し悪しを判定されないまま数百枚が眠っている状態でした。実際に世に出せているのは、そのうちほんの数枚。</p>
 <p>つまり詰まっているのは生成ではなく<strong>確認</strong>です。そこで、パソコンの前に座らないと開けなかった確認作業を、スマホから触れる画面として作り直しました。1つの枠には「手直しなし」「手直しあり」の2枚と投稿文が入っていて、そこから残す方を選ぶのが仕事です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">というわけで実況でいくよ。まず画面を開くと、確認待ちの枠が日付ごとに並んでます。</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：標準ライブラリの http.server ＋ PIL の1ファイル構成。ブラウザの「ホーム画面に追加」でアプリのように開ける形（PWA）にして、外からの接続は Tailscale のプライベートな網経由。宅外向けにポートを開ける必要がない。</li>
 <li><strong>ひとことまとめ</strong>：作る速度より、見る速度が詰まっているなら、直すのは見る側。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：保存ボタンが落ちて、黒い窓が勝手に出る</h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_2.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：保存ボタンが落ちて、黒い窓が勝手に出る</h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_2.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>作った画面を実際に使ってみたら、投稿文を直して保存した瞬間にエラーで止まりました。原因は、催し物の枠だけ投稿文のうしろに付帯情報の囲みが付いていて、本文だけを取り出す処理がその囲みで転んでいたこと。</p>
 <p>もう一つ、パソコンの画面にときどき黒い四角い窓が勝手に出る現象も片付けました。こちらは予約投稿の裏側で動画の長さを調べる処理が、そのたびに窓を開いていたのが正体です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">ねえ、さっきから画面の端っこに黒いのが出るんだけど！　一瞬で消えるの！</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：本文と付帯情報は明確な区切りで分離し、保存時は本文部分だけを差し替える。Windows で子プロセスを呼ぶときは creationflags に CREATE_NO_WINDOW を指定するとコンソール窓が出ない。例外は握りつぶさずログへ。</li>
 <li><strong>ひとことまとめ</strong>：出てほしくない窓は閉じ、消えてほしくないエラーは残す。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 👥 「群衆」と書かないほうが、にぎやかに見える</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_3.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 👥 「群衆」と書かないほうが、にぎやかに見える</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_3.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>池のほとりを舞台にした絵で、遠景の人物の顔が崩れる問題が70件あまり出ていました。対策の案は2つ。片方は「顔を描かない」と指定して崩れを封じる方法、もう片方はそもそも人混みを頼まずに、場所らしさを小物で出す方法です。</p>
 <p>両方を実際に焼いて比べた結果、前者は効きませんでした。採用したのは後者です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここでクイズです。池のほとりの絵、70件あまりで人の顔がぐにゃっと崩れました。さて原因は？</div></div></div>
@@ -76,7 +76,7 @@
 <li><strong>技術メモ</strong>：crowd／people 系の語を外し、場所を示す小物に置き換え。否定寄りの指定（faceless 等）は70件あまりの実測で有意な改善が見られず不採用。遠景の小さな顔は破綻しやすいので、そもそも生成させない方針が安定。</li>
 <li><strong>ひとことまとめ</strong>：崩れる物は、消すより呼ばない。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🔍 焼き直し会議：眼鏡・名札・スニーカー・消えたリボン</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_4.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🔍 焼き直し会議：眼鏡・名札・スニーカー・消えたリボン</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_4.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>上がってきた絵を1枚ずつ見て、出す／焼き直すを判定する会議もやりました。今日ひっかかったのは、眼鏡を頭に上げたかったのに目にかかってしまったコマ、名札の文字が崩れた絵、部屋の中なのにスニーカーを履いている絵、そして物語の伏線として置いたはずの茂みのリボンが画面に写っていないコマです。</p>
 <p>もう一つ、髪型をお題にした企画は今回見送りました。三姉妹の髪型は学習データ側が持っているため、言葉で別の髪型に変えることができないからです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">1件目。眼鏡を頭の上に乗せてほしかったのに、しっかり目にかかってます。</div></div></div>
@@ -101,7 +101,7 @@
 <li><strong>技術メモ</strong>：よく起きる崩れ（眼鏡を直す仕草・名札の文字・室内での靴）は語彙メモに登録して次回から回避。伏線になる小物は写り込みを目視で確認してから次のコマへ。髪型のようにキャラの学習側が固定している属性は、指定では上書きできないため企画ごと別キャラに割り当てる。</li>
 <li><strong>ひとことまとめ</strong>：言葉で変えられない物は、頼む相手を変える。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🗂️ 同じ計画表を、みんなで同時に書かない約束</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_5.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🗂️ 同じ計画表を、みんなで同時に書かない約束</span></h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_5.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日の作業は「今日どの枠に何を出すか」という計画表をもとに動きます。ところが、その計画表をあちこちのスクリプトが直接書き換えていました。同時に書けば、当然あとから書いた方が前の内容を丸ごと消します。</p>
 <p>そこで書き込み口を共通の部品ひとつに集約しました。20本ほどのスクリプト、40箇所近くの書き込みを差し替えています。あわせて、手順書と経緯が同じ書類に混ざって読みにくくなっていたので、手順400行あまりと経緯700行あまりに分け、内容が食い違っていた5か所も決着させました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">ねえ、一冊のノートにみんなで書いて何が悪いの？　仲良しじゃん。</div></div></div>
@@ -126,7 +126,7 @@
 <li><strong>技術メモ</strong>：計画JSONの直書きを共通モジュール経由に統一（ロックファイルは O_EXCL で作成、放置対策に有効期限、待ち時間にも上限）。更新は全体保存ではなく指定キーのみ適用。手順と経緯はファイルを分離し、記述が食い違う場合は新しい方へ寄せて古い方は削除。</li>
 <li><strong>ひとことまとめ</strong>：入口を1つにすると、間違え方も1つで済む。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：どっち派会議</h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_6.png" alt="見きれない絵をスマホで仕分ける📱 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：どっち派会議</h2><figure class="article-figure"><img src="../heroes/2026-09-15_見きれない絵をスマホで仕分ける_6.webp" alt="見きれない絵をスマホで仕分ける📱 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>芋掘りの絵を描いていたら、そのまま芋の話で揉めはじめました。今日の議題はこちらです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい今夜の議題。焼き芋、ほくほく派？　それともねっとり派？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">ほくほく一択！　ほくほくって音がもう美味しいもん！　ぱかって割ったときに湯気がぶわーってなるやつ！</div></div></div>

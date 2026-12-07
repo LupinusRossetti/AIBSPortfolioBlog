@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回は出荷待ちゼロの決まりを作った回だったよね！あたし、あれから冷蔵庫の中もゼロにしてる！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_exasperated.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（呆れ）</span></div><div class="bubble">アイリスちゃん、それはただ全部食べてしまっただけですよね……。今日は餃子の漫画の検品と、新しい漫画の企画、それから配布ページのお話です。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">あと夜はドラクエ10の配信もしたよ。食べ物の話が多い回だから、お腹すいてる人は気をつけてね♪</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🥟 餃子の漫画動画を、別の目でまるごと検品</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_1.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🥟 餃子の漫画動画を、別の目でまるごと検品</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_1.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹が餃子を焼く短い漫画動画を仕上げました。各コマは画像生成で作り、原寸（拡大せずそのままの大きさ）で1枚ずつ見て合格を出したうえで、高解像度の4K版に差し替えています。
 さらに完成前に、作った本人とは別の担当に「欠点を探す役」として動画を見てもらいました。その指摘で、せっかくのパリパリの羽根の上に擬音や最後の吹き出しが乗ってしまっているコマが見つかり、羽根が見えるように位置をどかして作り直しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい実況いきまーす！ただいま餃子、フライパンの上でジュワ〜っと焼けております！</div></div></div>
@@ -28,7 +28,7 @@
 <li><strong>技術メモ</strong>：完成前に、制作の文脈を持たない別エージェントへ「書き換え禁止・読む／測る／フレーム抽出は可」という条件で敵対的レビューを依頼。吹き出し・擬音の配置は、そのコマの主役（今回は餃子の羽根）の領域と重ならないかをフレーム単位で確認する。各コマは原寸で合格判定してから4Kへ差し替え</li>
 <li><strong>ひとことまとめ</strong>：主役の上に文字を置かない。気づくのはいつも「別の目」</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_2.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_2.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>プロンプトと作例を配るページのために、試し焼き（本番前のお試し生成）をいくつか処理の行列に入れました。ところが、試し焼きの前に必要な「場面の設定ファイルを作る」という下準備の段を飛ばしてしまい、試し焼きが設定ファイルを見つけられずにまとめて止まってしまいました。
 原因は、段の順番を確かめずに行列へ積んだこと。設定ファイルを書いてから、あらためて試し焼きを入れ直しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_shy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（照れ）</span></div><div class="bubble">えー、今日のやらかしは……私です。下ごしらえをしないで、いきなりフライパンに火をつけました。</div></div></div>
@@ -48,7 +48,7 @@
 <li><strong>技術メモ</strong>：後段が前段の生成物（今回は場面の設定ファイル）に依存するジョブを行列へ積むときは、積む前に依存ファイルの存在を確認する。行列側でも「必要なファイルが無ければ理由を出して失敗する」作りにしておくと、壊れた出力が残らず原因もすぐ分かる</li>
 <li><strong>ひとことまとめ</strong>：積む前に、下ごしらえ済みかを確かめる</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ⚡ 新作の漫画は静電気と紙飛行機</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_3.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ⚡ 新作の漫画は静電気と紙飛行機</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_3.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の短い漫画動画の新作として、「静電気」と「紙飛行機」の2本の企画を仕上げました。企画とは、コマごとの場面・セリフ・見せ場をまとめた設計図のこと。
 どちらも、企画が決まりごとを守れているかを機械で確かめるチェックを通過（全部合格）し、静電気の回は最初のコマを生成の行列に入れたところまで進んでいます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">ではクイズです。新作の題材は2つ。冬になると増えて、触るとバチッとなるもの。もう1つは、折って飛ばす白いもの。さあ何でしょう？</div></div></div>
@@ -68,7 +68,7 @@
 <li><strong>技術メモ</strong>：企画（コマ割り・セリフ・見せ場）を構造化データで持ち、生成の前にルール検査（禁止モチーフ・セリフ長など）を通してから、最初のコマだけ先に行列へ流す。1コマ目の出来で画風や構図の方向を確かめてから残りを進められる</li>
 <li><strong>ひとことまとめ</strong>：設計図を合格させてから、1コマ目で様子見</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🍮 プリンアラモードといきもの図鑑の配布ページ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_4.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🍮 プリンアラモードといきもの図鑑の配布ページ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_4.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>作例の画像とプロンプト（画像を作るための指示文）をおすそわけする配布ページを2つ作りました。1つは、ComfyUIで作った三姉妹の「レトロ喫茶のプリンアラモード」のページ。もう1つは、GPTの画像生成で作った三姉妹の「いきもの図鑑」のページです。
 見る人が同じ雰囲気の絵を自分でも試せるように、作例と説明文をセットで並べています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">レトロ喫茶のプリンアラモードって、それだけで幸せになりませんか……？固めのプリンに、さくらんぼがちょこんと乗っていて。</div></div></div>
@@ -86,7 +86,7 @@
 <li><strong>技術メモ</strong>：作例は生成に使ったツール（ComfyUI／GPTの画像生成）ごとにページを分け、作例画像・プロンプト・説明文を1セットで並べる。ツールが違うと再現の手順も違うので、混ぜずに書き分けると読む人が迷わない</li>
 <li><strong>ひとことまとめ</strong>：作例は、レシピとセットで渡す</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🖌 お題企画の書道チャレンジにも参加</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_5.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🖌 お題企画の書道チャレンジにも参加</span></h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_5.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>SNSで開かれている「AIで書道」のお題企画に向けて、ルピナスが筆を構える絵をGPTの画像生成で作り、投稿の文章も手で書きました。
 もう1つ、別のお題企画向けの絵では、アイリスを小さくデフォルメして描く案が、うまく描けない題材として機械のチェックに止められたため、風船を持つ形に言い換えて作り直しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">（ナレーション風に）ここは山奥の書道教室。今日も一人の書道家が、静かに筆を取る……。</div></div></div>
@@ -105,7 +105,7 @@
 <li><strong>技術メモ</strong>：画像生成で崩れやすい題材を一覧にしておき、プロンプトを作る段で自動チェックして止める。止まったら、意図（かわいらしさ・にぎやかさ）を保てる別の小物に言い換えて作り直す</li>
 <li><strong>ひとことまとめ</strong>：描けない物は、描ける物に言い換える</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_6.png" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-11-08_餃子の羽根と吹き出しの陣取り合戦_6.webp" alt="餃子の羽根と吹き出しの陣取り合戦🥟 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は新作の企画にちなんで、冬にありがちなお悩みに三姉妹が答えます。</p>
 <blockquote>
 <p>相談：冬になると、ドアノブや車のドアに触るたびにバチッとなります。怖くて、触る前にいつも固まってしまいます。どうしたらいいですか？</p>

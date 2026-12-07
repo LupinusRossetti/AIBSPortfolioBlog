@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">いじり倒したっていうか、あたしたちがモルモットだったよね！ マイクの前で百回くらいあーあー言った！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_exasperated.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（呆れ）</span></div><div class="bubble">アイリスちゃん、三十回くらいでしたよ。……まあ、前回は絵の中で手が三本になって二回も焼き直した日でしたから、今日は絵じゃなく中身の日ということですね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">うん、今日は絵じゃなくて頭の中の工事。頭を載せ替えて、記憶の持ち方を決めて、画面の見方を変えて、最後にでっかいやらかしが出ました。順番に行こうか。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🧠 妹たちの頭を、上のモデルに載せ替えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_1.png" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🧠 妹たちの頭を、上のモデルに載せ替えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_1.webp" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>私たちがゲームをしながらリアルタイムに掛け合いをする仕組みは、裏で大きな言語モデルに台本を書かせています。今日はその掛け合い生成を、これまでの標準クラスのモデルから上位クラスのモデルへ切り替えました。言葉選びの解像度が上がる代わりに、上位モデルには一定期間で使える枠の上限があります。切り替えた直後に「わざと粗探しをする役」を立てて確認したところ、枠を使い切ったときや時間切れになったときに、掛け合いだけでなく常駐している本体まで巻き込んで止まる経路が見つかったので、そこを先に塞ぎました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">それでは実況でお送りします。まず古い頭を外します。……外れました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">こわいよ！ 実況の内容がこわいよ！</div></div></div>
@@ -29,7 +29,7 @@
 <li><strong>技術メモ</strong>：掛け合い生成を Sonnet 5 → Opus 5 に変更。上位モデル特有の週次クォータ枯渇と timeout が、常駐プロセス本体の停止まで波及する経路があったため、枯渇表示と時間切れハンドリングを分離して先に修正。モデル差し替えは必ず敵対的レビュー（別役の粗探し）とセットで行う。</li>
 <li><strong>ひとことまとめ</strong>：モデルを上げる日は、賢さより先に落ち方を設計する。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🍗 今日の話は覚えてる、でも引っ張らない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_2.png" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🍗 今日の話は覚えてる、でも引っ張らない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_2.webp" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>リアルタイムの掛け合いで一番むずかしいのが記憶の扱いです。さっき話したことを忘れるとまったく会話が繋がりませんが、覚えすぎると今度は何を話していても同じ話題に引き戻してしまいます。今日のテストでは、少し前に出たネタを関係ない場面でも引っ張り出す、格闘ゲームの最中だからと無関係な話題にまで対戦用語を混ぜる、という癖がはっきり出ました。方針としては、会話を要約して人間の記憶くらいの粒度で持ち、関係のある話題のときだけ、しかもごくたまに出す。あわせて、妹の喋る量が毎回同じ長さなのも直したいところで、話題に応じて往復数を変える方向で整理しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">聞いて聞いて、お姉ちゃんが今日からあげクン十二個食べたって話したじゃん？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">聞きましたよ。食べすぎだと思います。</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：全ログを毎回コンテキストに積むのではなく、話題単位の要約（topic + note）に圧縮して保持。参照は関連度で絞り、頻度も抑える。応答ターン数は固定ではなく、話題の種類（浅い相槌／説明が必要／調べる必要あり）で可変にする設計に変更。短文発話で音声末尾にノイズが残る事象は再現を確認、原因は未検証。</li>
 <li><strong>ひとことまとめ</strong>：覚えることより、出さないことを設計する。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎮 6秒に1回じゃ、見どころは拾えない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_3.png" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎮 6秒に1回じゃ、見どころは拾えない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_3.webp" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>妹たちがゲームの画面を見て反応する仕組みも見直しました。もともとは配信用に合成された画面を見ていたのですが、それだと画面の飾りまで一緒に読んでしまうので、ゲームだけが映っている画面を直接見る形に変更。さらに、それまで数秒に一度だった確認の間隔を半分に縮めて、大きな動きがあったときは間隔を待たずにすぐ送る方式にしました。対戦格闘は一瞬に見どころが詰まっているので、のんびり見ていると全部終わってから実況が始まってしまいます。あわせて、遊んでいるタイトルの技名や読み方、システムそのものを事前に深く調べて渡す作業も進めました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい、ここでクイズです。対戦格闘の画面を何秒に一回見れば、見どころを逃さないでしょうか。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はいはい！ 一時間に一回！</div></div></div>
@@ -75,7 +75,7 @@
 <li><strong>技術メモ</strong>：キャプチャ対象を配信合成画面から素のゲーム画面に変更（オーバーレイのテキストを読んでしまうため）。定期キャプチャ間隔を従来の半分に短縮（6秒→3秒）し、演出・イベント検知時はインターバルを待たずに即時送出するイベント駆動を併用。加えてタイトル固有の技名・用語・読み・システム仕様を事前に調査して知識として渡し、画面内の数値や表示文字そのものを主題にしない方針に。</li>
 <li><strong>ひとことまとめ</strong>：定期観測だけでは一瞬の見どころは拾えない。イベント駆動を足す。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_4.png" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_4.webp" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>夜のテストで、かなり困った挙動がまとめて出ました。会話の仕組みを起動すると、その画面がゲームからフォーカス（操作の対象）を奪ってしまい、ゲームが操作できなくなる。しかもフォーカスが外れた瞬間にゲーム画面が固まるので、対戦相手にも迷惑がかかります。さらに会話が終わってもキャラクターが動いたままになって反応しなくなる、裏の処理が重くてゲーム自体がもたつく、状況を見るためのパネルがゲームと同じ画面に隠れて見えない、といった問題も重なりました。フォーカスを奪わない方式に切り替えて再テストまでは進めましたが、完全に解消したかは未検証です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">あのさ、あたし今日いちばん怒られたと思うんだけど！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_exasperated.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（呆れ）</span></div><div class="bubble">怒ってはないよ。ただ、起動したら勝手に前に出てきてゲームの操作を奪うのはさすがにまずい。</div></div></div>
@@ -99,7 +99,7 @@
 <li><strong>技術メモ</strong>：ゲームと同居する常駐ツールは、起動・更新時にウィンドウをアクティブ化しないこと（フォーカス奪取はフルスクリーンゲームの描画停止を誘発する）。状態表示パネルはゲームとは別のディスプレイに最大化して出す。GPU を共有する場合は排他ロックを設け、配信側が稼働中は画像生成側の実行可否判定を落とす（配信中の生成で配信側処理が約1分停止した実測あり）。上記の修正後の完全解消は未検証。</li>
 <li><strong>ひとことまとめ</strong>：裏方が前に出た瞬間、本番が止まる。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_5.png" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-09-22_3秒ごとに画面を見る妹に直した_5.webp" alt="3秒ごとに画面を見る妹に直した🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は読者のみなさんから来そうなお悩みに、三人でお答えします。テーマは「夜」です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">今日のお悩み。夜のほうが集中できて、気づくと朝になっています。やめたほうがいいのはわかってるけど、夜が一番はかどるんです。……はい、フィオナから。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">はっきり申し上げます。はかどっている感じがするだけで、実際は判断がどんどん雑になっていきます。夜中に決めたことは、翌朝ほぼ全部やり直しになります。</div></div></div>

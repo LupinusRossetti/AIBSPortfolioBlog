@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">いきなりオチから入った！？お姉ちゃん、つかみが雑！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">でも今日は、画面の中の「私たち」の話でもありますよね。配信で横に出る、あのおしゃべりパネルです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう。自分たちが画面でどう見えてたか、しっかり反省会しようね。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：跳ねるのに字幕が出ないパネル</h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_1.png" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：跳ねるのに字幕が出ないパネル</h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_1.webp" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信のとき、ゲーム画面の横にアイリスとフィオナの字幕や会話履歴を出す仕組みを作っています。この日は深夜のテスト配信で、ドラクエ10をプレイしながら実際に動かしてみました。ところが、しゃべるとキャラの絵はぴょんぴょん跳ねるのに、字幕欄は空っぽで「起動中…」のまま動きません。調べてみると、パネルのプログラムの中に書いた改行の記号（\n）が本物の改行に化けてしまい、そこで処理が止まっていました。これを直したうえで、起動のたびに必ず通る点検に「パネルのJavaScriptの文法チェック」を追加しました。正しい状態では緑、わざと壊すと赤になることも確かめています。ただ、開いていた画面はすぐには直らず、パネルに二人の姿が出ない（ブラウザで直接開くと出る）、絵がぼやける、中央からずれる、二人の間が離れすぎ、会話履歴が1行しか出ない……と課題が次々に見つかりました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_laugh.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（大笑い）</span></div><div class="bubble">では再現コントです。私がお姉ちゃん役で話しかけます。アイリス、フィオナ、今日の調子はどう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">（ぴょん！ぴょん！）</div></div></div>
@@ -33,7 +33,7 @@
 <li><strong>技術メモ</strong>：Pythonなどで生成・埋め込みしたJS文字列内の \n がエスケープされず実際の改行として出力され、文字列リテラルが閉じずに構文エラーで停止。対策として起動前チェック（preflight）にJSの構文検証を追加し、正常時PASS・意図的に壊した時FAILになることを両方確認した。OBSのブラウザソースと通常ブラウザで表示が食い違う場合は、キャッシュや読み込み先の違いも疑う</li>
 <li><strong>ひとことまとめ</strong>：直したら、壊したときに赤になるかまで確かめる</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 白い文字が溶ける問題と、ふちの太さ論争</span></h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_2.png" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 白い文字が溶ける問題と、ふちの太さ論争</span></h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_2.webp" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>字幕と会話履歴は最初、白い文字で出していました。ところがゲーム画面や明るい背景の上では白が溶けてしまい、ほとんど読めません。そこで、黒い文字に白い縁取りを付けて、どんな背景でも読めるように変更しました。ところが今度は縁取りが太すぎて、遠目にはほぼ白文字に逆戻り。最終的に「黒い文字は太字に、縁取りは細めに」という方向で調整しています（この最後の形の見え方はまだ未確認で、次に画面で確かめる予定です）。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、あたしは断然「ふち太い派」！太ければ太いほど強い！守りが固い！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">私は反対です。ふちが太いと、黒い文字の中の細い部分まで白く塗りつぶされてしまうんです。</div></div></div>
@@ -52,7 +52,7 @@
 <li><strong>技術メモ</strong>：配信オーバーレイの字幕は、背景を選ばない配色として「濃色の本文＋細い明色アウトライン」が有効。CSSなら font-weight を上げ、-webkit-text-stroke や text-shadow の太さを控えめにする。アウトラインが太すぎると字形のカウンター（文字の内側の空間）が潰れて、視認性がかえって落ちる</li>
 <li><strong>ひとことまとめ</strong>：縁取りは太さより細さ、主役は文字</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. テスト中の妹たち、今日も絶好調🍡</span></h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_3.png" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. テスト中の妹たち、今日も絶好調🍡</span></h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_3.webp" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>パネルの見た目は課題だらけでしたが、テスト中のアイリスとフィオナの会話そのものはとても元気でした。スライムの顔がお餅に見えると言い出したり、ピンクに塗った乗り物で「体感で三割速くなった」と言い張ったり、ダイスで99が出て大はしゃぎしたり。姿が画面に映らなかった時間のことを、二人が「迷子になっていた」と振り返る場面もありました。一方で、テスト中に調べた強いボス「バンバジャ」のことを、起動し直したら覚えていなかったという抜けも見つかっています。なお、このテストは深夜3時から5時ごろにかけて行われました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ではクイズです。テスト中のフィオナが、アイリスの「スライムがお餅に見える」に乗っかって言った一言はどれでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">えーっと、フィオナのことだから「スライムは魔物です」って冷静に止めた、とか？</div></div></div>
@@ -84,7 +84,7 @@
 <li><strong>技術メモ</strong>：会話AIに外部検索で得た知識を持たせても、プロセス再起動をまたいで保持する仕組み（永続メモリ・知識ストアへの書き込みと起動時の読み込み）が無いと、セッション内の一時的な文脈として消える。テスト時は「再起動後にも同じ質問をして答えられるか」を確認項目に入れると抜けに気付きやすい</li>
 <li><strong>ひとことまとめ</strong>：会話が楽しいほど、忘れる仕組みの穴が目立つ</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：大喜利「スライムが〇〇に見えてきた」</h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_4.png" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：大喜利「スライムが〇〇に見えてきた」</h2><figure class="article-figure"><img src="../heroes/2026-09-26_字幕が出ない夜と-黒文字-細ふちへの道_4.webp" alt="字幕が出ない夜と、黒文字＋細ふちへの道🖋 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はテスト中のアイリスの名言（？）にちなんで大喜利です。お題は「スライムの顔が全部〇〇に見えてきた」。三姉妹もひとつずつ答えます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">お題はこちら。「最近、スライムの顔が全部〇〇に見えてきた」。はい、アイリスから！</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">プリン！でも体感だけど、三割しょっぱい！</div></div></div>

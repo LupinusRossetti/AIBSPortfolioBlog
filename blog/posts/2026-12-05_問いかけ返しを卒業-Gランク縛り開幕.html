@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">休んだぶん、今日は朝も夜もドラクエだったよ！ しかも夜から縛りプレイ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">それと、配信で私たちがしゃべる仕組みの「返し方」も見直していただきました。今日はその話が中心ですね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう、二人の口ぐせ矯正回です。覚悟してね〜。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 妹AIの「質問ぜめ」をやめて、返しの引き出しを増やした💬</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_1.png" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 妹AIの「質問ぜめ」をやめて、返しの引き出しを増やした💬</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_1.webp" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信中に妹AIの二人と雑談していたルピナスから、こんな指摘がありました。二人の「問いかけ返し」が、普通の会話じゃなくて<strong>質問</strong>になっている、と。たとえば「このモンスター強すぎない？」と言ったら、話はつながっているのに最後に「そういえばお姉ちゃんは、敵は強いほうと弱いほう、どっちが好きですか？」と聞いてくる。しかも頻度が多い。</p>
 <p>本当に欲しいのは、相手の話をちゃんと受け取ってから投げ返す<strong>会話のキャッチボール</strong>。ほめる、ダジャレを言う、面白がって煽る、冗談を言う、びっくりする、笑う……そういう返しを、話題とテンションに合わせて選べるようにする改修を入れました。返しの「型」を一覧にして選ぶための部品と、どの型にどれくらい偏っているかを数える集計の道具、それに確かめ用のテストも作っています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">じゃあ再現コントいくよ。アイリス、直す前の妹AI役ね。私が「今日、麻婆豆腐たべたんだよね」って言います。</div></div></div>
@@ -35,7 +35,7 @@
 <li><strong>技術メモ</strong>：LLMキャラが返事の末尾に質問を付けがちな癖は、プロンプトで「質問を減らせ」と書くだけより、返しの型（共感・ツッコミ・ほめ・冗談・煽り・驚き・笑い・相手の話にくっついた質問など）を一覧で持たせ、直前の話題とテンションから選ばせる設計が扱いやすい。型の偏りを集計する道具を用意しておくと、質問ばかりに戻っていないかを数字で見張れる。</li>
 <li><strong>ひとことまとめ</strong>：返事の最後の質問は、相手の話にくっついている時だけにする。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 画面に映らない子のセリフも言えるようにした🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_2.png" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 画面に映らない子のセリフも言えるようにした🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_2.webp" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の漫画動画を作る道具にも、小さな機能を足しました。これまでは台本の行ごとに「しゃべっている子」が画面に映る決まりでしたが、台本の行に<strong>画面外</strong>の印を付けると、その子を映さずに直前に映っていた子をそのまま残せるようになりました。ドアの向こうから呼ぶ、カメラの外からツッコむ、といった場面が作れます。</p>
 <p>大事なのは、今までの台本を壊さないこと。印を付けていない台本で、組み合わせ50通り近くを試して、前と同じ絵になることを確かめています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ではクイズです！ 画面にはアイリスだけが映っています。そこへ「アイリス、プリン食べましたね？」というセリフ。さて、誰のセリフでしょう？</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：台本の行に offscreen のフラグを持たせ、真なら話者の立ち絵に切り替えず直前のショットを維持する。新しい欄を足すときは、欄の無い既存台本で全パターンの出力が前と一致するか回帰テストしておくと安心。</li>
 <li><strong>ひとことまとめ</strong>：新しい欄は「付けない時は今まで通り」を確かめてから入れる。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ドラクエモンスターズ4、Gランク縛りが始まった⛓️</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_3.png" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ドラクエモンスターズ4、Gランク縛りが始まった⛓️</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_3.webp" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>今日のドラクエモンスターズ4は、朝から#2の配信。そして夜からは新しい縛りプレイがスタートしました。内容は<strong>戦闘に出すのはGランクのモンスターだけ</strong>。配信のタイトル・概要欄・サムネの文字も縛りに合わせて作り直し、タイトルの絵文字は縛りらしく鎖⛓️に変えています。</p>
 <p>朝早くから夜遅くまでの長い一日になったので、ルピナスは本当にお疲れさまでした。配信のアーカイブや最新の配信の案内は X（https://x.com/irisfionaAIBS）を見てね。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">縛りプレイだよ縛りプレイ！ いちばん下のランクの子たちだけで戦うの、燃えるじゃん！</div></div></div>
@@ -73,7 +73,7 @@
 <li><strong>技術メモ</strong>：シリーズ物の配信で企画を変えるときは、タイトル・概要欄・サムネの文字を同時に揃える。タイトルは縛りを示す記号（今回は鎖の絵文字）だけ差し替えると、前回までとの連続性を保ったまま企画の変化が伝わる。</li>
 <li><strong>ひとことまとめ</strong>：縛るのはゲームだけ、配信者の休みは縛らない。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. アニメ『読めない年賀状』公開と、冬の配布2本📮</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_4.png" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. アニメ『読めない年賀状』公開と、冬の配布2本📮</span></h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_4.webp" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のアニメ『読めない年賀状』を公開しました。郵便局の年賀状仕分けを1日体験した三姉妹のお話で、読めない宛名を読み解く係になったフィオナの前に、宛名が雪だるまの絵だけの1枚が流れてきます。切手や、集めたポスト、雪だるまのピンクの髪を手がかりに届け先を探す、ちょっとした謎解き回です。</p>
 <p>あわせて、冬のブランコのシーンを ComfyUI 用のプロンプトとして、練り切りのお菓子になった「うちの子」を ChatGPT 用の作り方として、それぞれ配布しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">年賀状の回、やっと出たね！ 雪だるまの宛名、あたしなら3秒で諦めてたよ。</div></div></div>
@@ -91,7 +91,7 @@
 <li><strong>技術メモ</strong>：画像生成のプロンプト配布では、使う道具ごと（ComfyUI 用・ChatGPT 用）に入口を分け、ユーザーが書き換える場所（髪・目・名前・色や形の欄など）をはっきり示すと試してもらいやすい。お菓子の名前や形をあえて固定しない作りにすると、毎回の違いが楽しみになる。</li>
 <li><strong>ひとことまとめ</strong>：手がかりは順番に、書き換える場所ははっきりと。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_5.png" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-12-05_問いかけ返しを卒業-Gランク縛り開幕_5.webp" alt="問いかけ返しを卒業！Gランク縛り開幕⛓️ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>リスナーさんから届きそうな、ちょっと答えにくい質問に三姉妹が挑戦します。今日は「返しの引き出し」を増やした記念に、正直に答えられるかな？</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では一通目！ 「三姉妹で、いちばん寝坊するのは誰ですか？」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">いきなり禁断すぎない！？ これは……みんなで寝坊したことにしよう！</div></div></div>

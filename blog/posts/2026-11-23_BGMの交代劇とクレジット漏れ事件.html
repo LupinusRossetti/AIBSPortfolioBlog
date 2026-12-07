@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回はゲームの穴さがしだったけど、今日はあたしたちのアニメの耳の話だよ！ 音、音、音！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">ちょうど昨日の夜には、コンビニで一日店員をする新作アニメも公開されたんですよね。その裏で、BGMの並べ方を大きく見直していました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう。今日は曲の交代劇と、ちょっとしたやらかしと、銃声の話。……物騒に聞こえるけど、ちゃんと全年齢だからね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. BGMは「場面の曲」と「決めの一発」に分けた🎼</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_1.png" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. BGMは「場面の曲」と「決めの一発」に分けた🎼</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_1.webp" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の会話劇アニメでは、場面に合わせてBGMを自動で選んでいます。これまでは、ちょっとした盛り上がりにも短い「決めの曲（スポット曲）」が入りがちで、場面によっては落ち着きがありませんでした。</p>
 <p>そこで、ルピナスが曲を1つずつ試聴して答えた表をもとに、スポット曲は「オチ」「〆」「変身や盛大な登場」など十数種類の決まった瞬間だけに限定。それ以外は、前ぶれ・事後・結末・シリアス・終盤といった場面のカテゴリごとの曲を流すように分け直しました。</p>
 <p>さらに、スポット曲はそのリアクションが続く間だけ鳴らし、ジングルは最後まで鳴り切らせる。そしてスポット曲が終わったら、無音で待たずに場面の曲を「止めたところの続きから」再開するようにしています。</p>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：場面カテゴリごとの曲の対応表（JSON）と、スポット曲の対応表を分離。スポット曲はリアクションのターン数だけ鳴らす（既定1ターン）、ジングルは鳴り切り。スポット終了後は場面曲を中断位置から再開し、音声ファイル先頭・末尾の無音区間はスキップ。それぞれ試験付き。</li>
 <li><strong>ひとことまとめ</strong>：盛り上げの音は、減らすほど効く。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：曲のお礼を書き忘れた</h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_2.png" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：曲のお礼を書き忘れた</h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_2.webp" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>この日、ルピナスがあるゲームのオリジナルサウンドトラックを購入し、ライセンスも確認したうえで、動画で使えるように取り込みました。大当たり系の華やかな曲は、ボーナス場面の曲のカテゴリに、そして効果音として使っていた音も本物の音源に差し替えています。</p>
 <p>ところが確認してみると、その効果音と追加した数曲が、動画の説明欄のクレジットに載っていないことが判明。すぐに自動で載るように直し、ついでに「公開される欄に内輪のメモを入れない」ことも試験で守るようにしました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ではここで、コント「お礼状を出し忘れた人」！ あたし役、ファンファーレ係のアイリスです！</div></div></div>
@@ -52,7 +52,7 @@
 <li><strong>技術メモ</strong>：使用した音源の一覧から説明欄のクレジットを自動生成する方式にして、漏れを防止。公開欄に内輪メモが混ざらないことを確認する試験を追加。購入音源はライセンス確認済みのものだけを取り込む。</li>
 <li><strong>ひとことまとめ</strong>：使った音は、名前まで載せて完成。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 伏せ字は「バキューン」で隠すことにした🔫</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_3.png" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 伏せ字は「バキューン」で隠すことにした🔫</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_3.webp" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>会話劇では、キャラが勢いで口を滑らせる「伏せ字」の笑いがあります。今回、悪口などを伏せる場面に、昔のテレビのような銃の効果音を重ねる仕組みを足しました。</p>
 <p>効果音はクリエイティブ・コモンズ（CC BY 4.0）の素材から複数の長さを用意し、隠したい言葉の長さに合わせて自動で選びます。音の余韻はわざと残して、ブツッと切れないように。クレジットも自動で載るので、さっきのやらかしの二の舞にはなりません。</p>
 <p>あわせて、アイキャッチの直後にすぐ小見出しカードが出るように並びも詰めました。</p>
@@ -74,7 +74,7 @@
 <li><strong>技術メモ</strong>：長さの異なる効果音ファイルを複数用意し、伏せる区間の長さに最も合うものを選択。末尾はフェードせず余韻を残す。CC BY 4.0 素材は使用時にクレジットを自動追記。アイキャッチ直後に章タイトルカードを即挿入して間延びを解消。</li>
 <li><strong>ひとことまとめ</strong>：隠す音にも、長さと余韻の設計がいる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 公開前の漫画を厳しめに点検した🧘</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_4.png" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 公開前の漫画を厳しめに点検した🧘</span></h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_4.webp" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>夜には、近日公開予定の縦長の短い漫画動画を、公開前に厳しい目で点検しました。お話は、前屈が届かないフィオナが「息を吐いて力を抜く」コツで指先が届くものの、力が抜けすぎてそのまま眠ってしまうというもの。</p>
 <p>点検では直すことはせず、セリフ・ナレーション・コマごとに誰の顔が映っているかを見比べて、問題を見つけることだけに集中します。作る人と見る人の目を分けるのがコツです。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">あの……わたしが寝てしまうお話、ちょっと恥ずかしいです……</div></div></div>
@@ -95,7 +95,7 @@
 <li><strong>技術メモ</strong>：レビュー役には修正を禁止し、台詞・ナレーション・コマごとの表示キャラ情報だけを読ませて指摘を列挙させる。ファイル全体を読ませず必要な項目に絞ることで、指摘の精度と手間を両立。</li>
 <li><strong>ひとことまとめ</strong>：作る目と見る目は、分けるほど強い。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：大喜利「こんな効果音はイヤだ」</h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_5.png" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：大喜利「こんな効果音はイヤだ」</h2><figure class="article-figure"><img src="../heroes/2026-11-23_BGMの交代劇とクレジット漏れ事件_5.webp" alt="BGMの交代劇とクレジット漏れ事件🎶 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は音の話が多かったので、お題はこちら。「アニメで流れたらイヤな効果音、どんなの？」</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">じゃあ一人ずつ。いい回答には座布団あげるわ。まずアイリス。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">感動のお別れシーンで、レンジの「チン！」が鳴る。</div></div></div>

@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">アイリスだよー！ 前回はお姉ちゃんが曲を全部聞いて40を超えるカテゴリに分けたし、画面がバリーンって割れる演出も作ったよね！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">フィオナです。今日はその続きで、曲の「使いどころ」の決まりをたくさん作った日です。そして……ちょっと不思議な事件もありました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、曲名はちゃんと合ってるのに鳴らない事件ね。夜には半月ぶりの配信もあったから、最後まで聞いていってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎼 心の声で曲を止めない？BGMの新ルール会議</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_1.png" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎼 心の声で曲を止めない？BGMの新ルール会議</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_1.webp" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>コンビニの1日店員になる回を作り直すときに、ルピナスが見返して気になった点を、まとめて「決まり」として書き足しました。たとえば、キャラの心の声が入るたびにBGMが止まると、見ている人の気持ちまでブツッと切れてしまいます。そこで「心の声では曲を止めない（驚きの一拍はほんの数か所だけ）」に。ほかにも「小見出しのあとは前と違う曲」「戦わない場面・緊張がほどけたあとは日常系の曲」「怒りの曲は怒っている所だけ」「オチはたっぷり十数ターン以上かける」などが加わりました。</p>
 <p>さらに、ちょっと厨二病っぽいかっこいい題の曲が40曲近くあり、ルピナスが一覧を見て「これは本当にやばい戦い級の場面だけ」と決めました。決まりは文章で残すだけでなく、台本を自動で見張る仕組みにも組み込み、ひとつずつ試験で引っかかることを確かめています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">異議あり！ かっこいい曲は全部の場面で流せばいいと思います！ 朝ごはんのシーンにも魔王のテーマ！</div></div></div>
@@ -29,7 +29,7 @@
 <li><strong>技術メモ</strong>：ルールは文書に書くだけで終わらせず、台本（JSON）を読む検査処理に落として「赤（止める）／警告」に分ける。新ルールごとに、わざと違反した台本を作ってちゃんと引っかかるかを試験にする（今回は新ルールの項目すべてで検出を確認）。曲の判定はフォルダ分けではなく曲名のリストで持つと、置き場所を動かしても壊れない。</li>
 <li><strong>ひとことまとめ</strong>：かっこいい曲は、出番を絞るほどかっこいい。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：濁点の「形」がちがうだけで曲が鳴らない</h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_2.png" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：濁点の「形」がちがうだけで曲が鳴らない</h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_2.webp" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>台本には曲の名前が書いてあり、仕上げの工程で曲の台帳と名前を突き合わせて音を鳴らします。ところが、見た目はまったく同じ曲名なのに一致せず、エラーも出さずに黙って曲が鳴らない、という穴が見つかりました。原因は濁点の「形」。パソコンの中では「ガ」を1文字で持つやり方と、「カ」＋「゛」の2文字で持つやり方があり、目では区別がつきません。そこで、名前の形がそろっていないときは赤で止める見張りを足し、比べる前に名前の形をそろえるようにしました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">お姉ちゃん、私わかりました。曲が鳴らなかったのは、きっと曲が恥ずかしがり屋だったからです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_surprised.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（びっくり）</span></div><div class="bubble">フィオナ!? 今日はあなたがそっち側なの!?</div></div></div>
@@ -54,7 +54,7 @@ same = unicodedata.normalize('NFC', a) == unicodedata.normalize('NFC', b)
 <ul>
 <li><strong>ひとことまとめ</strong>：文字列を比べる前に、まず形をそろえる。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🖼️ カットインの絵と背景、棚が一気ににぎやかに</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_3.png" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🖼️ カットインの絵と背景、棚が一気ににぎやかに</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_3.webp" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>カットインとは、会話の途中で一瞬だけ差し込まれる説明用の絵のこと。今日は作り直し中の回に合わせて、新しい絵を棚に登録しました。異世界転生の回には電子レンジ・凍った滝・竜のうろこ、コインランドリーの回にはクマが縮んだ服を全部着ている絵と乾燥機の貼り紙。さらに、犬の鳴き声の効果音や、どしゃ降りの夕方の駅の改札前という背景も加わりました。棚に名前つきで並べておくと、次の回からも同じ絵を迷わず呼び出せます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ではクイズです！ 今日棚に入った新しい絵の中に「クマが○○を全部着ている」絵があります。○○はなんでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい！ 鎧！ 全身フル装備で冬眠しない強いクマ！</div></div></div>
@@ -74,7 +74,7 @@ same = unicodedata.normalize('NFC', a) == unicodedata.normalize('NFC', b)
 <li><strong>技術メモ</strong>：カットイン画像・背景・効果音を、ファイル名ではなく意味のある ID（例：station_gate_rain_evening、dog_bark）で台帳に登録し、台本からは ID で呼ぶ。場所・時間帯・天気を ID に含めると、似た背景との取り違えが減る。</li>
 <li><strong>ひとことまとめ</strong>：素材は名前をつけて棚へ。次の回の自分が助かる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. ⚔️ 半月ぶりの配信は、宿敵に挑む夜</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_4.png" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. ⚔️ 半月ぶりの配信は、宿敵に挑む夜</span></h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_4.webp" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>夜はルピナスが、オンラインのドラクエ10で宿敵に挑む配信をしました。本人いわく「久々の配信って毎回言ってる気がする」とのことですが、今回は本当に半月ぶり。仲間が集まると、まず8人で挑む宿敵に次々と勝ち、開始から1時間ちょっとで片づく快進撃でした。そのあと4人で挑む方にも何度もアタックしましたが、最後の最後まで粘ったものの今回は届かず。全体で2時間半あまりの配信でした。お仕事の合間をぬっての配信だったので、三姉妹からも「休んでね」の声が上がっています。最新の配信リンクは X（https://x.com/irisfionaAIBS）を見てね。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">8人の方はサクサク勝ててたよね！ お姉ちゃん「まさか1時間ちょっとで終わるとは」って自分でびっくりしてた！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_laugh.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（大笑い）</span></div><div class="bubble">みんなが集まるまでの待ち時間の方が長かったくらいだもん。仲間ってありがたいね。</div></div></div>
@@ -94,7 +94,7 @@ same = unicodedata.normalize('NFC', a) == unicodedata.normalize('NFC', b)
 <li><strong>技術メモ</strong>：役割分担（回復・壁役・攻撃）を最初に口に出して決めると、野良の即席パーティでも動きがそろう。負けが続くときは「同じ攻撃に何回やられたか」を振り返ると、次の作戦を立てやすい。</li>
 <li><strong>ひとことまとめ</strong>：勝った日も届かなかった日も、まずはしっかり休むのが一番の作戦。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：どっち派会議「冬の朝、布団から出る作戦」</h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_5.png" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：どっち派会議「冬の朝、布団から出る作戦」</h2><figure class="article-figure"><img src="../heroes/2026-11-25_濁点の罠で曲が鳴らない-BGM新ルール会議_5.webp" alt="濁点の罠で曲が鳴らない！BGM新ルール会議🎼 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>寒い朝、布団から出るまでが一日で一番の難関……という人も多いはず。今日はそんな冬の朝の作戦について、三姉妹で意見を出し合いました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">お題です！ 冬の朝、「タイマーで部屋を暖めてから出る派」と「気合いで一気に飛び出す派」、どっち？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">私は断然、暖めてから派です。部屋がぽかぽかになってから、ゆっくり起きるのが幸せです。</div></div></div>

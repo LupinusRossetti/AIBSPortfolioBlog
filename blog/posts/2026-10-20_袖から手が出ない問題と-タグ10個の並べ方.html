@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">髪は片付いた！ だから今日は完璧な一日だったはず……なんだけど、お姉ちゃん、顔が笑ってない気がする。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日は髪のかわりに、腕と口元と投稿まわりが主役でしたね。しかも夜をまたいで、明け方まで作業が続いていました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、そこは最後にちゃんと叱るからね。じゃあ一本目は、アイリスの袖の中からいきましょう。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：また袖から手が出てない</h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_1.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：また袖から手が出てない</h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_1.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>Live2D は、一枚の絵をパーツに分けて動かす仕組みです。腕なら肩・ひじ・手首がそれぞれ別の部品で、動かしたときに部品どうしがズレると、袖口から手がのぞかなかったり、関節が変な角度に曲がったりします。今日、紹介動画を見たところで「また袖から手がちゃんと出ていない」「関節の動きがなんだか気持ち悪い」という指摘が入りました。前にも同じ種類のミスをしていたので、まさに再発です。そこで「人の腕は本当はどう動くのが自然なのか」を調べ直し、手元のモデルを実際に動かして撮った姿と見比べながら、モデルの版を何度も作り直しました。あわせて、投稿サイトに登録するアイリスのアイコン画像も、腕が物理的にありえない形になっていたので描き直しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">待って待って、あたしの手、また袖の中で迷子になってたの!? 何回目!?</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_exasperated.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（呆れ）</span></div><div class="bubble">まさにそれを言われたんだよね。「何回やるのこのミス」って。私も同じことを思いました。</div></div></div>
@@ -29,7 +29,7 @@
 <li><strong>技術メモ</strong>：Live2D で腕を回すときは、肩→ひじ→手首の順に回転量と開始タイミングを少しずつずらすと自然。袖と手を別パーツにしている場合、腕の角度ごとのキーフォームで手首が袖口の外に出ているかを、極端な角度でも必ず撮って確認する。</li>
 <li><strong>ひとことまとめ</strong>：手は袖の外へ、関節は順番に動かす。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 紹介動画パート2〜4、口元を厳しく検品🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_2.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 紹介動画パート2〜4、口元を厳しく検品🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_2.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>午後からは、アイリスの紹介動画の続き、パート2〜4を作りました。パート2は「いろんな表情」がテーマです。表情を切り替えるときは、照れ顔用・びっくり顔用などに描き分けた口の部品と、ふだんの口の部品を、透明度で入れ替えて見せています。この入れ替えが少しでもズレると、口が二重に見えたり、口の下に変な線が出たりします。そこで、作った動画を「わざと粗を探す」役のAIに何度も見てもらい、照れ顔で口の下に線が見える・表情の切り替えで口が二重になる・びっくり顔の間は話していても口が動かない、といった問題を洗い出しました。明け方に回したパート4の最終チェックでも、びっくり顔の場面で口が2秒近く固まるところがまだ1か所見つかっています。また、アイリスで積み重ねた失敗と「最初からこうすべきだった」ことを、次のキャラクターを作るための手順書としてまとめました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここはクイズにしましょう。第1問。びっくり顔のアイリスが「ゆっくりね」と言いました。でも口は動きませんでした。なぜでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">はい！ びっくりしすぎて、口があいたまま固まったから！</div></div></div>
@@ -52,7 +52,7 @@
 <li><strong>技術メモ</strong>：表情差分の口を不透明度のクロスフェードで入れ替えると、中間で二重に見えやすい。切り替えは短く、または片方を先に消してから出す。描き切りの口（驚きの o 口など）は口の開閉パラメータに連動しないため、話す場面では開閉できる口の形を別に用意する。検品は表情×（黙る・話す半分・話す全開）の止め絵の格子で行うと漏れにくい。</li>
 <li><strong>ひとことまとめ</strong>：表情の口は、切り替えの一瞬と話している最中まで見る。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 投稿画面はボタンの手前まで、タグは10個の優先順で🏷️</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_3.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 投稿画面はボタンの手前まで、タグは10個の優先順で🏷️</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_3.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>AIイラストを投稿できるサイト3つに、作品を出せる流れを整えました。まずはブラウザを自動で操作して、タイトル・本文・タグ・キャラクターの選択などを埋め、「あとは投稿ボタンを押すだけ」の状態まで持っていけるかを、サイトごとに1件ずつ確かめました。そのうえで、スマホの確認アプリで「投稿OK」を押したものだけが、3サイトに出ていく仕組みにしています。途中で、アプリに「タイトルを上書き」ボタンはあるのに入力欄が無い、上書きしたタイトルより前のタイトルで投稿されてしまう、アイリスの作品がサイト内のまとめ（コレクション）に入っていない、といった穴が見つかり、ひとつずつ直しました。さらに、ウインクしている絵なのに表情のタグが無く、ステッキや時計塔の背景のタグで10個の枠が埋まっていたことから、タグを選ぶ順番をルールにしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ここは討論にしましょう。お題は「タグ10個の席、誰を優先して座らせるか」。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そんなの決まってる、ステッキでしょ！ 魔法少女の命だよ？ 時計塔もかっこいいし！</div></div></div>
@@ -73,7 +73,7 @@
 <li><strong>技術メモ</strong>：タグの選定順＝必須タグ→テーマ→表情→ポーズ→服装→背景・持ち物。自動入力は投稿ボタンの直前で止め、押した記録と投稿URLを残して二重投稿を防ぐ。承認ボタンを押したときは、未保存の編集内容を先に保存してから送る順番にする。</li>
 <li><strong>ひとことまとめ</strong>：タグは見つけてもらう言葉から先に。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 紹介ポストは1サイトずつ順番に📣</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_4.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 紹介ポストは1サイトずつ順番に📣</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_4.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿サイトに出した作品を、SNSで「こんな絵を出したよ」と紹介する投稿の仕組みも作りました。3サイト全部に出しているので、毎回3つのリンクを並べたくなりますが、それだとお知らせがしつこく感じられます。そこで、リンクは1つだけにして、出すサイトを順番に回し、5回に1回だけ3サイトを全部並べる形にしました。ハッシュタグは「#AIイラスト」と「#AIart」を入れますが、トピックタグを1投稿に1つしか付けられないSNSでは「AIイラスト」をタグにして、「#AIart」は本文に書くことに決めています。作ったあとは、粗探し役のAIに5回ほど見直してもらい、ボタンの二度押しで同じ投稿が予約されないか、などを直しました。ついでに、返信文がまとめて1行になって改行されていなかった問題も、「1行に1文」で書く決まりにして解決しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ聞いて！ 3サイトに出したなら、毎回3サイトとも宣伝すればいいよね？ 宣伝は多いほうが元気でしょ！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">それがね、毎回サイトへ誘導してばかりだと、やりすぎに見えちゃうんだよね。友達が毎日「うちのお店来て」って言ってきたら、ちょっと疲れない？</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：紹介先のリンクは1投稿1件・サイトをローテーションし、5回に1回だけ全サイトを並べる。トピックタグが1つまでのSNSは主タグ1つ＋本文にサブタグ。予約処理はボタン二重押し対策として、ファイルロックと「予約済み」の即時記録を入れる。改行の崩れは、まず元の文字列に改行が入っているかを確かめる。</li>
 <li><strong>ひとことまとめ</strong>：宣伝は控えめに、でも全サイトに順番が回るように。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. ボウリング漫画の5コマ目、レーンが浮いてた🎳</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_5.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. ボウリング漫画の5コマ目、レーンが浮いてた🎳</span></h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_5.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のボウリング漫画では、5コマ目の絵に「レーンが足元より上にあって不自然」という指摘が入りました。画像生成AIは、人物とまわりの床の位置関係を取り違えることがあり、今回はボールを転がすレーンが、立っている床より高い場所に描かれていました。場面の説明を直して、2コマ目と5コマ目を作り直しています。あわせて、旅行ガイドブック風と、性格診断のパフェ風のプロンプト配布もそれぞれ用意しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここはコントにしましょう。舞台はボウリング場。アイリス、投げてみて。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">よーし、いくよ！ 助走して、ボールを……あれ？ レーンが、あたしの腰のあたりにある。</div></div></div>
@@ -111,7 +111,7 @@
 <li><strong>技術メモ</strong>：人物と床・地面の高さ関係が崩れたら、プロンプトに足元との位置関係（同じ高さ・足元に向かって伸びる等）を明示し、カメラの視点（目線の高さ・やや見下ろし等）も合わせて指定すると安定しやすい。</li>
 <li><strong>ひとことまとめ</strong>：床の高さも、言わないと伝わらない。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_6.png" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-10-20_袖から手が出ない問題と-タグ10個の並べ方_6.webp" alt="袖から手が出ない問題と、タグ10個の並べ方🧤 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はリスナーさんから届きそうなお悩みに、三姉妹がアドバイスします。お題は「気をつけているのに、同じミスを何回もしてしまいます。どうしたらいいですか？」</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">これは……今日のわたしたちにも、ちょっと刺さるお悩みですね。袖の手とか。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">任せて！ あたしのおすすめは、手のひらにメモ！ 見たら絶対思い出す！</div></div></div>

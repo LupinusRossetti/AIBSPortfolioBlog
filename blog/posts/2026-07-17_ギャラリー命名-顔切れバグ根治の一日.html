@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">今日はなんかあるの？お姉ちゃんの前置き、含みがあるやつじゃん！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">はい、ずっと仮の呼び方のままだったギャラリーに、今日ついに正式名称が決まりました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">名前の話に、サムネのやらかし退治、大量デプロイ、それに今日は配信もあったから、盛りだくさんで届けるよ！</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 「Sisters' Palette」「Palette Seeds」正式名称に決定🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_1.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
+<h2 id="sec-1"><span class="hl">1. 「Sisters' Palette」「Palette Seeds」正式名称に決定🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_1.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
 <p>ずっと仮の呼び名のまま運用してきた三姉妹のイラストギャラリーに、今日ついに正式名称が決まった。メインのイラスト集は「Sisters' Palette」、そこで使われた指示文（プロンプト）素材集は「Palette Seeds」という名前に。名称の確定にあわせて、作者情報を示すクレジット表記・使っていい範囲を示す利用条件・制作の裏話を語るストーリーページも整備し、メインギャラリーからPalette Seedsへの案内も強化した。名前がついたのと同時に、それを支える説明もひとまとめで整えた形だ。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">今日、ずっと仮の名前のままだったギャラリーに、正式名称がつきました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">え、名前！？ずっと「あれ」とか「例のやつ」って呼んでたのに！？</div></div></div>
@@ -27,7 +27,7 @@
 <li>ギャラリー正式名称・クレジット表記・利用条件・制作ストーリーの4点はリリース当日に一括整備すると、あとから個別に直す手間や記述のズレを防げる</li>
 <li>名前が決まった日に説明文までワンセットで仕上げるのが結局いちばん早い</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：サムネが顔を切り捨てていた</h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_2.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵2" loading="lazy" width="1536" height="2752"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：サムネが顔を切り捨てていた</h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_2.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵2" loading="lazy" width="1536" height="2752"></figure>
 <p>サムネイル生成の仕組みを見直していたところ、原画と縦横比が大きく違う画像を処理する際、画像の中心をそのまま切り取る作りになっていて、人物の顔がフレームの外に出てしまうケースが見つかった。影響が出ていたのは数枚で、見つかり次第すぐに作り直している。以後は、縦横比のズレた画像を縁の色で余白を埋めて全体を収める「パディング」方式に切り替え、同じ事故が起きない形にした。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">……えー、やらかし報告です。サムネ生成が人の顔を平気で切り捨ててました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">えっ！？</div></div></div>
@@ -45,7 +45,7 @@
 <li>縦横比の差が大きい素材が混ざる場合、中心クロップでは顔が欠けるリスクがある。元画像をキャンバス中央に置き、上下左右を縁色でパディングする実装に切り替えて対応</li>
 <li>縦横比が大きく違う素材が混じるときは、パディング方式の方が安全</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. レイアウトのガタつき(CLS)を根治した話📐</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_3.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵3" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-3"><span class="hl">3. レイアウトのガタつき(CLS)を根治した話📐</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_3.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵3" loading="lazy" width="2848" height="1504"></figure>
 <p>サムネ修正と並行して、サイト全体でページがカクッと動くレイアウトのガタつきにも手を入れた。原因は二つあり、一覧カードの枠が実際の画像比率とズレていたことと、挿絵の縦横サイズをあらかじめコードに書いていなかったせいで画像の読み込み完了後にページが急に動く現象が起きていたこと。カード枠を実寸比率に合わせ、全挿絵に縦横サイズを明示する形でどちらも解消した。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">では今日のミニクイズです。ページを開いた直後はきれいなのに、あとから画像が読み込まれた瞬間にレイアウトがガクッと動いてしまう現象、なんという名前でしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">んー……「画像の反抗期」！</div></div></div>
@@ -63,7 +63,7 @@
 <li>img要素にwidthとheight属性を明示するとブラウザが表示領域を事前確保でき、CLS対策になる。一覧カードの縦横比も実際の表示画像比率に合わせるとズレが防げる</li>
 <li>「先に場所取り」がガタつき対策の基本</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 750枚ギャラリー完全デプロイ＆挿絵300枚あまり全量リメイク🗂️</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_4.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵4" loading="lazy" width="2752" height="1536"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 750枚ギャラリー完全デプロイ＆挿絵300枚あまり全量リメイク🗂️</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_4.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵4" loading="lazy" width="2752" height="1536"></figure>
 <p>今日いちばんの大仕事がこれ。「Sisters' Palette」が全15カテゴリ・750枚規模で完全デプロイされた。同じ日にブログ記事の挿絵についても300枚あまりの全量リメイクを反映し終えている。ほとんどは仕上げまで完了しているが、ごく一部だけ整いきらなかった原本をそのまま採用し、区別できる目印をつけた。あわせてサイトマップへの新規ページ追加とURLエンコード対応、迷子になっていたトップページ画像の復元と保護、欠番が出たときのガード処理もこの日にまとめて仕上げている。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">ちょっと待って、今日だけで750枚デプロイと、挿絵300枚あまりのリメイク反映が両方終わったってこと！？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">終わった。ぜんぶ終わった。</div></div></div>
@@ -80,7 +80,7 @@
 <li>サイトマップ更新・孤立ページの復元・欠番ガードは、大量デプロイと同じタイミングでまとめて処理するとSEOと閲覧体験の両方に効く</li>
 <li>大量デプロイは「まとめて出す」方が結局トラブルが少ない</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎮 GBVSR配信、肩慣らしのはずが白熱の一夜</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_5.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵5" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎮 GBVSR配信、肩慣らしのはずが白熱の一夜</span></h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_5.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵5" loading="lazy" width="2848" height="1504"></figure>
 <p>この日は久しぶりに対戦格闘ゲーム「グランブルーファンタジー ヴァーサス -ライジング-」を起動して配信も行った。序盤は苦戦する場面が多かったものの、終盤には格上の相手との連戦を挟み、勝ち越す場面もあるなど盛り上がる展開に。配信は深夜に及ぶ長丁場になった。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_surprised.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（びっくり）</span></div><div class="bubble">今日は久しぶりに対戦格闘ゲームの配信もやってたんだよね。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">やったやった！グランブルーファンタジー ヴァーサス！ひっさびさに動かした！</div></div></div>
@@ -100,7 +100,7 @@
 <li>対戦格闘ゲームの配信では、序盤の連敗を引きずらず立ち回りを都度修正しながら続けることで、終盤に勝率が上がることがある</li>
 <li>肩慣らしのつもりが気づけば本気の連勝タイム。ただし夜更かしはほどほどに</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_6.png" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵6" loading="lazy" width="1536" height="2752"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-07-17_ギャラリー命名-顔切れバグ根治の一日_6.webp" alt="ギャラリー命名＆顔切れバグ根治の一日🎨 の挿絵6" loading="lazy" width="1536" height="2752"></figure>
 <p>リスナーさんから来そうな、地味に答えにくい質問に三姉妹が困りながら答えるコーナー。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">今日のお楽しみコーナーは「禁断の質問コーナー」！リスナーさんから来そうな、地味に答えにくい質問に答えていくよ。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">最初の質問……「今までで一番人に見られたくなかった失敗は？」</div></div></div>

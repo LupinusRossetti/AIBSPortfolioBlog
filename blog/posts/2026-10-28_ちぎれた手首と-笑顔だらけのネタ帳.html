@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回はあたしの照れポーズの腕を、ひじから振り上げるように直したんだよね！で、今日も腕の話〜！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_exasperated.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（呆れ）</span></div><div class="bubble">はい……今日は、その腕がもう一段階ひどいことになっていたお話からです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">あとは、ネタ帳の笑顔インフレと、ハロウィンの仮装大会と、辞書のダイエット事件。盛りだくさんだよ。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：手を振ったら手首がちぎれた</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_1.png" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：手を振ったら手首がちぎれた</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_1.webp" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>アイリスの Live2D モデルでは、手を振る・ピース・ガッツポーズなどの決めポーズのとき、元の腕を「ポーズ用に描いた腕の絵」へ途中で丸ごと入れ替える作りにしています。ところが動画で見直すと、手を振る場面で手首が途切れて見える、休みの姿勢で肩の下の素肌が服のフリルの口に収まっていない、といった指摘がまとめて入りました。原因のひとつは、立ち絵の腕からポーズの腕へ「1こまでいきなり形が跳ぶ」こと。そこで今日は、立ち絵の前腕とポーズの前腕のあいだに中割りの前腕を2こま挟んでつなぐ版を作り、作った側の説明を信じない厳しい検品役に、こまを原寸で切り出して見てもらいました。検品の結果を受けた仕上げはまだ途中です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">ちょっと待って！あたし手を振ってただけなのに、手首がちぎれてたの！？ホラー映画じゃん！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ちぎれてたというより、腕の絵を入れ替える一瞬だけ、手首のところで形がズレて見えたのね。</div></div></div>
@@ -28,7 +28,7 @@
 <li><strong>技術メモ</strong>：パーツの差し替えでポーズを作る方式は、1フレームでの形の跳びが破綻として目立つ。差し替え前後の中間形状（中割り）を数フレーム挟む、回転の支点を肩ではなくひじに置く、肩と袖口の重なり（素肌が服の内側に入るか）を原寸フレームで確認する、の3点を検品の軸にする。検品は ffmpeg で該当秒数のフレームを切り出して等倍で見る（例：ffmpeg -ss 16.9 -i input.mp4 -frames:v 40 out_%03d.png）。</li>
 <li><strong>ひとことまとめ</strong>：差し替えは一瞬で済ませず、途中の形を見せてあげる。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. ネタ帳が笑顔に寄りすぎていた件</span></h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_2.png" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. ネタ帳が笑顔に寄りすぎていた件</span></h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_2.webp" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日のイラストの元になるネタ帳には、場面ごとに表情や構図を書いておく欄があります。点検してみると、表情の「笑顔」が全体の4割近くを占めていて、決めておいた上限の3割半ばを超えていました。さらに構図も、寝ころぶ・横向きに寝そべるといった横長の構図と、顔に寄った構図が足りていない状態。笑顔ばかりだと絵の印象がみんな同じになってしまうので、ネタ帳の書き直しを進め、構図が書かれていなかった一枠（スキー場のペアリフトの場面）にも、太ももあたりまで入れる構図をきちんと書き足しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、クイズです。うちのネタ帳で一番多かった表情はなんでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はいはーい！あたしの、ごはん待ちの顔！</div></div></div>
@@ -48,7 +48,7 @@
 <li><strong>技術メモ</strong>：プロンプトの素材帳に表情タグ（smile・blush など）と構図タグ（lying・on side・upper body・portrait・close-up・cowboy shot など）の出現割合を集計し、上限・下限を決めて検査する。偏りが出たら一度に全部書き換えず、毎朝決まった件数ずつ書き直して、その進み具合で警告の強さを変える運用にすると、直す手間と見張りの両立がしやすい。構図欄が空の枠は、それ自体を検査で赤にする。</li>
 <li><strong>ひとことまとめ</strong>：笑顔は大事、でも全部が笑顔だと笑顔が目立たない。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ハロウィンの企画に、ずらりと参加</span></h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_3.png" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ハロウィンの企画に、ずらりと参加</span></h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_3.webp" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、SNS で開かれているハロウィン系やテーマつきの企画に、三姉妹それぞれが10本あまりのイラストで参加しました。ルピナスはお店でいちばん大きな魔女帽子や猫耳の魔女、アイリスは癒やしの魔法陣を広げる支援部隊や蒸気の工場のメカニック、フィオナは魔王になったもしもの世界、包帯のゴシックドレス、黒い鎧の騎士など。さらに、絵の作り方を配る企画として、ComfyUI 用の夜の観覧車のレシピと、ChatGPT で自分の子の新作衣装をデザイナーのスケッチ帳風にする作り方も公開しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">今日のあたし、魔法使いになったりメカニックになったり、大忙し！ほっぺのすすは、がんばったしるし！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">私は、魔王の玉座に座りました……でも、こわい魔王にはなれそうにありません。</div></div></div>
@@ -69,7 +69,7 @@
 <li><strong>技術メモ</strong>：レシピ配布は、相手の環境の差を吸収する書き方が肝心。ComfyUI 用は「LoRA が無い人は髪の色と髪型の1行を差し替え、ある人はトリガー語だけ差し替え」と差し替え箇所を1行に寄せる。GPT 用は、参照画像＋名前＋テーマ・色・背景の欄だけを埋めれば動く穴埋め式にして、配布側の作例と同じ仕上がりに近づける。</li>
 <li><strong>ひとことまとめ</strong>：作った絵だけでなく、作り方も配ると遊びの輪が広がる。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし その2：控えの辞書が一瞬で痩せた</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_4.png" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし その2：控えの辞書が一瞬で痩せた</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_4.webp" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>画像生成モデルには、書いても理解してもらえない言葉があります。それを集めた「効かない言葉の控え」を辞書のように持っていて、プロンプトの点検に使っています。ところが、いくつもの検査を同時に走らせたとき、片方が控えを読みきれないまま書き戻してしまい、8千語あまりあった控えが300語足らずに上書きされていました。そこで、読めなかったときは書かない・書くときは一時ファイルに書いてから丸ごと置き換える、という形に直し、控えも元の量（8千5百語ほど）に戻しました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shock_horror.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（衝撃）</span></div><div class="bubble">お、お姉ちゃん……辞書が、薄くなっています。分厚い辞書が、パンフレットになっています。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">辞書がダイエット成功してる！何キロ痩せたの！？</div></div></div>
@@ -89,7 +89,7 @@
 <li><strong>技術メモ</strong>：複数プロセスが同じファイルを読み書きする場合、読み込みに失敗・不完全だったら書き込みを中止する。書き込みは一時ファイルへ書いて最後に os.replace で置き換える（同じドライブ内なら途中状態が見えない）。極端な減少（件数が急に数％になる等）を検知して書き込みを拒否する歯止めと、試験での再現も入れておく。</li>
 <li><strong>ひとことまとめ</strong>：同時に触るファイルは、書き上げてから差し替える。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_5.png" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-10-28_ちぎれた手首と-笑顔だらけのネタ帳_5.webp" alt="ちぎれた手首と、笑顔だらけのネタ帳😊 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日のお悩み：『趣味で絵を描いていますが、気づくといつも同じ表情・同じポーズばかりになってしまいます。どうしたらいいですか？』</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日のネタ帳のお話そのままですね。私からは、描いた絵を並べて、表情を数えてみるのをおすすめします。数えると、偏りがはっきり見えますから。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">えー、数えるのめんどくさいよ！あたしなら、サイコロ振って出た目で表情を決める！1が笑顔、6が魔王！</div></div></div>

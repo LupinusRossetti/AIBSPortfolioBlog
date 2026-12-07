@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回はまとめて片付けボタンを作ったのに、今日はその片付けたはずの棚がまた出てきたんだよね、お姉ちゃん！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_exasperated.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（呆れ）</span></div><div class="bubble">アイリス、いきなりやらかしから言わないの。……まあ、事実だから最初にやるんだけど。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">そのあとは、関所づくりと、新しい鍵のお話と、検査のお作法です。最後は一問一答もありますよ。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：消えたはずの期限切れフォルダ</h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_1.png" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：消えたはずの期限切れフォルダ</h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_1.webp" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>イベント向けに作った画像のうち、締め切りを過ぎたものは「期限切れ」として別の棚に入れていました。ところが、少し前に「期限切れの棚はなくして、全部『他サイト投稿用』に混ぜる」とルールを決めていたのに、レビューアプリでイベントと日付を選ぶ画面には、まだ期限切れの棚が顔を出していました。ルールと実装がずれていたので、アプリ側から期限切れの棚をなくし、ルールに合わせる形に直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">見て見て、日付の一覧に「期限切れ」ってまだいる！ おばけ？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">おばけじゃなくて、決めたことを画面に反映し忘れてただけ。ルールは紙に書いたのに、看板を外してなかったのね。</div></div></div>
@@ -25,7 +25,7 @@
 <li><strong>技術メモ</strong>：仕様変更のあとは、UIの選択肢・フォルダ構成・既存データの移し替えの3点をセットで確認する。UIだけ直すとデータが孤立し、データだけ移すとUIに空の選択肢が残る。</li>
 <li><strong>ひとことまとめ</strong>：ルールを変えたら、画面とデータを同時に引っ越す。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 2枚残ったままの絵は、どこからも出さない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_2.png" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 2枚残ったままの絵は、どこからも出さない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_2.webp" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>画像の見せ方を比べるために、同じ枠でA案とB案の2枚を用意することがあります。本来はどちらか1枚に絞ってから投稿するのですが、2枚残ったままの枠が、出荷ルートによってはそのまま流れてしまう可能性がありました。そこで「2枚残っている枠は、どの出口からも出さない」という関所を、承認・出荷・予約・仕上げなど全ての出荷ルートに付け、2枚かどうかの判定も1か所にまとめました。わざと複数枚で出したい場合だけは、専用の印を置いたときに通す例外にしていますが、A/Bの組は例外なしです。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">止まれーっ！ そこの2枚持ってる人、通さないよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_surprised.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（びっくり）</span></div><div class="bubble">えっ、私ですか？ ちゃんと額縁に入れて、きれいに並べてきたのですが……。</div></div></div>
@@ -44,7 +44,7 @@
 <li><strong>技術メモ</strong>：出荷経路が複数ある場合、ガードは全経路に置き、判定ロジックは単一モジュールに集約する。例外（意図的な複数枚投稿）はフラグファイルなど明示的な印でのみ許可し、A/Bペアは例外対象から外す。逆テスト（2枚残りを流して止まることを確認）も用意。</li>
 <li><strong>ひとことまとめ</strong>：関所は全部の出口に、判断する頭脳は1つに。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. X の公式APIデビュー、でも投稿はブラウザへ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_3.png" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. X の公式APIデビュー、でも投稿はブラウザへ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_3.webp" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はXの開発者登録をして少額のクレジットを入れ、公式APIが使えるようになりました。途中でアプリの権限を「読み取りのみ」から「読み書き」に変える必要もありました。ただ、APIは使った分だけお金がかかる仕組みなので、どこに使うかを一つずつ見直しました。結果として、投稿は自分の投稿がちゃんと出たかをAPIで確かめる仕組みと、自分の投稿の反応を公開から48〜72時間後に1回だけ読む仕組みをAPIで作り、投稿そのものは料金を確認したうえで元のブラウザでの予約投稿に戻しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ついに公式の鍵をもらったよ！ これで投稿も全部APIでシュバッとやろう！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">私は慎重派です。使った分だけお金がかかるなら、ブラウザでできることはブラウザのままがいいと思います。</div></div></div>
@@ -63,7 +63,7 @@
 <li><strong>技術メモ</strong>：従量課金APIは用途ごとに費用対効果を見る。投稿確認（verify）と自分の投稿のメトリクス取得（公開後48〜72hに1回）をAPI化、投稿はブラウザ予約に戻し、設定ファイルでモード切り替え可能にした。書き込み系を使う場合はアプリ権限をRead and Writeに変更する必要がある。</li>
 <li><strong>ひとことまとめ</strong>：APIは全部置き換えるより、確実さが欲しい所だけに。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 「0件見て合格」をなくす検査のお作法</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_4.png" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 「0件見て合格」をなくす検査のお作法</span></h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_4.webp" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>このシステムには、投稿文や画像をチェックする検査の仕組みがたくさんあります。でも、何かの理由で1件も調べられなかったとき、「問題は0件でした＝合格」と表示されてしまうと、実は何も見ていないのに安心してしまいます。そこで今日は、検査が必ず最後に「何件見たか」を1行で出すようにそろえ、0件のときは原則として警告にしました。あわせて、投稿できたかの確認でXへの確認が失敗したときは、合格ではなく赤で知らせる形に直しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">クイズです。検査の結果が「問題0件、合格！」でした。さて、安心していいでしょうか？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">はい！ 0件ということは、完璧ということですので、お祝いにケーキを焼きます！</div></div></div>
@@ -83,7 +83,7 @@
 <li><strong>技術メモ</strong>：検査スクリプトの末尾で検査対象数を必ず出力する共通関数（例：report_seen(n, what, ok_zero=False)）を用意し、ループ内でカウンタを増やす。n==0 はデフォルトで警告、0件が正当な検査のみ ok_zero=True で明示的に許可。外部確認が失敗した場合も「緑のまま何も見ていない」状態にせず赤にする。</li>
 <li><strong>ひとことまとめ</strong>：検査は結果だけでなく、何件見たかまで報告させる。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_5.png" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-30_0件見て合格-の罠と-公式APIデビュー_5.webp" alt="『0件見て合格』の罠と、公式APIデビュー🔑 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の投稿にちなんで、常連リスナーさんから来そうな質問に3人がテンポよく答えます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">では一問目。「秋の食べ物、ひとつだけ選ぶなら？」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">焼き芋！ ……って言いたいけど、それお姉ちゃんの今日の答えじゃん！</div></div></div>

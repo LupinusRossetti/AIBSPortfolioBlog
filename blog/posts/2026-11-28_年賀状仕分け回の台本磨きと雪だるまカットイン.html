@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回は曲のつなぎ目をひたすら磨いてたよね！あたし、まだ耳の中で無音の穴を探しちゃうもん。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日は音ではなく、台本と絵のお話です。年賀状の季節にぴったりの回を仕上げましたよ。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">しかも主役はフィオナ。アイリス、宛名を雪だるまで済ませた件、今日はちゃんと掘り返すからね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🗣️ 前提ゼロでも分かる台本に！年賀状回の書き直し</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_1.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🗣️ 前提ゼロでも分かる台本に！年賀状回の書き直し</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_1.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>今回のお話は「1日お仕事体験」シリーズで、三姉妹が郵便局で年賀状の仕分けを体験する回。主役は几帳面でのんびり屋のフィオナです。
 書き上がった台本をAIの脚本家役に通読してもらい、問題のあるセリフだけを直しました。いちばん優先したのは「初めて見た人でも、何の話で誰が何をしているか分かること」。
 特に見張ったのは、状況説明なしで結論から始まるセリフと、普通の前提（フリ）がないままいきなりボケるセリフです。ジャンルごとに守るべきルールも先に伝えてから直してもらいました。</p>
@@ -28,7 +28,7 @@
 <li><strong>技術メモ</strong>：リライト用プロンプトで検出対象に優先順位を付け、最上位を「前提不足」「フリ無しのボケ」に設定。ジャンル別の保護ルール（触ってはいけない箇所）を冒頭で明示し、問題のあるターンのdisplay_textだけを出力させる差分方式にした</li>
 <li><strong>ひとことまとめ</strong>：ボケはフリがあって初めてボケになる</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🎬 演出は3人審査！多数決で表情を直すしくみ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_2.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🎬 演出は3人審査！多数決で表情を直すしくみ</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_2.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>台本の次は演出のチェック。各セリフに付いている表情・立ち絵・衣装・画面演出・強調の赤文字が、その場面に合っているかを見直しました。
 ここで使ったのが「3人の独立レビュー」。3人のレビュー役がそれぞれ別々に場面を丸ごと評価して、2人以上が「この演出は合っていない」と判断した所だけ直します。1人だけの意見や、意見が割れた所はそのまま据え置き。直すときも、あらかじめ決めた選択肢の中からしか選ばないルールです。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">あたし思うんだけど、全部のセリフ笑顔でよくない？みんな笑顔なら平和じゃん！</div></div></div>
@@ -48,7 +48,7 @@
 <li><strong>技術メモ</strong>：1回の呼び出しの中でレビュアーA/B/Cを独立に判定させ、2/3以上が不適合とした行だけ出力。是正値は許可リスト（expression等の列ごとの候補値）に限定し、リスト外の値は使わせないことで暴走を防ぐ</li>
 <li><strong>ひとことまとめ</strong>：直す基準は「2人以上が気にしたら」</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ⛄ 雪だるまの年賀状3種と、背景の棚</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_3.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ⛄ 雪だるまの年賀状3種と、背景の棚</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_3.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>お話の冒頭、アイリスが宛名の代わりに雪だるまの絵を描いて済ませる場面があります。ここを見た人がすぐ分かるように、画面にぱっと差し込むカットイン（一瞬の挿し絵）として、雪だるまの年賀状を3種類用意しました。
 あわせて、郵便局らしさを出すために背景の棚の絵も追加。仕分けを待つ年賀状が並ぶ場所があるだけで、「ここは仕事場なんだ」と一目で伝わります。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">ふっふっふ。ではご覧ください、アイリス画伯の雪だるま三部作です！</div></div></div>
@@ -66,7 +66,7 @@
 <li><strong>技術メモ</strong>：セリフの要点を補強するカットインを同モチーフで複数バリエーション用意し、繰り返し登場時の単調さを回避。場所を示す背景素材を追加して、冒頭数秒で舞台設定が伝わる構成にした</li>
 <li><strong>ひとことまとめ</strong>：言葉で足りない所は、絵で一瞬見せる</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🧐 辛口の採点役に見せたら、合格ラインぎりぎり</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_4.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🧐 辛口の採点役に見せたら、合格ラインぎりぎり</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_4.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>仕上がった回は、まず短く見られるクイック版を作り、AIの採点役に「プロの編集者の目で、甘えなく厳しく」採点してもらいました。合格の条件は、10点満点で8.5以上、かつ「必ず直すべき所」がゼロであること。
 結果は8点台後半で、合格ラインをほんの少しだけ上回って合格。公開予定の枠に置くところまで進みました。あわせて、動画のタイトルや説明文も、中身に密着しつつ大げさになりすぎない形で用意しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">結果発表の前に聞くね。アイリスは何点だと思う？</div></div></div>
@@ -86,7 +86,7 @@
 <li><strong>技術メモ</strong>：本編の前に短いクイック版をレンダリングして採点。合格条件を「スコア閾値（8.5以上）」と「must_fix 0件」の2条件ANDにすることで、平均点が高くても致命傷が1つ残っていれば落とせる。採点対象の動画はハッシュ値を報告の先頭に書かせ、どのファイルを見たかを取り違えないようにした</li>
 <li><strong>ひとことまとめ</strong>：合格は「点数」と「致命傷ゼロ」の両方で決める</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🍵 新作3本の公開と、冬の配布プロンプト</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_5.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🍵 新作3本の公開と、冬の配布プロンプト</span></h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_5.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は新しい動画が3本公開されました。文化の日に三人で初めての茶道体験に挑むショート漫画、リビングいっぱいのドミノに挑むショート漫画、そしてアイリスのセーブデータが上書きされて重厚な企業ドラマ風の追及が始まる長めのお話です。
 さらに次の日に配るプロンプトとして、三姉妹のComfyUI用「ホットチョコ」と、画像生成AI向けの「クリスマスのくつ下」を用意しました。最新の公開情報は X（https://x.com/irisfionaAIBS）を見てね。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">茶道のお話、作法を予習していったアイリスちゃんが本当に可愛かったです。</div></div></div>
@@ -105,7 +105,7 @@
 <li><strong>技術メモ</strong>：配布プロンプトは使う生成環境ごとに分けて用意（ComfyUI向けはタグ寄り、対話型の画像生成AI向けは自然な文章寄り）。同じ題材でも書き方を環境に合わせると再現しやすい</li>
 <li><strong>ひとことまとめ</strong>：季節の小物ひとつで、絵の季節が決まる</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：年賀状大喜利</h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_6.png" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：年賀状大喜利</h2><figure class="article-figure"><img src="../heroes/2026-11-28_年賀状仕分け回の台本磨きと雪だるまカットイン_6.webp" alt="年賀状仕分け回の台本磨きと雪だるまカットイン⛄ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は年賀状にちなんだ大喜利です。お題はこちら：「宛名の代わりに絵を描いて出したら、なぜか届いた。何の絵だった？」</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい、回答をどうぞ。一番手はやっぱりこの人。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">相手の家の住所を、全部ドミノで描いた！</div></div></div>

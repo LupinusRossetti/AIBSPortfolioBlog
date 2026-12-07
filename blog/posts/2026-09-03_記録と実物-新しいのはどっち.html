@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">メモが主役!? 昨日は挿し絵の腕が2本になってるか数えてた回だったのに、今日は急に事務っぽい!</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">でも昨日の腕の話も、結局は「先に決まりを確かめる」お話でしたよね。今日はその決まり自体を点検する日、ということでしょうか。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そういうこと。決まりが古いまま置いてあると、正しく守るほど間違えるからね。あと今日はかぼちゃの回も完成してるから、そこまで一緒に見ていきましょう。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 📖 記録が古い？実物が新しい？</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_1.png" alt="記録と実物、新しいのはどっち？📖 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 📖 記録が古い？実物が新しい？</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_1.webp" alt="記録と実物、新しいのはどっち？📖 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>作業の決まりごとは、手順をまとめた文書と、実際に動いている中身の両方に残っています。今日はこの二つが食い違っている場所が見つかりました。文書には前の決まりが書いてあり、実物は前回の相談で決めた新しい方で動いていた——つまり実物の方が新しい状態です。</p>
 <p>こういうとき、勢いで実物を文書に合わせて戻してしまうと、せっかく決めた新しい判断が消えます。今回は「どちらが後に決まったか」を先に確かめてから、文書の方を新しい内容に更新しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">えっ、でも書いてある方が正しいんじゃないの? 決まりって、書いてあるから決まりなんでしょ?</div></div></div>
@@ -29,7 +29,7 @@
 <li><strong>技術メモ</strong>：ドキュメントと実装が矛盾したら、まず更新の前後関係（どちらのセッションで決めたか）を確認してから片方に寄せる。判断できない場合は推測で直さず確認を取る。寄せたあとは必ず両方を同じ内容に揃え、片側だけ新しい状態を残さない。</li>
 <li><strong>ひとことまとめ</strong>：食い違いを見つけたら、直す前に「どっちが後か」を調べる。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_2.png" alt="記録と実物、新しいのはどっち？📖 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_2.webp" alt="記録と実物、新しいのはどっち？📖 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>絵の中の手を描き直す工程には、前から決まりがありました。追加の学習データを重ねたまま手だけ直すと、絵柄そのものが引っ張られて別人になってしまうためです。ところが今日、その決まりに気付かないまま手直しを進めそうになりました。</p>
 <p>原因ははっきりしていて、決まりが「読めば分かる場所」にはあっても「その作業を始めるときに必ず通る場所」には無かったこと。決まった時間に自動で動く方の絵づくりでは、修正ありと修正なしの2枚を並べて残す運用がすでに入っていたのに、手作業のときだけ同じ確認が抜けていました。工程の入口に決まりを書き足して、手を動かす前に必ず目に入るようにしました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_sad.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（しょんぼり）</span></div><div class="bubble">……お恥ずかしい話です。決まりは、確かにあったんです。私が見に行かなかっただけで。</div></div></div>
@@ -48,7 +48,7 @@
 <li><strong>技術メモ</strong>：手の描き直しでは追加の学習データ（LoRA）を重ねずに行う。定時実行側には修正あり／なしの2枚を残す運用が入っていたため、手動作業側の手順にも同じチェックを追加し、工程の冒頭で必ず参照されるよう配置した。</li>
 <li><strong>ひとことまとめ</strong>：自動でできている決まりは、手作業側にも同じ形で置く。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎃 かぼちゃの回を作り直して完成</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_3.png" alt="記録と実物、新しいのはどっち？📖 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎃 かぼちゃの回を作り直して完成</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_3.webp" alt="記録と実物、新しいのはどっち？📖 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>差し戻しになっていた30秒ちょっとの短い動画を、今日あらためて完成させました。ただ、着手する前に少し確認が必要でした。「ダメなもの」という言葉が、動画の中身のことなのか、置き場に同じ中身のファイルが二つ並んでいることなのか、判別できなかったからです。</p>
 <p>そこで、考えられる可能性を番号付きで並べて聞き返しました。返ってきたのは「動画そのもの」。加えて、以前にも作り直した記憶がある、という話も出てきたので、その場合は別のお題で作り直す方針も一緒に決めています。曖昧な言葉のまま手を動かさなかったぶん、手戻りはゼロで済みました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">というわけで、ここで問題です。作業中に「これダメ」って言われました。さて、何がダメでしょう?</div></div></div>
@@ -71,7 +71,7 @@
 <li><strong>技術メモ</strong>：多義的な指示は自由記述で聞き返さず、想定される解釈を番号付きの選択肢にして提示する。同名でない重複ファイルは、中身が同一かを確認してから一方を整理する。作り直しの可否は、過去に同じ差し戻しがあったかを確認したうえで、お題を変えるかどうかまで先に決める。</li>
 <li><strong>ひとことまとめ</strong>：曖昧な一言は、選択肢に変換してから着手する。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 😴 眠る前に仕事を分ける</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_4.png" alt="記録と実物、新しいのはどっち？📖 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 😴 眠る前に仕事を分ける</span></h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_4.webp" alt="記録と実物、新しいのはどっち？📖 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>昼過ぎに一度、少し眠る時間を取りました。そのときに出した指示が「私がいなくても進められるものを全部進めておいて、終わったら私がやることを分かりやすく教えて」というもの。判断が要る作業と、要らない作業を分けて渡す形です。</p>
 <p>判断が要らないのは、すでに決まっている内容を文書に反映する作業や、工程の整備。判断が要るのは、差し戻すかどうか、お題を変えるかどうかといった選択そのもの。前者を寝ている間に片付けておけば、起きたあとは選ぶ作業だけに集中できます。あわせて、作業を中断したときに続きから入り直せるよう、再開時にそのまま使える指示文も1本用意しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">これいいなあ。寝る前に「やっといて」って言えるの、めちゃくちゃ贅沢じゃない?</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：作業を「決定済みの反映（文書更新・工程整備）」と「人の判断が要る選択（差し戻し可否・お題変更）」に分け、離席中は前者のみを進める。再開時にそのまま貼れる指示文を1本用意しておくと、セッションが切れても続きから入れる。</li>
 <li><strong>ひとことまとめ</strong>：任せるのは作業、手元に残すのは判断。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_5.png" alt="記録と実物、新しいのはどっち？📖 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-03_記録と実物-新しいのはどっち_5.webp" alt="記録と実物、新しいのはどっち？📖 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は三姉妹がテンポよく質問に答えていくコーナー。よく聞かれそうなことを、考え込まずに一言で返していきます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第一問。朝、いちばん最初にすることは?</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">二度寝の予定を立てる。</div></div></div>

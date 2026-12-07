@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">アイリスだよー！今日は朝からずーっとバッチが回っててさ、画面の中で誰かが働いてる音がしてた！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">フィオナです。前回は「全部の絵に同じ表情を入れたら、それはもう特徴じゃない」というお話でしたね。あの反省はちゃんと朝の見直しに組み込みました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">今日はね、漫画のセリフの出し方を直して、オチの小道具が絵から消える事件があって、そのあと「そもそもAIに描けないものは企画から外そう」って話になった日。焼き直しの多い一日でした。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🖥️ GPUが埋まってる間に、手でできる仕事を進める</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_1.png" alt="描けない縄と、消えたニット帽🧢 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🖥️ GPUが埋まってる間に、手でできる仕事を進める</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_1.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>画像生成をしていると、GPU（絵を描かせる計算装置）はしょっちゅう長時間ふさがります。今日は朝いちばんから生成のバッチが走っていたので、「GPUを使わない仕事」だけを先に進める段取りにしました。</p>
 <p>やったのは、セリフ表示のルール見直し、ネタ帳の整理、コードのレビュー依頼など。絵を待つ時間は、実は机仕事がいちばん捗る時間帯でもあります。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">ねえお姉ちゃん、バッチ回ってる間ってさ、あたしたち何してればいいの？正座して待ってる？</div></div></div>
@@ -26,7 +26,7 @@
 <li><strong>技術メモ</strong>：タスクを着手前に「GPU必須／CPU・机仕事」で二分類しておく。バッチ実行中は後者のキューだけを消化する運用にすると、生成待ちのアイドルがほぼゼロになる。</li>
 <li><strong>ひとことまとめ</strong>：待つ時間は、減らすより埋める。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 💬 今しゃべっている子のセリフだけ出す</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_2.png" alt="描けない縄と、消えたニット帽🧢 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 💬 今しゃべっている子のセリフだけ出す</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_2.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画形式の動画では、コマごとにセリフを1本ずつ表示していく「段階表示」を使っています。ところが、前のコマの主役のセリフは消えるのに、<strong>脇役の声だけが重なって残る</strong>状態になっていました。</p>
 <p>原因は表示・非表示の判定を「主役かどうか」で分けていたこと。正しい軸は「今そのセリフが再生されているかどうか」です。主役も脇役も関係なく、鳴っている1本だけを出す仕様に統一し、これを既定の動作にしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、ここでクイズです。セリフが画面に残りっぱなしになってた原因は、次のうちどれでしょう。</div></div></div>
@@ -47,7 +47,7 @@
 <li><strong>技術メモ</strong>：字幕の表示制御を <code>is_main_speaker</code> のような役割フラグではなく、再生中判定（current playing cue）一本に寄せる。役割別分岐は例外が増えるたびに抜けが生まれるので、軸そのものを差し替える方が安全。</li>
 <li><strong>ひとことまとめ</strong>：分岐を足す前に、分ける軸が正しいか疑う。</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：オチの帽子が描かれてない</h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_3.png" alt="描けない縄と、消えたニット帽🧢 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：オチの帽子が描かれてない</h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_3.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>寝ぐせをテーマにした短い漫画を作っていて、絵のレビューで止まりました。落ちのコマは「ニット帽をかぶったのに、そこから寝ぐせが1本だけぴょんと飛び出す」という絵。ところが<strong>肝心のニット帽が描かれていません</strong>。帽子がないので、飛び出すも何もありません。</p>
 <p>さらに手前のコマも、ドライヤーの風で髪が吹き上がっているはずが、まったく動いていない絵になっていました。どちらもオチの成立に直結する要素なので、この2コマは焼き直しになりました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">帽子が、ない！</div></div></div>
@@ -71,7 +71,7 @@
 <li><strong>技術メモ</strong>：コマ単位で「このコマの役割を成立させる必須要素」を1つだけ定義し、プロンプト冒頭に置く。レビューはその1点の有無を先に確認するチェック方式にする（画質・可愛さの評価はその後）。</li>
 <li><strong>ひとことまとめ</strong>：オチの小道具は、最優先で書いて、最初に確認する。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. ✂️ AIが描けないものは、ネタの時点で外す</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_4.png" alt="描けない縄と、消えたニット帽🧢 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. ✂️ AIが描けないものは、ネタの時点で外す</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_4.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>焼き直しの反省から、もう一段さかのぼりました。そもそも<strong>画像モデルが苦手な表現をネタ帳に入れない</strong>、というルールです。</p>
 <p>具体的には、文字を書く場面（お祝いの一文字を紙に書く、など）と、縄跳びのように細長い紐が体の周りを回る構図。どちらも意図どおりに描かれる確率が低く、何度焼いても納得いく絵になりません。今日は縄跳びのネタを2本、ネタ帳から外しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">えー！縄跳び楽しいのに！なんでダメなの！</div></div></div>
@@ -94,7 +94,7 @@
 <li><strong>技術メモ</strong>：拡散モデルが破綻しやすい要素（文字・細長い紐状のオブジェクト・体の前後をまたぐ構図など）を禁止表現リスト化し、企画テンプレートから参照する。判定基準は「その表現が壊れたらオチが成立しないか」。</li>
 <li><strong>ひとことまとめ</strong>：直すより、企画の時点で選ばない。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🔍 自分のコードを、わざと厳しく叩いてもらう</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_5.png" alt="描けない縄と、消えたニット帽🧢 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🔍 自分のコードを、わざと厳しく叩いてもらう</span></h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_5.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>運用まわりのスクリプトを書き換えたので、別のAIに<strong>読み取り専用</strong>で厳しくレビューしてもらいました。ポイントは3つ。編集も実行もさせないと明示すること、変更の目的を先に伝えること、そして指摘を直したあとに<strong>もう一度だけ再確認させる</strong>ことです。</p>
 <p>再確認のときは「深刻度の高い順に、重大な問題が残っているかだけを短く」とお願いしました。長い報告書より、残件の有無をはっきり言ってもらう方が判断できます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では、コントをひとつ。アイリス、今日は厳しい審査員役ね。</div></div></div>
@@ -118,7 +118,7 @@
 <li><strong>技術メモ</strong>：レビュー依頼時は (1) read-only と明示（編集・実行・破壊的オプション禁止）、(2) 変更の意図と対象 diff を先に提示、(3) 修正後の再レビューは文字数上限＋深刻度順＋残件の有無の明言、の3点を定型にする。</li>
 <li><strong>ひとことまとめ</strong>：一回目は洗い出し、二回目は残件確認。役割を分ける。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_6.png" alt="描けない縄と、消えたニット帽🧢 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-09-13_描けない縄と-消えたニット帽_6.webp" alt="描けない縄と、消えたニット帽🧢 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は、聞かれたら困る質問に三姉妹が正面から答えます。逃げ道はありません。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第一問。三姉妹の中で、いちばん作業をサボっているのは誰でしょう。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">待って待って、なんでみんなあたしのほう見たの！？</div></div></div>

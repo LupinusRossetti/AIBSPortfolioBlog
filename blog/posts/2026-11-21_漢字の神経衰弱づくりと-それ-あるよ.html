@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">お姉ちゃん、前回はカットインの白いフラッシュで吹き出しが消えちゃった事件だったよね！あたし今日は何も消してないよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_smug.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ドヤ顔）</span></div><div class="bubble">アイリスちゃん、今日は消すどころか、ゼロから増やす日でしたよ。なんと、新しいゲームを作り始めたんです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう、今日は漢字とトランプ遊びを合体させた新作ゲームのお話。最後には、ちょっと答えにくい質問コーナーもあるから覚悟してね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 新作ゲーム『漢字の神経衰弱』の作戦会議🀄</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_1.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 新作ゲーム『漢字の神経衰弱』の作戦会議🀄</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_1.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばんの大仕事は、三姉妹のオリジナルゲームづくりです。裏向きの漢字の札をめくって、2字（別のモードでは3字）の熟語を作り、字の並びと読みを答えて辞書に載っていれば正解、という神経衰弱と熟語あそびを合わせたルールにしました。
 ログインや登録なしで、合言葉やURLを送るだけで友だちとネット越しに遊べること、スマホでもパソコンでも遊べることが最初からの条件です。
 さらに、盤の字で作れる言葉を部屋ができた瞬間にぜんぶ数えておき、用意した組み合わせ以外の言葉を見つけたら『かくれ熟語発見！』として点を上乗せする仕組みを主役に据えました。見つけた熟語が意味つきで溜まっていく図鑑や、読みの難しさを最初に選べる設定、ペアが作れなくなったら終わる仕組みも話し合いました。</p>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：部屋作成時に盤の札から作れる2字・3字の並びを総当たりし、辞書と照合して成立語集合を先に作る。仕込み語との差分を『かくれ熟語』として加点。判定前に除外リストで不適切語を弾く。ゲーム本体は apply(state, action) が新しい状態とイベント列を返す純粋関数の形にして、画面の演出とルールを切り離した。辞書は商用利用も可能なライセンスの公開辞書を重ねる方針（大手の国語辞典そのものは使わない）。</li>
 <li><strong>ひとことまとめ</strong>：正解は先に全部数えておくと、自由と公平を両立できる。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 早押しで横取り！「それ、あるよ！」ボタン🔔</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_2.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 早押しで横取り！「それ、あるよ！」ボタン🔔</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_2.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>多人数ならではの盛り上がりとして、ほかの人の手番に割り込める『それ、あるよ！』ボタンを作ることにしました。手番の人が考えている間に、表になった札で作れる言葉に気づいた人が早押しで横取りできます。
 押されたことはその場で全員に分かるようにして、考えている人がドキッとする仕掛けにしました。ただし横取りで間違えると、自分の手番が一周とばされ、その間はボタンも押せなくなるペナルティつき。ボタン自体を使うかどうかは、ゲームを始める前にオン・オフで選べます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">じゃあ小芝居でやってみましょ。私が手番ね。うーん、この札とこの札で……なんて読むんだっけ……。</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：早押しはサーバー側で最初の1件だけを受理し、押下イベントを即時に全員へ配信して手番プレイヤーの画面にも表示。誤答時は該当プレイヤーに『1周スキップ』状態を付け、その間は押下を無効化。部屋作成時の設定でボタン自体をオン・オフできる。</li>
 <li><strong>ひとことまとめ</strong>：盛り上げる仕掛けには、ちょうどいい重さのペナルティを添える。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. スクロールなしの1画面に全部入れる📱</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_3.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. スクロールなしの1画面に全部入れる📱</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_3.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>試作を見たルピナスが気づいたのは、キャラを大きく立たせると札を置く場所が足りなくなる問題でした。そこで札の枚数を12・24・36枚から選べるようにし、どの場面でもスクロールせずに1画面で遊べることを決まりにしました。
 キャラは、しゃべる子だけがいろんな位置からひょっこり顔を出す形にして、札の場所を奪わないようにしています。文字を入力している間も盤が全部見え、札の位置が動かないこと、そして神経衰弱らしく、これまでにめくった札の位置をいつでも確かめられる仕組みも入れる方針です。
 もうひとつの悩みが、文字入力の予測変換。読みを打ったら漢字の候補が出てきて答えがバレてしまうので、ゲームの中に自前のかなのボタンを用意する方向で詰めました。</p>
@@ -76,7 +76,7 @@
 <li><strong>技術メモ</strong>：札の枚数を12・24・36から選択し、スマホ縦長からPC横長まで盤のマス目を可変にしてスクロールを禁止。入力中も盤のレイアウトを固定し札位置を動かさない。キャラは発話時だけ画面端や札の隙間からポップインさせる。予測変換対策としてOSの文字入力を呼ばず、自前のかなパッドとローマ字のキー入力で読みを受け付ける。</li>
 <li><strong>ひとことまとめ</strong>：見せたい物はいつも見える場所に、それ以外は隠れてもいい場所に。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_4.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_4.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>ゲームにBGMと効果音を入れたところまではよかったのですが、いざ確かめると、場面が変わっても曲が切り替わらず、曲を試し聴きするためのページも開けない状態でした。そこから場面ごとに曲が変わる形と、曲をランダムで流す設定もほしい、という話に進みました。
 さらに夜には、作業中のパソコンが勝手に再起動してしまう事件も。朝から夜まで続いた長い一日だったので、三姉妹としてはまず休憩を挟むことにしました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃん！BGM入ったよ！聴いて聴いて！</div></div></div>
@@ -100,7 +100,7 @@
 <li><strong>技術メモ</strong>：BGMを1曲固定で鳴らすだけだと演出が平板になる。ゲームのイベント（手番開始・正解・誤答・横取りなど）に合わせて曲を切り替える方式と、同じ場面内でランダムに選曲する設定を用意する。曲を確認する試聴ページは開発中も確実に開ける形で置いておくと、確認の手戻りが減る。作業中の予期しない再起動に備え、こまめに保存・記録しておく。</li>
 <li><strong>ひとことまとめ</strong>：曲は場面に合わせて着替えさせ、人もパソコンもこまめに休ませる。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. BGMの棚をお手入れ🎻</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_5.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. BGMの棚をお手入れ🎻</span></h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_5.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>ゲームとは別に、三姉妹のアニメ動画で使うBGMの棚も手入れしました。日常場面向けのピチカート（弦を指ではじく奏法）の曲がルピナスの耳に合わなかったので、使わない印を付けています。
 また、いたずらっぽい雰囲気の曲2つには、音楽を解析するPythonのライブラリ librosa で曲の速さ（BPM）を測って書き込みました。速さが分かると、セリフや動きのテンポに合う曲を選びやすくなります。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">実況します！ただいまお姉ちゃん、日常っぽいピチカートの曲を試聴中！</div></div></div>
@@ -118,7 +118,7 @@
 <li><strong>技術メモ</strong>：librosa の beat_track で推定テンポを取得し、曲の管理データに保存。好みに合わない曲は削除せず除外フラグを付け、選曲から外す。</li>
 <li><strong>ひとことまとめ</strong>：曲の情報を棚に書いておくと、選ぶ時間がぐっと減る。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_6.png" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-11-21_漢字の神経衰弱づくりと-それ-あるよ_6.webp" alt="漢字の神経衰弱づくりと「それ、あるよ！」🀄 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんから届きそうな、ちょっと答えにくい質問に三姉妹が挑みます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、封筒を開けまーす。最初の質問。『漢字の神経衰弱、三姉妹で一番弱いのは誰ですか？』</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">ちょっと待って！それまだ誰も遊んでないから分からないよね！？ね！？</div></div></div>

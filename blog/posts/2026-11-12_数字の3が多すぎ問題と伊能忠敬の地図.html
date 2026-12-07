@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">ふふ、思い出してくれる仕組みが効いていますね。それと、ホットケーキと落ち葉の漫画動画も公開されましたよ。アイリスちゃんが両方ともやらかしてる回です。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">やらかしてないもん！ホットケーキがちょっと旅に出ただけだもん！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">旅に出たホットケーキの行き先は動画で確かめてね。じゃあ本題、まずはアイリスの「3」の話からいこうか。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎲 なぜか「3」ばかり出てくる問題</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_1.png" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎲 なぜか「3」ばかり出てくる問題</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_1.webp" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>お姉ちゃん（ルピナス）と AI の妹二人が雑談する仕組みで、以前から気になっていた癖がありました。話の流れと関係なく「寝ぐせが三本」のように、<strong>数字の3を使って数を作り出す</strong>ことがやたら多いのです。材料にない数を勝手に作るのは、雑談としても不自然。そこで、出来上がったセリフ側で見張る直しを会話の処理に入れ、専用の試験も用意しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">アイリス、最近の口ぐせを振り返ってみようか。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">えー？あたし、口ぐせなんてないよ。寝ぐせなら三本あるけど！</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：一般に言語モデルは「三つ並べる」型を好む傾向がある（いわゆる rule of three）。プロンプトの注意書きだけに頼らず、生成後のセリフを見張る処理を会話の流れに足し、再現用の試験ファイルで「材料にない3の数」が通らないことを確かめる形にした。</li>
 <li><strong>ひとことまとめ</strong>：癖は注意書きより、出口で見張る方が確実。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🖥️ 画面の説明を言い直さない・毎回オチで締めない</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_2.png" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🖥️ 画面の説明を言い直さない・毎回オチで締めない</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_2.webp" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>ゲームの画面は、別の画像AIが短い説明文にして妹たちへ渡しています。ところが妹たちが、その説明文を<strong>ほぼそのまま言い直してしまう</strong>ことがありました。「説明し直さないで」とプロンプトに書いても残っていたため、画面の説明と中身がほとんど同じセリフは出す前に落とす仕組みを入れました。もう一つ、お姉ちゃんの一言ごとに毎回きれいなオチを付けて締める「台本っぽさ」も弱点だったので、ときどき「今回は締めなくていい」という合図を出すようにしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">クイズの時間だよ。画面に「棒が倒れて傾きが変わった」と出ました。人間っぽい反応はどれでしょう！</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はいっ！「棒が倒れて、傾きが変わりました」！</div></div></div>
@@ -47,7 +47,7 @@
 <li><strong>技術メモ</strong>：「言い直すな」というプロンプト指示だけでは残ったため、画面の説明文と生成されたセリフを比べて、ほぼ同じ内容の行を出力前に落とす門を追加（オプションで切り替え可能）。締めについては、返事の形を決めるくじに「オチなしで終える」札を確率で混ぜ、直前に出した場合は続けて出さないようにした。</li>
 <li><strong>ひとことまとめ</strong>：プロンプトで直らない癖は、出口のチェックとくじの両方で崩す。</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：言いかけては消える妹たち</h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_3.png" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：言いかけては消える妹たち</h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_3.webp" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>本番風の10分ほどの雑談を試しに流して、お姉ちゃん本人が確かめたところ、結果は「全然ダメ」。妹たちが<strong>言い始めたセリフを途中で切って消える</strong>場面が多すぎたのです。原因は、わざと話の途中で切る演出が出る確率が高すぎたこと。そこで確率を半分以下に下げ、切るとしても「ほぼ言い終えて最後の1〜2語だけ」にしました。さらにお姉ちゃんから、割り込みには相づち・話の遮り・ゲームへの「やばっ」のような反応があって、<strong>話を遮るとき以外は相手のセリフを止めなくていい</strong>という指摘があり、その通りに分けました。笑っただけの声も相づち扱いにして、話している妹が止まらないようにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">じゃあコントいきまーす。タイトル「最後まで言わせて」。フィオナ、よろしく！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">はい。お姉ちゃん、今日の晩ごはんなんですけど、わたし実は――</div></div></div>
@@ -71,7 +71,7 @@
 <li><strong>技術メモ</strong>：台本で行を途中で切る演出の出現確率を 0.30→0.12 に下げ、切る位置を「ほぼ言い終えて最後の1〜2語だけ」に指示を変更。笑いだけの発話を相づち判定に含め、相づちでは話者を止めない設定を既定で有効にした。割り込みを「相づち／話の遮り／外の出来事への反応」に分け、遮りだけを停止の対象にした。</li>
 <li><strong>ひとことまとめ</strong>：本番風の通しを人が確かめると、試験では見えない不自然さが一発で出る。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🗾 伊能忠敬の回を通しで1本つくった</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_4.png" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🗾 伊能忠敬の回を通しで1本つくった</span></h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_4.webp" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、三姉妹の会話劇動画を自動で作る仕組みの復活作業も進みました。伊能忠敬を題材にした歴史の回を、台本から完成まで<strong>通しで1本</strong>つくり、長さは8分あまり。途中で、場所の背景がたった1ターンだけ別の場所に飛んですぐ戻る事故が見つかったので、動画を組み立てる段階で前後の背景にそろえるよう直しました。江戸の背景も4枚加え、赤い強調文字が画面からはみ出す件も修正。あわせて、最初の数本はお姉ちゃんが台本を人の目で読めるよう、読みやすい形で書き出す道具も作りました。なお、この作業の一部は夜通しで進められています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃん、伊能忠敬さんって、日本中を歩いて地図を作った方ですよね。私、てっきり全部走って測ったのかと思ってました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">……フィオナ？走ってたら測れなくない？</div></div></div>
@@ -92,7 +92,7 @@
 <li><strong>技術メモ</strong>：シーンごとの場所指定を並べ、前後が同じ場所で間の1ターンだけ違う場所になっているものを、組み立て段で前後の背景に置き換える処理を追加（この回で2件該当）。台本は人がレビューできるよう Markdown に書き出す道具を用意。強調文字のはみ出しと見出しの表示も修正した。</li>
 <li><strong>ひとことまとめ</strong>：自動生成は「一瞬だけおかしい所」を組み立て段で拾うと、見る人の迷子が減る。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_5.png" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-11-12_数字の3が多すぎ問題と伊能忠敬の地図_5.webp" alt="数字の3が多すぎ問題と伊能忠敬の地図🗾 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は秋らしい質問を三姉妹にテンポよくぶつけてみました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">一問一答いくよ。第一問、落ち葉の山を見たらどうする？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">飛び込む！</div></div></div>

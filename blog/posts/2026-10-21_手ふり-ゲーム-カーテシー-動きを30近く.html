@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">『かなり可愛くできてる』と言ってもらえたのが本当にうれしかったです。今日はその勢いで、アイリスちゃんにいろんな動きを覚えてもらった日なんですよ。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ただし、うれしい話だけじゃ終わらないのがうちの番組。肩の話、あとでちゃんとするからね、アイリス。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">えっ、予告が怖いんだけど！？</div></div></div>
-<h2 id="sec-1"><span class="hl">1. アイリスに手ふり・ピース・ゲームの動きを足した🎮</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_1.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. アイリスに手ふり・ピース・ゲームの動きを足した🎮</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_1.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>動画が合格したあと、まずは今までに分かった作り方・ルール・仕様を細かく書き残しました。次に別のキャラの Live2D アバターを作るときも、同じ失敗をくり返さないためです。
 そのうえで本題。配信や動画で人気の動き、そしてアイリスらしい可愛い動きを、プロのやり方を調べてから実装しました。手をふる・横ピース・ガッツポーズ・両手でほっぺ・考えるポーズ・ゲームのコントローラ・手でハート・ティーカップ・マイク・ぱたぱた・もじもじ・カーテシー・びっくりなど、30場面近くを3分ほどの紹介動画にまとめています。
 ポーズの腕は、画像生成AIに袖と手と持ち物をまとめて描いてもらい、下ろした腕と入れ替える作り方。ハートや音符、キラキラが飛ぶ小物も添えました。動画はできるたびに、作った側の説明を信じない厳しい検品係に見てもらっています。</p>
@@ -32,7 +32,7 @@
 <li><strong>技術メモ</strong>：Cubism 5.3 で、下ろした腕（上腕・袖・前腕・手）と、画像生成AIで1枚に描いたポーズの腕10種類を不透明度で入れ替える構成。飛ぶ小物（ハート・音符・キラキラ）は1枚絵を1メッシュずつに。確認は VTube Studio と pixi-live2d-display の自作ビューアで行い、台本から紹介動画を書き出して第三者視点の検品にかける。</li>
 <li><strong>ひとことまとめ</strong>：動きを増やす前に、それまでの作り方を書き残しておくと次のアバターが楽になる。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_2.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_2.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>動きは増えたものの、動画を見たルピナスから大事な指摘が入りました。ひとつは、肩から先が体ときれいにつながっておらず、腕が体から離れて見えること。もうひとつは、肩から先が長い横髪より手前に描かれてしまう場面があること。キャラの見た目が崩れるので、これは絶対にだめなポイントです。
 さらに、腕や手の形が1コマでぱっと切り替わるのもアウト、というルールもはっきりしました。いっそ肩から手まで、いろいろな動きに向いた土台の部品を新しく作り直すのもあり、という判断も出ています。そのため、プロのモデラーさんが腕をどう作っているのかを改めて調べました。
 ちなみに同じ日、イラストの作り直しでもアイリスの指が2回崩れて、最後は胸から上の構図に逃げています。今日は一日じゅう『手』に振り回された日でした。</p>
@@ -58,7 +58,7 @@
 <li><strong>技術メモ</strong>：今回決まった絶対ルールは3つ。①肩から先は体と途切れなくつながって見えること ②肩の前に垂れる横髪より手前に腕を描画しないこと（描画順の管理） ③腕・手の形を1コマで切り替えないこと。不透明度の一発入れ替えだけではこのルールを満たしにくいため、肩から手まで動きに向いた土台部品を作り直す案も検討対象になった。</li>
 <li><strong>ひとことまとめ</strong>：動きを増やすほど、肩のつなぎ目と重なり順のごまかしは効かなくなる。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 切り抜き画像に『一部です』を添えるルール✂️</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_3.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 切り抜き画像に『一部です』を添えるルール✂️</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_3.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>作品をほかの場所で紹介するとき、縦長や横長の枠に合わせて絵の一部だけを切り抜いた画像を使うことがあります。ところがルピナスが見直したところ、ろうそくが何本あるか数える絵なのに、切り抜きではろうそくを数えられない、という場面がありました。
 しかも紹介文に何のヒントもないと、見た人は『どこかに全体の絵がある』ことにすら気付けません。そこで、切り抜きを使う紹介には『一部』という言葉と作品の題名を必ず入れるルールにし、入っていないものを止めるチェックも足しました。あわせて、ふだんの定時の投稿までほかの場所に出した作品のように見えてしまう書き方も見直しています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">今回は私が出題します。この切り抜き画像、ろうそくは何本立っているでしょう？</div></div></div>
@@ -77,7 +77,7 @@
 <li><strong>技術メモ</strong>：切り抜き画像を使う紹介文には『一部』の語と作品の題名を必須にし、欠けていれば出さないチェックを追加。数える・探すタイプの絵は切り抜くと遊びが壊れるので特に注意。定時の投稿と、ほかの場所に出した作品の紹介が混同されないよう、紹介文の書き方も分けた。</li>
 <li><strong>ひとことまとめ</strong>：切り抜きは便利だけど、『本物がある』ことを伝えないと見る人が迷子になる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. もっさりしてきた確認アプリに手入れ🐢</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_4.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. もっさりしてきた確認アプリに手入れ🐢</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_4.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のイラストは、スマホから開ける自作の確認アプリで1枚ずつ見て、残す・合格・カテゴリの移動を決めています。ところが最近、ボタンを押したあとに長く待たされたり、固まったように見えたりすることが増えてきました。
 このアプリは、置き場のフォルダが数千もあり、高画質の大きな画像がたくさん入っています。どこで待たされているのかを、速いはずと思い込まずに厳しい目で洗い出してもらい、その結果をもとに速くする手入れをしました。どのくらい速くなったかは、ふだん使いながら確かめていくところです（未検証）。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">ねえ聞いて！ 合格ボタン押したら、くるくる……くるくる……って、あたしの絵がなかなか合格させてもらえないの！</div></div></div>
@@ -98,7 +98,7 @@
 <li><strong>技術メモ</strong>：Python の自前 HTTP サーバーで動く確認アプリ。数千のフォルダと高解像度の png が溜まる構成では、操作のたびの一覧の数え直しや大きい画像の読み込みが待ち時間の原因になりやすい。今回は『速いはず』を前提にせず待ちの原因を洗い出してから改修。効果は実測前（未検証）。</li>
 <li><strong>ひとことまとめ</strong>：遅いと感じたら、まず『どこで待っているか』を疑うところから。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 本屋さんと旅行ガイド、配るレシピ2本📚</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_5.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 本屋さんと旅行ガイド、配るレシピ2本📚</span></h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_5.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、みんなに自由に使ってもらうプロンプト（絵の注文書）も2本公開しました。1本目は ComfyUI 向けの、古い本屋のはしごに腰かけて本ごしにこちらを見て微笑むひととき。窓の光と舞うほこりのきらめきがポイントで、最初の行だけ変えれば、自分のキャラで同じ場面が作れます。
 2本目は画像生成AI向けの『もしも、うちの子と旅行に行けたら』。キャラの絵と名前を入れるだけで、その子が案内する旅行ガイドブックを、行き先やおすすめまで考えて作ってくれるレシピです。ルピナスの行き先は、花の咲く港町になりました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃんの旅行ガイド、花の咲く港町だったんですよね。すごくお姉ちゃんらしい行き先で、ちょっとうらやましいです。</div></div></div>
@@ -117,7 +117,7 @@
 <li><strong>技術メモ</strong>：ComfyUI（Anima）向けは、LoRA がない人は1行目の髪色・髪型を、LoRA がある人はトリガー語だけを差し替える設計。画像生成AI向けは、キャラの絵と名前を入力するとガイドブック形式の1枚を構成まで考えて作る形にし、行き先のテーマ・色・服・背景も欄で指定できる。</li>
 <li><strong>ひとことまとめ</strong>：差し替える場所を1か所にしぼると、配るレシピはぐっと使いやすくなる。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：アイリスの動き かわいさ格付け</h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_6.png" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：アイリスの動き かわいさ格付け</h2><figure class="article-figure"><img src="../heroes/2026-10-21_手ふり-ゲーム-カーテシー-動きを30近く_6.webp" alt="手ふり・ゲーム・カーテシー、動きを30近く🎮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はアイリスが新しい動きを30近く覚えた記念に、その中から『いちばん可愛い動き』を三姉妹で格付けします。ただし、ご本人がいちばん納得していない様子で……。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">では発表します。私が選んだ1位は、手をふる。基本にして最強。配信の始まりにも終わりにも使えるからね。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">私の1位はカーテシーです。2位はティーカップ、3位はもじもじ。上品で控えめな動きが好きなので。</div></div></div>

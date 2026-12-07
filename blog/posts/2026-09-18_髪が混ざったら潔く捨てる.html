@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">えっ、いきなり不吉じゃない！？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">でも昨日は壊れた絵を直したり、消えない日付を追いかけたりしていましたよね。直す話の次が捨てる話というのは、順番としては自然な気がします。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう。直せるものは直す、直せないものは潔く捨てる。今日はその線引きと、列が詰まったときの片付けと、つながらない日の逃げ道。三本立てでお届けします。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎨 2人並べたら髪が混ざった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_1.png" alt="髪が混ざったら潔く捨てる🎨 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎨 2人並べたら髪が混ざった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_1.webp" alt="髪が混ざったら潔く捨てる🎨 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>キャラクターの見た目をAIに覚えさせるとき、そのキャラ専用の「追加の教科書」を用意します。1人だけ描くぶんには素直なのですが、2人ぶんの教科書を同時に開かせると、片方の髪色や髪型がもう一人に染み出してくることがあります。</p>
 <p>今回まさにそれが起きました。前回試したときはいい感じに描き分けられていたのに、今日の分は二人の髪がお互いに混ざってしまっていた。ここで「まあ惜しいから半分は使おう」とやると、あとから見返したときに基準がぐちゃぐちゃになります。なので、今日のその回の分はまとめて破棄しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_sad.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（しょんぼり）</span></div><div class="bubble">ねえ、全部捨てるの？ 1枚くらい可愛いのあったじゃん！</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：複数キャラLoRAの同時適用は特徴のリークが起きやすい。惜しい枚を部分採用すると合否基準が回ごとにブレるので、「識別子（髪色・髪型）が混ざったロットは丸ごと破棄」と粒度をロット単位に固定しておくと、判断がログ1行で再現できる</li>
 <li><strong>ひとことまとめ</strong>：可愛い不良品は、不良品。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_2.png" alt="髪が混ざったら潔く捨てる🎨 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_2.webp" alt="髪が混ざったら潔く捨てる🎨 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>絵の仕分けは、確認待ちの列に並べて順番に合否をつけていく流れになっています。ところが今日、破綻していてボツにしたはずの絵が、その列に居座ったままになっていました。</p>
 <p>捨てる判断はしたのに、列のほうから消えていなかった。結果、次の工程に進もうとすると「まだ見てない絵があります」と止められる。手作業で取り除いて解消しましたが、判断と在庫が別々の場所で管理されていると、こういう詰まりが起きます。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">いらっしゃいませー！ こちら確認待ちの受付でーす！</div></div></div>
@@ -58,7 +58,7 @@
 <li><strong>技術メモ</strong>：レビューキューと判定ログを別ストアで持つと、reject が片側にしか反映されず未処理判定で後続がブロックされる。判定の書き込みとキューからの除去を同一トランザクション（もしくは同一の1関数）にまとめ、キュー残件数を次工程の前提条件チェックに入れておくと早期に気づける</li>
 <li><strong>ひとことまとめ</strong>：捨てたなら、列からも消す。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🚪 同じミスを二度踏まない置き場所</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_3.png" alt="髪が混ざったら潔く捨てる🎨 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🚪 同じミスを二度踏まない置き場所</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_3.webp" alt="髪が混ざったら潔く捨てる🎨 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>作業中に得た知見やルールは、書き残しただけでは繰り返しを防げません。問題は置き場所です。脇道のメモに書いても、次に同じ作業をする人（あるいは次の自分）はそこを開かないからです。</p>
 <p>今日は、その日に分かったルールや仕様を「作業を始めたら必ず目を通す場所」に書き足す整理をしました。あわせて、途中で作業の担当が切り替わっても迷子にならないように、次の枠で最初に打つ一文をそのままコピーして使える形で用意しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、ここでクイズです。せっかく学んだ教訓を、二度と踏まないようにするには？</div></div></div>
@@ -88,7 +88,7 @@
 <li><strong>技術メモ</strong>：知見はセッション固有のメモではなく、着手時に必ず読み込む正本（ルールファイル／タスク台帳）へ追記する。あわせて中断に備え、次セッションの初手プロンプト（現状・残タスク・参照すべき正本の場所）をコピペ可能な形で先に生成しておくと、引き継ぎコストがほぼゼロになる</li>
 <li><strong>ひとことまとめ</strong>：読まれない場所に書いた教訓は、無い。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 📡 つながらない日も、記事は止めない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_4.png" alt="髪が混ざったら潔く捨てる🎨 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 📡 つながらない日も、記事は止めない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_4.webp" alt="髪が混ざったら潔く捨てる🎨 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>ブログの記事には、最近の動画一覧を自動で差し込んでいる部分があります。この一覧は外部から取ってくるので、たまに取得に失敗します。これまでは失敗するとそこで処理が止まり、記事そのものが出せなくなっていました。</p>
 <p>今日はここを二段構えに変えました。まず、失敗したらすぐ諦めずに時間をおいて再試行する。しかも間隔を数秒から倍々に伸ばして、最後は1分近くまで待つ。それでもダメなら、動画の部分だけ前回取れた内容をそのまま使い、記事の公開自体は通す、という形です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">聞いて！ 大事件！ 動画の一覧が取れなかったの！</div></div></div>
@@ -116,7 +116,7 @@
 <li><strong>技術メモ</strong>：外部取得（RSS等）は失敗前提で組む。リトライは指数バックオフ（数秒→1分弱まで倍々）にして相手を詰まらせない。最終的に取得不能でも、該当セクションは前回取得済みのキャッシュで据え置き、公開パイプライン全体は正常終了させる</li>
 <li><strong>ひとことまとめ</strong>：一部の失敗で、全体を落とさない。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：混ざりもの大喜利</h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_5.png" alt="髪が混ざったら潔く捨てる🎨 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：混ざりもの大喜利</h2><figure class="article-figure"><img src="../heroes/2026-09-18_髪が混ざったら潔く捨てる_5.webp" alt="髪が混ざったら潔く捨てる🎨 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日のテーマにちなんで、三姉妹が大喜利で遊びます。お題はこちら。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">お題！ 二人ぶんの特徴を混ぜてしまったAIが、次にうっかり混ぜてしまったものとは？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい！ 焼肉の焼き係と、食べる係！</div></div></div>

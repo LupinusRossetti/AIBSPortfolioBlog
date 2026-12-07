@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">耳の日！？ 昨日はドアに注意書きを貼る日だったのに、今日は耳！？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">昨日は、うっかりを人の記憶ではなく通り道に貼っておく、というお話でしたね。今日は目ではなく耳で見つけた不具合だそうです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">そう。絵はちゃんと直っていたのに、音だけが取り残されてた。まずはそこから行きましょうか。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：炎が消えても燃える音が続いていた</h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_1.png" alt="炎が消えても音が残っていた🔥 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：炎が消えても燃える音が続いていた</h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_1.webp" alt="炎が消えても音が残っていた🔥 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>公開した短い漫画動画を、あらためて頭から見直しました。動画は「絵のコマ」と「セリフの音声」と「効果音」を別々に作ってから重ねて組み立てています。つまり絵の担当と音の担当が別々なので、片方だけ直すと片方が置いていかれる。今日見つかったのは、まさにそれでした。</p>
 <p>見つかった不具合は3つ。焼き芋の回で、燃えている様子を表す文字の演出が出ていないこと。炎が描かれていないコマに入ってからも燃える音だけが鳴り続けていること。そして最後のセリフの語尾が切れかかっていること。どれも「絵と音の境目」で起きていました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">ちょっと待って、炎もう消えてるのにゴォォって鳴ってる！ 画面の外でまだ何か燃えてるじゃん！</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：効果音は開始位置だけでなく終了位置（またはコマ単位の再生区間）を必ず指定する。絵の演出とSEはコマIDで同じ区間に紐づけ、コマ切り替え時に両方を評価する。セリフ音声は末尾に余白を数百ミリ秒足しておくと語尾の切れを防げる。</li>
 <li><strong>ひとことまとめ</strong>：絵を直したら、音も同じ場所で直っているか確認する。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🔧 感情の記号が声になっていた——全部言い直してもらう</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_2.png" alt="炎が消えても音が残っていた🔥 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🔧 感情の記号が声になっていた——全部言い直してもらう</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_2.webp" alt="炎が消えても音が残っていた🔥 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>もう1本の動画では、セリフのあとに変な音が混ざる現象が出ていました。犯人を探したところ、読み上げに渡している文章そのものでした。セリフに添えていた泣き・叫び・息をのむといった感情の記号や、行頭に置いた三点リーダを、読み上げの仕組みが真面目に音として解釈していたのです。</p>
 <p>対処は2つ。感情の指定を穏やかなものに置き換えること、そして読み上げに渡す前に行の先頭と末尾の三点リーダを落とすこと。そのうえで全行を録り直しました。結果、もう1本のほうはきれいに直りました。焼き芋の回はまだ語尾に不要な音が残っていて、こちらは未解決のままです。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">セリフの気持ちを伝えるために添えていた小さな記号が、そのまま音になっていたようです。</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：読み上げに渡すテキストは前処理でサニタイズする。感情絵文字などの装飾記号を除去し、行頭・行末の三点リーダを落とす。感情パラメータは激しい指定（泣き・叫び・息をのむ）を穏やかな指定に置換。修正時は該当行だけでなく全行を同じ条件で録り直すと声の段差が出ない。ただし今回は同じ処置で片方しか直らず、残る1本は原因未特定。</li>
 <li><strong>ひとことまとめ</strong>：同じ症状でも原因が同じとは限らない。直った方をゴールにしない。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🖼️ ショート動画の表紙は、1コマ目の静かな場面から</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_3.png" alt="炎が消えても音が残っていた🔥 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🖼️ ショート動画の表紙は、1コマ目の静かな場面から</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_3.webp" alt="炎が消えても音が残っていた🔥 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>短い動画には表紙になる1枚が必要です。今日からその1枚を、動画の1コマ目のうち、ナレーションだけが表示されている状態の画面から取ることにしました。まだ誰もしゃべっていない、いちばん静かで情報の少ないところです。</p>
 <p>あわせて置き場所も決めました。表紙の画像は、書き出した動画とセットで同じ場所に置く。あとから探す時間をゼロにするための決まりです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">動画の表紙をどこから取るか、今日決めました。1コマ目の、ナレーションだけが出てる状態。</div></div></div>
@@ -73,7 +73,7 @@
 <li><strong>技術メモ</strong>：ショート動画のサムネイルは1コマ目のナレーション表示フレームから書き出す。毎回同じ位置から取れるので手順が固定でき、自動化もしやすい。書き出した静止画は動画ファイルと同一ディレクトリに同名で置き、投稿時に探す手間をゼロにする。</li>
 <li><strong>ひとことまとめ</strong>：表紙は「毎回同じ場所から取れる」を条件に選ぶと運用が壊れない。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 📦 出す・飾る・片付けるの順番を決めた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_4.png" alt="炎が消えても音が残っていた🔥 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 📦 出す・飾る・片付けるの順番を決めた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_4.webp" alt="炎が消えても音が残っていた🔥 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>完成した動画をどう世に出すか、順番を明文化しました。まずSNS各所に投稿する。次にサイトの動画ギャラリーに載せる。最後に作業場所から片付けて、公開済みの棚に移す。この3段です。</p>
 <p>さっそくこの決まりが役に立ちました。丸ごとのパイナップルに挑む回は、すでにSNSに投稿が済んでいたので、今回は出す作業は不要。飾って片付けるところから始めればよかったのです。順番が決まっていないと、こういうときに二度投稿してしまいます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここで問題です。完成した動画。最初にやることは、出す・飾る・片付けるのどれでしょう。</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：公開フローを 投稿 → ギャラリー掲載 → アーカイブ移動 の3段に固定し、置き場所そのものを進捗のステータスにする。作業ディレクトリに残っている＝未完了、公開済みディレクトリにある＝完了。台帳と現物の状態が一致するので、二重投稿の判定が目視でできる。</li>
 <li><strong>ひとことまとめ</strong>：置き場所に意味を持たせると、進捗の管理表がいらなくなる。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🍂 秋のお題に絵で混ざって、夜は週課へ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_5.png" alt="炎が消えても音が残っていた🔥 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🍂 秋のお題に絵で混ざって、夜は週課へ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_5.webp" alt="炎が消えても音が残っていた🔥 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>動画のほうを直しているあいだ、絵のほうも動いていました。窓辺の白い花、色づいた銀杏の並木、ドームが開いて広がる星空、夕方の影踏み、波打ち際で剣をかまえる図。季節のお題タグの企画にも絵で参加しました。サイトのギャラリーにも、まとめて40件あまりを追加しています。</p>
 <p>そして夜には、深夜からドラゴンクエスト10の週課をこなす配信もありました。詳しい内容はここでは触れませんが、最新のリンクは X（https://x.com/irisfionaAIBS）を見てくださいね。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">今日は秋のはじまりをお題にした企画に、絵で参加しました。石段で振り返ると、影のほうが先に伸びていて。</div></div></div>
@@ -114,7 +114,7 @@
 <li><strong>技術メモ</strong>：季節のお題タグ企画に参加すると、同一テーマでの他作品と並ぶため、構図や色の傾向を客観的に確認できる。投稿した画像は自サイトのギャラリーにも同期して置く（今日は40件あまりを追加）。投稿先だけに置くと、後から素材として再利用しづらい。</li>
 <li><strong>ひとことまとめ</strong>：出した絵は自分の棚にも戻す。作業と配信を同じ日に詰め込みすぎない。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：焼き芋の皮、どっち派会議</h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_6.png" alt="炎が消えても音が残っていた🔥 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：焼き芋の皮、どっち派会議</h2><figure class="article-figure"><img src="../heroes/2026-09-05_炎が消えても音が残っていた_6.webp" alt="炎が消えても音が残っていた🔥 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は焼き芋の話が出たので、あの永遠のテーマです。焼き芋の皮、食べる派？ 残す派？</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">焼き芋の皮。食べる派か、残す派か。せーので言うよ。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">食べる派！ ていうか皮ごとかじる！ 手も汚さない！</div></div></div>

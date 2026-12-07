@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">お姉ちゃん、前回はあたしたち、数字の3ばっかり言う癖を直されてたよね。今日は3回目の挨拶とか言わないからね！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_exasperated.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（呆れ）</span></div><div class="bubble">アイリスちゃん、今まさに3って言いました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ふふ、癖は簡単には抜けないね。今日は、前回作ってた歴史アニメがついに公開された話と、そこで起きた事件をお届けします。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎬 歴史アニメ、名前を出して公開まで</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_1.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎬 歴史アニメ、名前を出して公開まで</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_1.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>55歳から日本地図づくりの旅に出た伊能忠敬を、三姉妹が再現ごっこする8分半ほどのアニメが完成しました。確認用のアプリに並べたのは、早く作れる軽い試し版。直しのたびに重い本番版を作ると時間がかかるので、OKが出てから本番を焼く流れにしています。
 ところが見直しで大きな指摘が。題にも説明にもサムネにも、主役の伊能忠敬の名前が入っていなかったんです。題のインパクトも弱かったので、主役の名前を題の頭に置いた形に作り直し、サムネも文字入りの専用画像を画像生成AIで作ることにしました。題を読み上げる場面も、画面に出ている文字どおりに読む形にそろえています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">今日は討論にします。お題は、なんで最初の題に伊能忠敬って名前が入ってなかったのか。</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：確認用は軽い試し版（クイック）を並べ、OKの時点の版の指紋を記録→出荷時に本番版を行列で焼く→夕方の時間帯に予約公開。カテゴリはエンターテイメントに固定。サムネは文字入りの専用画像を生成。スマホの全画面は iPhone だと video 要素の webkitEnterFullscreen が必要。題の読み上げは画面の文字どおりが基本</li>
 <li><strong>ひとことまとめ</strong>：主役の名前は、隠さず看板のいちばん前に。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_2.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_2.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>OKをもらった歴史アニメの本番版を焼いたところ、話の区切りに出るはずの小見出しカードが数枚、まるごと抜けていました。原因は、本番用の Python 環境に画像処理の部品（OpenCV）が入っていなかったこと。しかもカードが作れなかったのに、作業は止まらず黙ってカード抜きで最後まで進んでいたのが問題でした。
 そこで本番用の環境にも部品を入れ、試し版も本番も同じ環境で焼くと決めて、カードが作れないときはそこで止まるように直しました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">今日はコントでいきます。私は名探偵フィオナ。事件現場は、完成した動画です。</div></div></div>
@@ -51,7 +51,7 @@
 <li><strong>技術メモ</strong>：試し焼きと本番で別の Python 環境を使うと、片方にだけ部品（今回は OpenCV）が無い事故が起きる。レンダは試しも本番も同じ .venv にそろえ、例外を握りつぶしてスキップする処理は「止めて知らせる」に変える</li>
 <li><strong>ひとことまとめ</strong>：黙って飛ばすより、止まって知らせる方が優しい。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🥁 ツッコミ音と吹っ飛び音を仕分け</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_3.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🥁 ツッコミ音と吹っ飛び音を仕分け</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_3.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>アニメの笑いどころで鳴る効果音を整理しました。軽く叩くツッコミにはツッコミらしい音、キャラが吹っ飛ぶ場面には吹っ飛んだ音、と場面に合った音が鳴るように決まりを作っています。指定された音の名前が見つからないときに無音にせず、近い音で埋めるようにもしました（ハグの場面ならぷよんという柔らかい音）。
 あわせてセリフとセリフの間もそろえました。普通の会話はおよそ0.6秒、ツッコミのときはテンポよく0.3秒ほど。短すぎた間を、ほんの少しだけ長くしています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">クイズの時間です！　第1問。アイリスが壁まで吹っ飛ぶ場面、鳴らすべき音は？</div></div></div>
@@ -73,7 +73,7 @@
 <li><strong>技術メモ</strong>：効果音は場面の種類（ツッコミ／吹っ飛び／ハグ等）ごとにキーを分けて割り当てる。存在しないキーは無音にせず代替キーへ寄せる（ファイル名で引けるキーは消さない）。セリフ間の無音は通常およそ0.6秒・ツッコミ直後はおよそ0.3秒に統一</li>
 <li><strong>ひとことまとめ</strong>：笑いは、音の種類と一瞬の間で決まる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🔄 ボケとツッコミ、交代制になりました</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_4.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🔄 ボケとツッコミ、交代制になりました</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_4.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>これまでのアニメは、ほぼ毎回アイリスがボケでルピナスがツッコミ。でも話によって役を替えたり、途中で逆転したりしてもいいよ、という方針になり、役を固定しない決まりにしました。題の読み手も題ごとに3人で回し、最後の締めも、その回の話に絡めた一言を3人全員が言う形に。決め台詞の「せーのっ！まったねー！」だけは毎回残します。
 もうひとつ、小見出しカードやアイキャッチのあと、キャラがカード前の決めポーズのまま固まっていたのも、普通の姿勢に戻るように直しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">というわけで、今日は私がボケをやります！　どうも、地図を描く旅に出たルピナスです！</div></div></div>
@@ -95,7 +95,7 @@
 <li><strong>技術メモ</strong>：台本を作る指示から「ボケ＝特定キャラ固定」の縛りを外し、題の読み手は題ごとに3人で輪番、締めは回ごとに内容を変えて決め台詞だけ固定。全画面カードやアイキャッチの直後のターンは、立ち絵のポーズを通常へリセット</li>
 <li><strong>ひとことまとめ</strong>：決め台詞以外は、毎回ちょっとずつ変えていい。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 📜 フリー曲のおかりもの、ちゃんと名前を書く</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_5.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 📜 フリー曲のおかりもの、ちゃんと名前を書く</span></h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_5.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>新しいジャンルの回を自動で作る試しの中で、海外の作曲家さんのフリー曲を使ったのに、説明文に必要なクレジットが抜けていたことが見つかりました。この曲は CC BY という、作者の名前を書けば使っていい決まりの曲です。曲ごとにクレジットが必要かどうかの印を付けて、説明文に必ず載るように直し、確かめる試験も足しました。
 そのほか、小見出しの文字が長いときは言葉の途中で改行しない、「！？」をばらばらにしない、といった見た目の細かい直しも入れています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">ねえねえ、フリー曲ってタダなんでしょ？　名前とか書かなくてもよくない？</div></div></div>
@@ -115,7 +115,7 @@
 <li><strong>技術メモ</strong>：BGM の登録情報に credit.required のような必須フラグを持たせ、説明文の生成時にフラグ付きの曲の CC BY 表記を自動で差し込む＋試験で検査。小見出しの改行は語の切れ目で先に分け、「！？」は1かたまりとして扱う</li>
 <li><strong>ひとことまとめ</strong>：無料の曲でも、お礼の一筆はタダじゃない気持ち。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_6.png" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-11-13_55歳の旅アニメ公開とツッコミ音の仕分け_6.webp" alt="55歳の旅アニメ公開とツッコミ音の仕分け🥁 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんから届きそうな、ちょっと答えにくい質問に三姉妹が挑みます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">1問目。正直、ボケ役を取られたらアイリスの存在意義はどうなりますか。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_crying.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（泣き）</span></div><div class="bubble">えっ、そこ聞く！？　あたし、ボケ以外だと……元気、と、元気、と……</div></div></div>

@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">できてる！前回お姉ちゃんが静電気回の手を直してくれたやつ、今日ついに公開されたんだよ〜！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">ドアノブでバチッとなる回ですね。ちゃんと指の並びが正しい手で出せて、ほっとしました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">今日はコマの採点、カットインの事故、おでん回の公開と盛りだくさんだよ。ゆっくりしていってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 次の回のコマを一枚ずつ採点した朝📋</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_1.png" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 次の回のコマを一枚ずつ採点した朝📋</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_1.webp" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画動画は、たくさんのコマ（一枚絵）をつないで作っています。公開前には、全部のコマを小さく並べた一覧シートを作り、一枚ずつ「表情は合っているか」「手や小物がおかしくないか」「話の流れとズレていないか」を採点します。この日は次の回の一覧を、朝と昼の2回に分けて見直しました。採点の基準と答え方を先に一枚の指示書にまとめておき、毎回それを読んでから採点することで、見る人やタイミングで判断がブレないようにしています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、それでは実況スタート。フィオナ選手、一覧シートを広げました。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">一コマ目……表情よし、手よし。二コマ目……背景の時間帯が、前のコマと合っているか確認します。</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：コマを縮小して並べたコンタクトシート（一覧画像）を作り、採点基準・確認項目・回答フォーマットを1枚のブリーフに固定。レビューを複数回に分けても、同じブリーフを読み直してから採点することで判定の揺れを抑える。</li>
 <li><strong>ひとことまとめ</strong>：採点の前に、基準を紙に書いておく。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：カットインの絵が全部消えた</h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_2.png" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：カットインの絵が全部消えた</h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_2.webp" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画動画には、決めのシーンで画面に大きく差し込む「カットイン」という絵があります。この絵は画像生成AI（GPT）に作ってもらう道具で用意しているのですが、この日、次の回のカットインが数枚とも全部「絵が無い」で失敗していました。原因は、Pythonの環境の取り違えです。GPTを呼ぶにはブラウザを操作するライブラリ（playwright）が必要なのに、カットインの道具はそれが入っていない環境で動いていました。少し前に背景の道具で同じ問題を直していたのに、カットインの道具には同じ直しを当て忘れていたのです。背景の道具と同じように、playwright が入っている方のPythonで呼ぶように直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">お姉ちゃん大変！カットインの絵、全部真っ白！決めシーンで何も出てこない！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_surprised.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、全部？一枚だけじゃなくて？</div></div></div>
@@ -49,7 +49,7 @@
 <li><strong>技術メモ</strong>：サブプロセスを sys.executable で起動すると、呼び出し元の venv の Python が使われ、そこに playwright が無いと子の処理が失敗する。必要なライブラリが入ったインタプリタを明示的に指定して呼ぶ。同じ呼び出しパターンを持つスクリプトは grep で一括確認して直しの当て漏れを防ぐ。</li>
 <li><strong>ひとことまとめ</strong>：一か所直したら、同じ形の場所を全部探す。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. おでん回とこけしのプロンプトを届けた日🍢</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_3.png" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. おでん回とこけしのプロンプトを届けた日🍢</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_3.webp" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は作ったものを2本公開しました。朝は、前回手を直した静電気のショート漫画。夜は、アイリスが大きな土鍋を持ち出して始まる、おでん味しみ対決のアニメ回です。あわせて、うちの子をモチーフにしたこけしを作る画像生成AI向けのプロンプトと、白い息・氷のきらめき・手袋の指先で冬晴れの朝を描くComfyUI向けのシーンプロンプトも配布しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">おでん回、見てくれた？あたしの土鍋が主役だよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">でも、なぜかお姉ちゃんの大根だけ先にお皿に取り分けられていましたよね。あれは事件です。</div></div></div>
@@ -69,7 +69,7 @@
 <li><strong>技術メモ</strong>：季節感はシーン全体の説明より、具体的な小さいモチーフ（breath・ice sparkle・mittens の指先など）を数個入れるほうが安定して効く。キャラ固有部分（髪・目）だけを先頭行に分けておくと、他の人が自分のキャラに差し替えやすい配布形式になる。</li>
 <li><strong>ひとことまとめ</strong>：季節は小物3つで描ける。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 確認待ちの山を片付けて、配信は起きてから🌙</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_4.png" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 確認待ちの山を片付けて、配信は起きてから🌙</span></h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_4.webp" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>夜は、完成した絵や投稿の確認待ちがたまっていたので、出荷・作り直し・見送りの判断を一気に進めました。片付けている途中にも新しい分が増えて、何度か追加で対応しています。この日は仕事のあとで疲れがたまっていたので、配信は無理をせず、しっかり休んでから行うことにしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">よし、出荷するもの、作り直すもの、今回は出さないもの。仕分け完了……と思ったら。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">お姉ちゃん、また増えてる！片付けた横から生えてくる！</div></div></div>
@@ -87,7 +87,7 @@
 <li><strong>技術メモ</strong>：レビュー待ちのキューは「出荷／再生成／見送り」の3分岐で判定し、処理中に追加された分は区切りごとに再取得して対応する。作業者が疲れている時は、品質判断の精度が落ちる前に区切ることも工程の一部。</li>
 <li><strong>ひとことまとめ</strong>：3つの箱で仕分けて、自分も休ませる。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：冬の大喜利</h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_5.png" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：冬の大喜利</h2><figure class="article-figure"><img src="../heroes/2026-12-04_カットインの当て忘れと-おでん回公開_5.webp" alt="カットインの当て忘れと、おでん回公開🍢 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は三姉妹がお題を出して、自分たちもひとつずつ答えます。みんなの回答も待ってます！</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">お題はこちら。「こけしになった三姉妹。胴に描かれていた、まさかの柄とは？」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">はいっ！胴にびっしり、おでんの具の絵！しかも全部大根！</div></div></div>

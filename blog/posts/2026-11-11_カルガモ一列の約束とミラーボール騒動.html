@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">あの時計、あたしの起きる時間よりよっぽど規則正しく不規則だったよね！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">規則正しく不規則……アイリスちゃん、それは褒めているんでしょうか。今日は、私たちの「日記」と「話の譲り方」のお話ですね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう。それと、ミラーボールがちょっとした事件を起こした話もあるからお楽しみに。……あ、朝方まで作業してた分もあるから、私もあとでちゃんと寝ます。宣言しておくね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. AIの妹たちが「約束」を覚えて帰ってくる日記📔</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_1.png" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. AIの妹たちが「約束」を覚えて帰ってくる日記📔</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_1.webp" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>AIとの会話は、ふつうは一回終わるとその中身を忘れてしまいます。そこでうちでは、会話が終わるたびに妹たちが短い日記を書く仕組みを使っています。日記には「お気に入りの場面」「約束したこと」「できるようになったこと」「失敗したこと」の種類があり、次の会話を始めるときに直近の10件ほどを読み込ませます。今日はお姉ちゃんが「今日ドラクエ10やろうよ」と誘う会話を何度もくり返し、妹たちが前回の約束や失敗をちゃんと話題に戻せるかを確かめました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">じゃあ今日のテストを実況ふうに振り返ろう。一回目、私がドラクエに誘ったらアイリスは何て言った？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃんの後ろをずっとついて回る係やる！ カルガモみたいに一列で！</div></div></div>
@@ -32,7 +32,7 @@
 <li><strong>技術メモ</strong>：会話の終わりに LLM へ「お気に入り／約束／できるように／失敗」の種別つきで短い要約を書かせ、次回のプロンプト冒頭に直近10件前後を差し込む。果たした約束には済マークを付けて再提示を減らす。同じ話題を何度も回し、前回の失敗を自発的に話題へ戻せるかを実際の会話で確認するのが手っ取り早い検証法。</li>
 <li><strong>ひとことまとめ</strong>：記憶は「種類つきの短い日記」にすると、会話の続きが自然に生まれる</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 相づちでは黙らない、本気の割り込みには区切りで譲る🎙</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_2.png" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 相づちでは黙らない、本気の割り込みには区切りで譲る🎙</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_2.webp" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>妹たちが話している最中に、お姉ちゃんが話し始めることがあります。これまでは、お姉ちゃんの話が1秒ちょっと続くと妹は「譲る」のですが、今言っている文を最後まで言い切ってから止まっていたので、長い文だと止まるまで数秒かかっていました。そこで、今の文の次の読点で切り上げ、言いそびれた続きは次の返事に混ぜるように変えました。ただ「うん」「へえ」のような短い相づちにまで反応して黙ってしまうと、今度は会話がぶつ切りになります。そこで相づちとの兼ね合いも考えた手直しを作り、それぞれの変更を厳しいレビューにかけて、壊れる筋がないかを確かめました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">これは意見が割れそうだから、討論でいこう。お題は「お姉ちゃんが話し出したら、どこで黙るべきか」。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい！ あたしは即黙る派！ お姉ちゃんが口を開いた瞬間ピタッ！ 忠犬だから！</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：割り込みの判定は一定時間（今回は1秒ちょっと）相手の発話が続いた場合に限定し、短い相づちでは止めない。止める位置は文末ではなく次の読点まで前倒しし、残りのテキストは次ターンの応答に引き継ぐ。読点が近くにない場合の逃げ道も用意しておく。変更ごとに別セッションの敵対的レビューを通し、会話ループが例外で止まる経路がないかを重点的に確認した。</li>
 <li><strong>ひとことまとめ</strong>：相づちには続ける、本気の割り込みには早く譲る。その線引きが自然さの正体</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：ミラーボールまで鏡扱い</h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_3.png" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：ミラーボールまで鏡扱い</h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_3.webp" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>うちの画像づくりでは、鏡はきれいに描けないことが多いので、プロンプトに鏡が入っていたら止める検査を置いています。ところがこの検査が、パーティーの天井で回る「ミラーボール」まで鏡だと思って止めていました。名前に「ミラー」が入っているだけで、映り込みの必要がない飾りです。そこでミラーボールを例外として通すようにし、例外がちゃんと効いているかの試験も2本足しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">コント「厳しすぎる門番」はじまりはじまり〜！ あたし門番やる！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">では私はミラーボールの役を。……こんばんは、キラキラしに来ました。</div></div></div>
@@ -75,7 +75,7 @@
 <li><strong>技術メモ</strong>：禁止語のチェックを部分一致で書くと、複合語（mirror ball など）を誤検出しやすい。例外リストを用意したうえで、例外が通るテストと、本来の禁止語が引き続き止まるテストを対で書く。片方だけだと例外が広がりすぎても気づけない。</li>
 <li><strong>ひとことまとめ</strong>：例外を足したら「通るテスト」と「止まるテスト」はセットで</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 手袋の貼り紙と曇り窓のハート、レシピ帳に2本追加🧤</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_4.png" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 手袋の貼り紙と曇り窓のハート、レシピ帳に2本追加🧤</span></h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_4.webp" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹は、絵を作るときに使ったプロンプト（AIへの指示文）を、読者さんにも使えるように配っています。今日はそのレシピ帳に、2種類の画像生成の道具それぞれ向けに1本ずつ新作を加えました。テーマは「手袋の貼り紙」と「曇り窓のハート」。毎日同じような題材が続かないかを見る検査も通っています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">ここはクイズにしましょう。問題です。曇った窓に、指で描くといちばん絵になる形は何でしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">うーん……あたしの似顔絵！</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：同じテーマでも、道具（GPT 系の画像生成と ComfyUI など）ごとに効く書き方が違うので、配布用は道具別に1本ずつ用意する。画像の中の文字は崩れやすいため、貼り紙などは文字を読ませる構図にせず、小物と光で状況を伝える。直近の配布と題材が被っていないかを機械的にチェックしてから追加する。</li>
 <li><strong>ひとことまとめ</strong>：レシピは道具ごとに、季節感は文字より小物で</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：カルガモ一列の先頭に立ってほしい人ランキング</h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_5.png" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：カルガモ一列の先頭に立ってほしい人ランキング</h2><figure class="article-figure"><img src="../heroes/2026-11-11_カルガモ一列の約束とミラーボール騒動_5.webp" alt="カルガモ一列の約束とミラーボール騒動🪩 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の会話テストでずっと話題になっていた「カルガモ一列」。せっかくなので、三姉妹で「先頭を任せたい人」を格付けしてみました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい第1位、あたし！ 宝箱がありそうな壁に向かって突き進む、冒険者の勘があるから！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">その勘で、柵に挟まっていましたよね。第3位でお願いします。</div></div></div>

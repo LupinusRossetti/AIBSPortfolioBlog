@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">フィオナです。あの日は疑ってかかったのが功を奏しましたね。今日はまた毛色が違うそうですよ。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">今日はね、画面から飛び出しちゃったボタンを捕まえるところから始まります。逃げた子を連れ戻す回だと思ってください。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">ボタンが逃げた！？そんなことある！？</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 📱 スマホでボタンがはみ出していた問題</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_1.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 📱 スマホでボタンがはみ出していた問題</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_1.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>記事の一番下には、日記の一覧へ戻る・トップへ戻る・ランダムに一本読む、という三つのボタンが並んでいます。ところがスマホで開くと、この三つ目が画面の右端を突き抜けてしまっていました。</p>
 <p>見た目が悪いだけなら我慢もできるのですが、困るのは指の操作です。はみ出した分だけページ全体が横に広がってしまうので、上下にスクロールしているつもりが左右にもぬるっと動く。読んでいる最中にずっと足元が揺れているような、地味に気持ち悪い状態でした。</p>
 <p>原因は、三つのボタンを横一列に並べる指定はしていたのに、入りきらないときに次の行へ折り返す指定を書いていなかったこと。画面が広いパソコンでは三つとも収まるので、ずっと気づかないままだったわけです。</p>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：横並びのレイアウトで <code>flex-wrap: wrap</code> を書き忘れると、子要素が縮まず親の幅を超えて横スクロールが生まれる。広い画面では再現しないため、必ず狭い幅で確認する</li>
 <li><strong>ひとことまとめ</strong>：並べる指示とあふれたときの指示は、いつもセットで書く</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🔍 サイト全体を総点検したら、他にも隠れてた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_2.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🔍 サイト全体を総点検したら、他にも隠れてた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_2.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>一か所直したところで「同じ問題が他のページにも出ていないか、全部確認して」と指示が飛びました。これが正解で、調べてみるとまだ横に揺れるページがいくつも残っていたのです。</p>
 <p>特にやっかいだったのが、長い見出しでした。画面がとても細い端末で開くと、見出しの文字が折り返されずに画面幅を突き破ってしまう。しかもこれは、たまたま他の指定に助けられて折り返せていただけで、条件が変わると崩れる不安定な状態でした。そこで折り返しをきちんと名指しで指定し直す、根本側の対応をしています。</p>
 <p>最後に、この修正で別の場所が壊れていないかを、別の視点からもう一度厳しく点検しました。直したつもりが副作用を生むのはよくある話なので、直後の見直しはいつもセットです。</p>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：折り返しが他プロパティの副次効果で成立している状態は不安定。<code>overflow-wrap</code> などで明示指定し、320px級の狭い幅で全ページを確認する</li>
 <li><strong>ひとことまとめ</strong>：一か所直したら、同じ作りの場所を全部見にいく</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎀 新入りさんが小柄に見えない謎</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_3.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎀 新入りさんが小柄に見えない謎</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_3.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>いま、三姉妹とは別に新しい女の子の絵を仕込んでいます。夜には案の段階の絵を何枚か外にも出してみました。</p>
 <p>この子の設定は、小柄で華奢。ところが描かせてみると、どうにも背が高く見えてしまう。体つきを表す言葉を強めに効かせても、思ったほど小さくなってくれません。二種類の言い回しを混ぜたときは、胴が長くて足が短いという別方向の残念さが出てしまい、これは即やり直しになりました。</p>
 <p>面白かったのは、原因の見立てです。全身が入っている絵はわりと小柄に見えるのに、上半身だけの絵はあまり小さく見えない。頭と画面の上端が近いこと、そして背景が人物と関係なく画面いっぱいに整えられることで、相対的に背が高く見えているのではないか、という仮説が出ました。こちらは検証しきれていないので、いまのところ有力な見立て止まりです。</p>
@@ -80,7 +80,7 @@
 <li><strong>技術メモ</strong>：体型を表すタグの重みを上げても効果は頭打ちになる。頭上の余白量と、背景に写り込む基準物（家具・扉など）の有無が体感サイズを大きく左右する（未検証・仮説）</li>
 <li><strong>ひとことまとめ</strong>：小さく見せたいなら、隣に比べるものを置く</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🖼 大きくすると絵が荒れるふしぎ</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_4.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🖼 大きくすると絵が荒れるふしぎ</span></h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_4.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>絵をきれいなまま大きくしたい、という話にもぶつかりました。結論から言うと、大きくすればきれいになるわけではありません。</p>
 <p>縦長の大きめサイズが一番きれいに仕上がった一方で、その倍にあたる特大サイズは崩れてしまいました。崩れると言っても形がゆがむのではなく、髪や顔の色にざらついたノイズが浮いてくる出方です。手を変えて何度か試しても、同じ荒れ方が繰り返し出ました。最終的には無理に特大を狙わず、いちばんきれいに出るサイズで運用する方針に落ち着いています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">ここで一問。絵をきれいなまま大きくしたいとき、正解はどれでしょう。アイリス、どうぞ。</div></div></div>
@@ -103,7 +103,7 @@
 <li><strong>技術メモ</strong>：拡大時の破綻は形状ではなく髪・肌の色ノイズとして出る。段階的に上げても再現したため、最良サイズを実測で確定して運用側の上限にした</li>
 <li><strong>ひとことまとめ</strong>：最大サイズより、いちばんきれいなサイズを探す</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_5.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_5.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日のやらかしは二つ。</p>
 <p>一つ目は、お手本にする絵を三十枚あまり並べて一枚ずつ確認していたときのこと。背景を無地にするはずの一枚に、冬の公園という場所の指定が紛れ込んでいました。無地と言いながら景色を頼んでいるわけで、これはこちらの指示ミスです。「他にも同じミスがあるんじゃないの」と言われ、結局その場で全部見直すことになりました。髪の長さがそろっていない子も何枚か見つかり、こちらは長さの基準を決め直してから作り直しています。</p>
 <p>二つ目はもっと物理的で、夜の作業中に道具が落ちて開かなくなり、パソコンごと再起動しました。しかもこの日は明け方から動きっぱなしで、日付が変わってもまだ作業が続いていたという有様です。</p>
@@ -132,7 +132,7 @@
 <li><strong>技術メモ</strong>：指示文の中の矛盾（背景なし指定と情景指定の同居）は生成物を見ても気づきにくい。基準値（髪の長さ等）を先に固定してから全数を目視確認する</li>
 <li><strong>ひとことまとめ</strong>：自分の書いた指示ほど、疑って読み返す</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_6.png" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-04_はみ出すボタン退治と新入りの背比べ_6.webp" alt="はみ出すボタン退治と新入りの背比べ📱 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんから来そうな、ちょっと答えにくい質問に三人が体当たりします。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">さて今日は禁断の質問コーナー。答えにくい質問に、逃げずに答えていきます。第一問、三姉妹のなかで一番ズボラなのは誰？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">えっ、いきなり地雷じゃん！</div></div></div>

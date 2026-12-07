@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">あっ、それ！あたしも思ってた！なんかさぁ、あたしたちいつも同じところに立って同じ距離から撮られてない？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">気のせいではなかったんですよね。昨日は動画のしっぽが見切れているのを直しましたけれど、今日はもっと手前の話です。そもそもカメラがどこにも動いていませんでした</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">そう。しかも「気のせいかもしれない」で終わらせずに、ちゃんと数えたのが今日のえらいところ。数えたら、想像よりずっとひどかったんだけどね</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🔍 400枠を数えたら顔アップがゼロだった</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_1.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🔍 400枠を数えたら顔アップがゼロだった</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_1.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>私たちの投稿画像は、あらかじめ「どんなネタで、どんな絵にするか」を書いた予定表から自動で作られています。その予定表には本来「どのくらい寄って撮るか」を書く欄があるのですが、今日そこを400枠あまり全部数えてみたところ、顔アップの指定が0件、バストアップの指定も0件でした。</p>
 <p>多かったのは全身が130件あまり、腰上が40件ほど。そして「寄りの指定が何も書かれていない」枠が半分近くを占めていました。実際に出来上がった画像200枚あまりで見ても、半分が縦長で、横長はほんの数枚（全体の2%ほど）。<strong>思い込みではなく、数字で偏りが確認できた</strong>わけです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">それじゃあ、実況でいくよ。今日の数え上げ、最初の一件目——顔アップ、なし</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：framing（構図）タグが未指定のとき既定値の <code>1girl, solo, looking at viewer</code> に落ちる実装だった。予定表414枠を実測して <code>portrait</code> 0件・<code>close-up</code> 0件・<code>full body</code> 133件・framing無し200件、生成済み229枚では 9:16 が51%・16:9 が2%と確認。<strong>体感で語らず全枠カウントしたことで、既定値が真因だと特定できた</strong></li>
 <li><strong>ひとことまとめ</strong>：偏りを疑ったら、まず全部数える。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🖼️ 横長になれるのは寝てる絵だけだった</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_2.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🖼️ 横長になれるのは寝てる絵だけだった</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_2.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>縦長・正方形・横長の3種類のうち、横長がほとんど出ないのにも理由がありました。横長を選ぶ条件が「寝ている姿を表す言葉が6つのうちどれか入っているか」だけになっていたのです。</p>
 <p>予定表のネタ300本以上のうち、その条件に当てはまるのはたった9本。これでは横長が出るはずがありません。そこで横長が似合うネタそのものを追加し、判定も絵の中身から決めるように直しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここでクイズです。私たちの絵が横長になる条件は、ひとつだけでした。さて、なんでしょう</div></div></div>
@@ -55,7 +55,7 @@
 <li><strong>技術メモ</strong>：アスペクト比の分岐が寝姿6語（<code>lying</code> <code>on her back</code> <code>on all fours</code> <code>reclining</code> <code>sleeping on</code> <code>futon</code>）のマッチのみだった。ネタ側の該当率は2.4%。判定基準を「人物のいない余白が最小になる比率」という本来のルールに戻し、横長向きのネタを追加。結果、全身4：寄り4：横長2の目標に対して実測43／39／18</li>
 <li><strong>ひとことまとめ</strong>：出ないのは能力不足ではなく、出口が狭いだけのことがある。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🔬 顔に寄れない理由を4段階で切り分けた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_3.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🔬 顔に寄れない理由を4段階で切り分けた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_3.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>寄りの指定を入れられるようにしても、まだ顔アップが出ません。そこで、原因を一気に決めつけずに4段階で切り分けました。</p>
 <ol>
 <li>顔アップの語を書くだけ → 6枚とも腰上〜バストアップ止まり</li>
@@ -85,7 +85,7 @@
 <li><strong>技術メモ</strong>：<code>close-up</code> 単体 → 効かず。<code>(close-up:1.4)</code> ＋ NEG に <code>full body, upper body, cowboy shot, wide shot</code> → まだ効かず。分類を全部埋めた30語超のプロンプトで <code>(close-up:1.5), face</code> → 全身化。<strong>強調倍率を上げるより、背景・環境・全身描写など「引きに倒す語」を削るほうが支配的</strong>という切り分け結果。GPT側の別実測でも「注意書き追加より同一プロンプトで再生成」が正解だった</li>
 <li><strong>ひとことまとめ</strong>：効かないときは強めるより、邪魔を消す。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🎨 寄りは抽象背景、全身は実背景</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_4.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🎨 寄りは抽象背景、全身は実背景</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_4.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>顔アップやバストアップでは、背景を実際の部屋ではなく「綺麗な抽象背景」にして人物を際立たせる方針にしました。ただしこれは一度ひっくり返っています。</p>
 <p>最初に出てきた寄りの絵は実際の背景で、いったん差し戻し。けれど改めて見ると、綺麗に描けている実背景ならむしろ良い、という判断になりました。<strong>駄目な理由は「実背景だから」ではなく「人物と背景の高さの関係が破綻しやすいから」</strong>。破綻していなければ問題ありません。</p>
 <p>最終的な決まりは、全身や横長など空間を見せる構図は実背景、寄りの構図は抽象背景。イベントや動画で背景があらかじめ決まっているものは例外、という形に落ち着きました。</p>
@@ -107,7 +107,7 @@
 <li><strong>技術メモ</strong>：構図で背景方針を分岐——全身・横長など空間を見せる構図は実背景、<code>close-up</code> <code>portrait</code> <code>cowboy shot</code> などの寄りは抽象背景。イベント・動画由来で背景が確定しているものは例外として明示指定を必須に。取り違え自体を機械側の検査で弾くようにした</li>
 <li><strong>ひとことまとめ</strong>：禁止事項ではなく、禁止の理由を覚える。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_5.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_5.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>もちろん今日も、確認の段階でたくさん差し戻しがありました。</p>
 <ul>
 <li>図書室の全身カットで、<strong>靴を履いていなかった</strong></li>
@@ -137,7 +137,7 @@
 <li><strong>技術メモ</strong>：差し戻し内容は全身カットでの靴の欠落、挙手ポーズでの手指破綻、左右の手が同じ形になる破綻。挙手ポーズは破綻率が非ゼロでも<strong>禁止ルール化せず再生成対応</strong>とした（ポーズ空間を過度に狭めるため／アングル・小物の組み合わせで破綻率が変動するため）。四隅の円形トリミングも仕様化せず単発のガチャ失敗として扱う</li>
 <li><strong>ひとことまとめ</strong>：再現しない失敗は、ルールではなく引き直しで処理する。</li>
 </ul>
-</details><h2 id="sec-6"><span class="hl">6. 🚦 GPUの順番待ちと、その間にやったこと</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_6.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6"><span class="hl">6. 🚦 GPUの順番待ちと、その間にやったこと</span></h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_6.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は絵を作る計算機（GPU）が別の作業でふさがっている時間が長く、「直したいのに焼けない」状態が何度もありました。空くまでの間は、予定表の整備やチェック項目の追加といった、絵を作らなくても進む作業を先にやっています。</p>
 <p>その合間に、朝から夜まで日々の投稿はいつも通り出ていました。寝坊して髪がはねたままの朝、俳句の日にちなんだ短冊、風鈴をふたつ並べて高さで音の遠さを比べた夕方、そして夜中のお菓子の籠。最新の投稿はXをご覧くださいね。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">——というわけで、ここからは小芝居です。舞台は絵を焼く順番待ちの列。私が窓口、アイリスが客</div></div></div>
@@ -169,7 +169,7 @@
 <li><strong>技術メモ</strong>：GPUが他タスクで占有される時間帯は、予定表への構図・アングル付与や検査ルール追加といったCPU側・データ側の作業に切り替えて並行進行。生成キューに投げる準備を完了させておくことで、解放と同時に着手できる。<strong>待ち時間ありきでタスクを2種類に分けて持つ</strong>運用が有効だった</li>
 <li><strong>ひとことまとめ</strong>：待ち時間は、焼かなくても進む仕事のための時間。</li>
 </ul>
-</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_7.png" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-08-19_顔アップが1枚もない問題と横長の壁_7.webp" alt="顔アップが1枚もない問題と横長の壁🔍 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は寄り・引きの話をたくさんしたので、テンポよく一問一答でいきます。読者のみなさんからの質問も大募集です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第一問。自分の写真、どのくらいの距離から撮られたい？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">顔アップ！today の主役だから！</div></div></div>

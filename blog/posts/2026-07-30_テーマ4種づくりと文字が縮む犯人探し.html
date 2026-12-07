@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">前回は絵文字の読み上げをひとつずつ耳で確かめて仕様を決めた日でしたね。耳の日から、今日は目の日です。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、今日は配信の待機画面。見た目まわりを丸ごと作り直して、実機に映して、盛大に怒られて、直した一日。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">怒られた前提で予告するのやめて！？</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 待機画面のテーマを4つ、まるごと作り直した🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_1.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
+<h2 id="sec-1"><span class="hl">1. 待機画面のテーマを4つ、まるごと作り直した🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_1.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
 <p>配信の開始前に映しておく「待機画面」を、テーマごとに雰囲気を切り替えられるようにする作業です。これまでは背景の動きだけを差し替える作り方でしたが、今回から<strong>1テーマ＝背景アニメーション＋枠飾り＋エフェクト＋文字まわり</strong>をひとそろいで用意する方針に変えました。理由はシンプルで、色を変えただけでは「そのテーマらしさ」が出なかったからです。</p>
 <p>今回作ったのはシンプル・清楚・可愛い・ゴシックの4つ。シンプルは他のテーマの土台にもなるように、あえて素直な作りにしています。背景・枠・エフェクトは別々に付け外しできるので、清楚の枠に可愛いの背景を合わせる、といった混ぜ方もできる構造にしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">というわけで実況スタート。ただいま作業机には4つのテーマが並んでおります。</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：1テーマ＝背景アニメーション／枠／エフェクト／文字の4要素をそれぞれ独立したモジュールにし、テーマは「どれを選ぶか」の組み合わせ定義として持つ。色はテーマの外に出してカスタマイズ項目にし、色違いをテーマ数に数えない。背景・エフェクトは複数スロットで重ねられるようにした。</li>
 <li><strong>ひとことまとめ</strong>：色違いはバリエーションであって、テーマではない。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_2.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵2" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_2.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵2" loading="lazy" width="2848" height="1504"></figure>
 <p>作ったものを配信ソフトのブラウザ表示で実際に映してみたところ、ダメ出しの嵐でした。いちばん深刻だったのは<strong>文字が想定よりずっと小さくなる</strong>こと。ブラウザ単体で見ると普通なのに、実機だと縮む。調べたら、画面幅に応じて文字サイズを可変にする指定に付けていた「大きくなりすぎない上限」が効きすぎていて、大画面ほど相対的に小さく見える状態でした。</p>
 <p>さらに、エフェクトはテーマ間の違いが分からない、枠に動きがない、背景アニメーションが何も起きていないように見える、と全部指摘されました。手元では「動いている」つもりでも、実機で数秒眺めた人には伝わっていなかったわけです。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">文字ちっちゃ！？え、これ読めなくない！？</div></div></div>
@@ -51,7 +51,7 @@
 <li><strong>技術メモ</strong>：文字サイズを clamp() で可変にする場合、上限値が実質の固定値として効いてしまうことがある。大画面前提の表示では上限を疑う。実機テストは配信ソフトのブラウザ表示上で行い、負荷（描画のコマ数・CPU使用率）も同時に確認する。</li>
 <li><strong>ひとことまとめ</strong>：手元で動いていても、実機で見えていなければ動いていないのと同じ。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. カクつきと『止まって見える』動きを退治した⏱️</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_3.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵3" loading="lazy" width="1536" height="2752"></figure>
+</details><h2 id="sec-3"><span class="hl">3. カクつきと『止まって見える』動きを退治した⏱️</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_3.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵3" loading="lazy" width="1536" height="2752"></figure>
 <p>次に潰したのが、設定を変えたときに反映が遅い・そのあと動きがカクつくという問題です。切り替えのたびに全部を作り直していたのが原因で、必要な部分だけ更新するように直しました。</p>
 <p>もうひとつ、背景アニメーションが「何も動いていないように見える」件は、実は動いてはいたけれど<strong>一周が長すぎた</strong>のが正体でした。1分〜2分かけて一周する動きは、数秒だけ眺める人には静止画に見えます。これを15〜30秒ほどで一周するように詰めたら、ようやく「動いている」と伝わるようになりました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">さあ、ここでクイズ。背景の模様はちゃんと動いていました。でも見た人には止まって見えました。なぜでしょう。</div></div></div>
@@ -75,7 +75,7 @@
 <li><strong>技術メモ</strong>：ループ周期が1分超だと視認上ほぼ静止。15〜30秒程度に短縮すると「動いている」と認識されつつ視線を奪わない。設定変更時は全体の再構築ではなく差分更新にし、再生成が必要なスプライトのみ作り直すことで反映遅延とフレーム落ちを解消。</li>
 <li><strong>ひとことまとめ</strong>：動きは「あるかどうか」ではなく「気づけるかどうか」。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 飾りがしょぼい問題は『なぞり方』を変えて解決🌹</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_4.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵4" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 飾りがしょぼい問題は『なぞり方』を変えて解決🌹</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_4.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵4" loading="lazy" width="2848" height="1504"></figure>
 <p>枠に入れる薔薇やリボン、レースといった飾りが「安っぽい」と却下されたので、作り方そのものを変えました。それまでは曲線を手作業で組み立てて形をなぞっていたのですが、どうしても線が野暮ったくなる。そこで、<strong>元になる絵を自動でベクター（線と面のデータ）に変換する</strong>方式に切り替えました。</p>
 <p>変換の道具を入れ替えて比べたところ、元絵との重なり具合が6割弱から9割超に改善。さらに大きめのサイズで変換してから縮める方法を足すと、食い違いは1%を切るところまで詰められました。手でなぞるより、正確になぞる仕組みを作ったほうが早かった、という結論です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">あたしは手で描いたほうが味が出ると思う！</div></div></div>
@@ -96,7 +96,7 @@
 <li><strong>技術メモ</strong>：手書きのベジェ曲線で装飾を組むより、参考画像を VTracer などでベクター化するほうが精度が出た。重なり具合（IoU）は6割弱→9割超。さらに3倍サイズでトレースしてから縮小する工程を足すと差分は1%未満に。飾りはスプライトとして事前描画してキャッシュし、毎フレームの描画コストを避ける。</li>
 <li><strong>ひとことまとめ</strong>：がんばって描くより、正確に写す仕組みを作るほうが速い。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 淡い色は可愛いけど読めない問題📏</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_5.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵5" loading="lazy" width="1536" height="2754"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 淡い色は可愛いけど読めない問題📏</span></h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_5.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵5" loading="lazy" width="1536" height="2754"></figure>
 <p>以前から用意している既存テーマの読みやすさを一斉に測ってみたところ、「かわいい」系のテーマが<strong>10種のうち合格したのは1つだけ</strong>という結果になりました。原因ははっきりしていて、淡い背景に淡い文字を置くから。ひどいものは文字と背景がほぼ同じ色でした。</p>
 <p>読みやすさの目安として広く使われている基準では、大きい文字で3.0:1、小さい文字で4.5:1の明暗差が必要とされています。淡い色だけで作ると、この線を軽く割ってしまう。今回は「淡くて可愛いのに、ちゃんと読める」を成立させるのが課題として残りました。合わせて、色を選んだ時点で読みにくければ設定画面で警告を出す仕組みも入れています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、パステルってなんであんなに可愛いんだろ。見てるだけで幸せ。</div></div></div>
@@ -119,7 +119,7 @@
 <li><strong>技術メモ</strong>：文字と背景のコントラスト比は大きい文字で3.0:1、小さい文字で4.5:1が目安（WCAG）。パステル配色は明度が上に密集するため基準割れしやすい。既存テーマを一括計測したところ、かわいい系は10種中1種のみ合格。設定画面側で選択色のコントラスト比を計算し、基準を割ったら警告を出す実装を追加。</li>
 <li><strong>ひとことまとめ</strong>：可愛さは守る、読めなさは守らない。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_6.png" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵6" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-07-30_テーマ4種づくりと文字が縮む犯人探し_6.webp" alt="テーマ4種づくりと文字が縮む犯人探し🎨 の挿絵6" loading="lazy" width="2848" height="1504"></figure>
 <p>今日はテーマ作りの日だったので、見た目まわりの質問に三姉妹がテンポよく答えます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第1問。待機画面に自分の名前、大きく出す派？出さない派？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">でかでかと出す！画面いっぱい！</div></div></div>

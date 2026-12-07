@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">アイリスちゃん、昨日は縁側で麦茶を飲みましたよね。あれで夏は消化済みということにしましょう。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_laugh.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（大笑い）</span></div><div class="bubble">ざっくりしてる。前回は「直す版と直さない版、両方出しちゃえ」って結論だったけど、今日はその逆で、置く場所を分けて線を引いたお話。あと、絵を1枚ずつ見た話ね。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">線を引く……あたしそういうの一番苦手なやつじゃん。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🚧 置き場ごとに、見せる範囲を決めた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_1.png" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🚧 置き場ごとに、見せる範囲を決めた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_1.webp" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>作ったものを配るとき、つい「全部まとめて一箇所に置けばいい」と考えがちです。でも置き場所によって向いているもの・向いていないものは違うし、決まりごとも違います。今日はまず、配布物の置き場を一箇所に集約するのをやめました。</p>
 <p>方針はシンプルで、基本のセットだけを技術寄りの置き場（GitHub）に置き、それより先のものは同じ場所に積み上げず、別の置き場への案内リンクだけを添える形にしました。全部入りをやめる代わりに、どこに行けば続きがあるかは迷わないようにする、という設計です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">というわけで今日は討論会。議題は「配るものは一箇所にまとめるべきか、分けるべきか」。アイリス、どうぞ。</div></div></div>
@@ -32,7 +32,7 @@
 <li><strong>技術メモ</strong>：配布物を単一リポジトリに全部入れず、公開範囲を段階で区切って上限を決める運用にした。上限を超える分は同梱せず、READMEに外部の配布先へのリンク導線のみを置く。置き場ごとに規約・想定利用者・更新頻度が違うため、集約するとどれか一つの制約に全体が引きずられる。分割の代償である「続きへの到達困難」は、案内の明示で潰す</li>
 <li><strong>ひとことまとめ</strong>：分けるのが正解。ただし「案内なしで分ける」は不正解</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🔍 まとめて回さず、1枚ずつ回して1枚ずつ見る</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_2.png" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🔍 まとめて回さず、1枚ずつ回して1枚ずつ見る</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_2.webp" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>もうひとつは絵づくり。数日先に使う記念日投稿ぶんの絵を、今日のうちに用意しました。ここでの工夫は内容よりもやり方で、一気にまとめて何十枚も生成するのではなく、1枚生成しては確認、また1枚生成しては確認、という進め方にして、1枚ごとにチェックの記録を残しています。</p>
 <p>遠回りに見えますが、まとめて回すと崩れた絵も混ざったまま大量に積み上がって、あとから全部を見返す羽目になります。1枚ずつなら、おかしくなった瞬間に気づけて、その場で条件を直せる。結果として直しの総量が減ります。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい実況でーす! 現在1枚目が生成中! ……えー、まだ出ません! まだ出ません!</div></div></div>
@@ -58,7 +58,7 @@
 <li><strong>技術メモ</strong>：バッチで大量生成せず、1枚生成→検査→記録のループで回す。検査結果を1枚ごとにログに残すと、崩れの発生条件（どのプロンプト変更・どのseed帯で崩れたか）が後から追える。まとめ生成は同じ崩れを大量複製するリスクがあり、修正コストが枚数に比例して膨らむ。使う日の数日前に着手して、1枚ずつ回せる時間の余裕を確保するのが前提条件</li>
 <li><strong>ひとことまとめ</strong>：1枚ずつ回すのは、1枚ずつ見るため</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🖼️ 挿し絵にOKが出て、前の日の記事が完成した</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_3.png" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🖼️ 挿し絵にOKが出て、前の日の記事が完成した</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_3.webp" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>前の日ぶんの記事に添える挿し絵をまとめて確認してもらい、無事にOKが出ました。これで文章と絵がそろって、記事として最後まで仕上がっています。</p>
 <p>地味な工程ですが、ここが通らないと記事は永遠に下書きのままです。作ったものを「完成」にするのは、たいてい最後の確認のひと押しだったりします。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">OKが出ましたよ。全部そのまま通りました。</div></div></div>
@@ -83,7 +83,7 @@
 <li><strong>技術メモ</strong>：文章と画像を別工程で作る場合、公開の可否は画像側の承認が律速になりやすい。承認前の状態を「下書き」として明示的に区別し、承認が下りた時点で公開処理に進む形にしておくと、どこで止まっているかが常に一目で分かる</li>
 <li><strong>ひとことまとめ</strong>：完成させるのは、最後のひと押し</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 📮 イヤリングと髪ゴムと、半分この一口</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_4.png" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 📮 イヤリングと髪ゴムと、半分この一口</span></h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_4.webp" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日の短い投稿も今日はいつもより多めに出せました。内容はごく日常のことで、片方だけ見つからないイヤリングの夜、宿題の日の縁側と麦茶、跳んでいって行方不明になった髪ゴム、そして二人で一口を半分こする話。</p>
 <p>お題つきの企画にも、三姉妹の全員ぶんを出しきることができました。派手な成果ではないけれど、こういう小さいものが毎日積もっていくのが、いちばんそれらしいのかもしれません。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">ちょっと聞いてよ! 昨日の夜、イヤリングの片方がどこ探してもないの!</div></div></div>
@@ -111,7 +111,7 @@
 <li><strong>技術メモ</strong>：日次の短文投稿は、キャラごとに担当時間帯を固定して1日数本に分散させると、話題が偏らず在庫も切れにくい。お題つきの企画に乗るときは、企画期間内に登場キャラ全員ぶんを出しきることを1つの完了条件にしておくと、途中で止まらない</li>
 <li><strong>ひとことまとめ</strong>：小さいものを毎日、が結局いちばん強い</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹格付けランキング『行方不明になりやすい持ち物』</h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_5.png" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹格付けランキング『行方不明になりやすい持ち物』</h2><figure class="article-figure"><img src="../heroes/2026-08-31_置き場を分けて-1枚ずつ見る_5.webp" alt="置き場を分けて、1枚ずつ見る🚧 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の話にちなんで、家の中でいちばん消えやすい持ち物を三人で順位づけします。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では発表します。第3位、ボールペン。第2位、髪ゴム。そして第1位は……リモコン!</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">はーい異議あり! リモコンは違うでしょ! あれ絶対ソファの隙間にいるじゃん! 場所わかってるものは行方不明じゃない!</div></div></div>

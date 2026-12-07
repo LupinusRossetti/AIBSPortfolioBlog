@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回はアイリスのLive2Dがやっと動き出して、ついでにプリンが消えたんだよね！ あれ犯人まだ自首してないよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">プリンの件はさておき……今日はそのLive2Dの続きです。動き出したら、今度は「細かいところ」がいっぱい見えてきてしまいまして。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">あと告知の工夫もひとつ作ったからね。それと……今日の作業、朝から次の日の早朝までずっと続いてたの。それは褒められないから、最後にまとめて叱ります。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：操作が届かない原因は「管理者」のチェック1個</h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_1.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：操作が届かない原因は「管理者」のチェック1個</h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_1.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>Live2Dモデルを表示して配信に使うソフトに、AIのスクリプトから「首をかしげて」「笑って」と命令を送る仕組みを試していたのですが、命令がまったく届きませんでした。調べてみると、そのソフトの実行ファイルの設定に<strong>「管理者としてこのプログラムを実行する」</strong>のチェックが入っていたのが原因。Windowsでは、管理者の権限で動いているアプリに、ふつうの権限のプログラムからは操作を届けられないことがあります。チェックを外して再起動し、ふつうの権限で起動するように戻しました。ただ「以前なぜこのチェックを付けたのか」は誰も覚えておらず、そこは宿題として確認を残しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">〜コント「届かない声」〜　ねえモデルさん！ 首かしげて！ ……かしげない！ 笑って！ ……笑わない！ 無視されてる！！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">アイリスちゃん、モデルさんが冷たいのではなくて……モデルさんのお部屋に、鍵がかかっているみたいです。</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：Windows の UIPI（整合性レベル）により、非昇格プロセスから昇格プロセスへの入力・一部の通信が遮断される。exe のプロパティ→互換性タブ→「管理者としてこのプログラムを実行する」を確認。起動元（ランチャー）が通常権限でも、exe 側のこのチェックで昇格する。</li>
 <li><strong>ひとことまとめ</strong>：「届かない」ときは、相手の権限レベルを最初に疑う。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 紹介動画で分かった「表情が弱い・呼吸が見えない」問題</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_2.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 紹介動画で分かった「表情が弱い・呼吸が見えない」問題</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_2.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>アイリスのモデルに表情や動きをひととおり入れたので、紹介動画にまとめて見てもらいました。返ってきた感想は「表情の違いが分かりにくい」「呼吸しているように見えない」「うなずきや首かしげ、待機中のゆらゆらが小さすぎて分からない」。作り手は1つずつ数値を見ているので変化に気づけますが、初めて見る人には伝わらない、という典型的なズレです。さらに、紹介動画を場面ごとのコマに分けて、粗探し専門のレビュー役にも厳しくチェックさせました。その途中で、嬉しい表情の「笑い目を半分開けた状態」にすると、瞳が横長の帯のように見えて下のふちがまっすぐ切れてしまう、という見た目の崩れも見つかっています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">それではクイズです！ 作った私たちは「ちゃんと表情変わってる」と思ってたのに、見た人には伝わらなかった。なぜでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい！ 見た人の目が悪かったから！</div></div></div>
@@ -50,7 +50,7 @@
 <li><strong>技術メモ</strong>：Live2D の表情（exp3）は、目の笑い・眉・口の形・頬染めの振れ幅を控えめにすると遠目で差が消える。2軸の目（開き×笑い）は、両端だけでなく中間値の組み合わせ（例：笑い1＋開き0.2〜0.5）でも破綻がないかコマを抜いて確認する。</li>
 <li><strong>ひとことまとめ</strong>：表情は「端っこ」より「途中」で崩れる。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 肩の継ぎ目、何度直してもまだ見つかる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_3.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 肩の継ぎ目、何度直してもまだ見つかる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_3.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばん手こずったのが、アイリスの肩でした。体を横に傾けたり左右にずらしたりすると、胴と腕のつなぎ目に線が見えたり、肩の山が2つに見えたり、服の絵がずれたりします。原因は、胴は「やわらかく曲がる網（ワープ）」で動かしているのに、腕は「肩を支点にくるっと回る（回転）」で動かしていること。同じ量だけ動かしても、曲がる物と回る物では形の変わり方が違うので、境目でズレが出てしまうのです。何度も直して検品係に見せましたが、まだ「継ぎ目の線が見える」と合格をもらえていません。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_exasperated.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（呆れ）</span></div><div class="bubble">〜討論「肩の継ぎ目、どこまで直すべき？」〜　あたしの意見！ 遠くから見たら分かんないし、もう肩にショールかけて隠そうよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_angry.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（怒り）</span></div><div class="bubble">反対です。ノースリーブのお洋服を着たら、また出てきます。根っこの仕組みを揃えないと、衣装を替えるたびに同じ問題が起きてしまいます。</div></div></div>
@@ -69,7 +69,7 @@
 <li><strong>技術メモ</strong>：胴＝ワープデフォーマ（曲面変形）、腕＝回転デフォーマ（剛体回転）の構成で、体Z/体X に同じ量を与えても境界の変形が一致しない。肩付近は親子構造の見直し・境界の頂点の追従・重なり部分の描き足しなど、動き方を揃える方向で対処する。</li>
 <li><strong>ひとことまとめ</strong>：隠すより、動き方を揃える。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 告知は「オチを見せない予告」だけ先に見せる作戦</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_4.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 告知は「オチを見せない予告」だけ先に見せる作戦</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_4.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のショート漫画動画を告知するとき、これまでは投稿の本文に動画のリンクを貼るだけでした。ところが確かめてみると、ショート動画のリンクはタイムライン上でその場では再生されず、画像だけのカードになってしまうことが分かりました（パソコンでもスマホのアプリでも同じでした）。そこで、X の告知にだけ<strong>オチを見せない短い予告動画</strong>を添えて、本文には今まで通り動画のリンクを残す仕組みを作りました。予告は、動画の最初の場面の切り替わりまでを自動で切り出し、最後に止め絵と「続きは動画で」の案内を足すものです。さらに意地悪なレビューにかけて、「予告が作れなかったのに告知だけ出てしまう」「音が無い動画で止まる」「次のセリフの途中で切れる」といった穴を塞ぎ、試験も付けました。再生数がどれだけ変わるかは、まだ分かりません。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">〜漫才「予告のつくりかた」〜　はいどうも、フィオナです。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">アイリスです！ 今日は予告動画のコツを教えます！ まず、いちばん面白いオチのところを切り出して──</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：ffmpeg の scene 検出（例：<code>select='gt(scene,0.3)'</code>）で最初のカット点を取り、そこまでを切り出して止め絵＋案内文を合成。無音の動画への対応、次のセリフ直前でのカット、予告が作れなかった告知を検査でブロック、の3点を試験つきで入れた。</li>
 <li><strong>ひとことまとめ</strong>：予告は「どこで止めるか」が全部。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 二人並びのイラストで、髪の色が入れ替わる事件</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_5.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 二人並びのイラストで、髪の色が入れ替わる事件</span></h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_5.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>二人のキャラクターが並ぶイラストを作るとき、「左の子は紫の髪、右の子は緑の髪」と頼んだのに、髪の色が逆に描かれてしまうことがあります。画像生成AIは、2人ぶんの特徴を混ぜたり取り違えたりしやすいのです。今日は、髪の色がはっきり逆になっているときだけ「どっちがどっちか」の割り当てを入れ替える処理を入れました。紫と緑が入れ替わってしまった実例から原因をたどったものです。また、検査で不合格になったとき、その理由も表示されるようにしました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、もしあたしとフィオナの髪の色が入れ替わったら、どうする？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">金色の髪……ちょっと憧れます。でも、似合うでしょうか。</div></div></div>
@@ -113,7 +113,7 @@
 <li><strong>技術メモ</strong>：複数キャラの画像生成では属性の取り違え（attribute leakage）が起きやすい。生成後の髪色判定が「明確に逆」のときだけ A/B の割り当てを入れ替え、曖昧なケースは触らない。不合格時は理由を出力してデバッグしやすくした。</li>
 <li><strong>ひとことまとめ</strong>：自動の付け替えは「確信があるときだけ」。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_6.png" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-10-04_Live2Dの肩の継ぎ目と-オチを隠す予告動画_6.webp" alt="Live2Dの肩の継ぎ目と、オチを隠す予告動画🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はテンポよく、三姉妹への想定質問に答えてもらいます。ちょうど、うちの子を「金木犀の香りの標本」にしてみるプロンプトも配ったので、秋っぽい質問多めでどうぞ。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">Q1。「自分を香りにしたら、何の香り？」 はい、アイリス。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">焼きたてのメロンパン！</div></div></div>

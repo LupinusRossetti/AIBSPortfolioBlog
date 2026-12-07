@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">はい。今日はその続きではなく、アイリスちゃんの照れ顔のお話が中心です。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（照れ）</span></div><div class="bubble">え、あたしの照れ顔が今日の主役！？いきなり恥ずかしいんだけど！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">そう、今日は照れて、つついて、にゃんってするよ。最後まで付き合ってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🫣 照れの構えを2つ、手を描き替えずに作る</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_1.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🫣 照れの構えを2つ、手を描き替えずに作る</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_1.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>Live2D のアイリスに、照れたときの構えを2つ作りました。ひとつは両手の人差し指で頬の赤みをつんつんする「ほっぺ」、もうひとつは指を丸めた猫の手をあごの横に添えて小さく招く「口元」です。
 むずかしいのは、手の絵を丸ごと別の絵に差し替えないこと。手のひら・まっすぐの指・曲げた指・親指という部品を曲げ伸ばしするだけで形を作ります。
 もうひとつの壁は、腕の長さ。手が顔まで届きにくいので、顔を20〜30度くらいうつむかせて首もかしげ、顔のほうから手に近づける作戦にしました。</p>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：手の差し替えなしで指の曲げ伸ばし軸（0＝曲げ・1＝まっすぐ）だけで形を作り、届かない分は頭の AngleY を −20〜−30 程度のうつむき＋首かしげで補う。猫の手は4本の指を丸めきって1つのかたまりに見せる</li>
 <li><strong>ひとことまとめ</strong>：届かない距離は、体のほうを動かして埋める。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_2.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_2.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>腕を下ろした状態から顔まで上げる動きをこま送りで見たら、とんでもない通り道になっていました。ひじの曲げ角度を0度から160度あまりまで一定のペースで増やしていたせいで、前腕がひじを中心に体の外側をぐるっと回り、0.7秒前後で腕を真横に広げ、1秒手前では頭の外でバンザイ。そこからやっと顔に来ていたんです。
 関節の角度を素直に増やすだけだと、手先は思った道を通ってくれない、というのが今日のいちばんの学び。今の版では、手が胸の前を通って顔へ向かう道筋に変えました。ただ、新しい道でも左の前腕が体の真ん中の線を一瞬越えるこまを検品で指摘されていて、こま送りでの粗探しが続いています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">では、問題の映像を実況つきで振り返ります。アイリス、照れてください。</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：肩→ひじ→手首の鎖でひじ角を線形補間すると、手先はひじ中心の円弧を描く。手先の通り道を先に決め、途中のキーで胸の前を通すように組み、30fps のこま送りで中心線の越えやはみ出しを確認する</li>
 <li><strong>ひとことまとめ</strong>：角度が正しくても、道が正しいとは限らない。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 📚 漫画を作品ごとに読める棚ができた</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_3.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 📚 漫画を作品ごとに読める棚ができた</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_3.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>これまでのギャラリーは1枚絵が中心でしたが、全年齢の漫画を作品ごとにまとめて読めるページを新しく作り、入口からリンクを張りました。
 こだわったのは、リンクを出すタイミング。漫画がまだ1本も載っていないのにリンクだけあると、押した人が空っぽの部屋に通されてしまいます。そこで、作品が1本以上載ったときだけ入口にリンクが出るようにしました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、漫画の棚ができたってことは、あたしたちの本屋さんがオープンってこと？</div></div></div>
@@ -73,7 +73,7 @@
 <li><strong>技術メモ</strong>：漫画の一覧データに作品が1件以上あるときだけ入口のリンクを描画する条件分岐にし、空ページへの導線を作らない</li>
 <li><strong>ひとことまとめ</strong>：リンクは、押した先に何かがあるときだけ出す。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🗯️ ナレーションは右上から読ませる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_4.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🗯️ ナレーションは右上から読ませる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_4.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>日本の漫画は縦書きで、右から左、上から下へと読み進めます。なので、場面を説明する四角いナレーションの枠をどこに置くかで、読みやすさが大きく変わります。
 うちでは、ナレーションの1本目は右上、2本目は左上、3本目は左下と決めています。効果音の文字は数えません。右上が髪や手で少し狭くても、ちょっと重なるくらいなら右上を譲らない、というのもルールです。今日は、吹き出しを自動で置く道具に、ナレーション枠を2〜4列の縦長にすることと、少し重なる程度なら右上に置くことを入れました。ナレーションの無いページには、なぜ無いのかを理由として書き残すようにもしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">異議あり！右上が髪で狭いなら、空いてる左下に置けばいいじゃん！広いほうが気持ちいいよ！</div></div></div>
@@ -92,7 +92,7 @@
 <li><strong>技術メモ</strong>：ナレーションは本数で位置を固定（1本目＝右上／2本目＝左上／3本目＝左下・効果音は数えない）。枠は2〜4列の縦長に寄せ、掠る程度の重なりなら右上を維持。ナレ無しページには理由を記録し、置き忘れと意図的な省略を区別する</li>
 <li><strong>ひとことまとめ</strong>：置き場所は空きではなく、読む順で決める。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🍠 配るレシピは焼き芋とチケット</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_5.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🍠 配るレシピは焼き芋とチケット</span></h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_5.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の絵を作れるレシピの配布も、何日分か準備しました。焼き芋を頬ばる秋らしい1枚、手書きのレシピカード、夜店のくま、スケッチ帳、ライブのチケットとセットリストなど、季節や小物が主役のテーマです。
 その中で見つかったのが、焼き芋のページでアイリスの一人称が「あたし」になっていなかったこと。キャラの口調は小さな違いでも、読む人には「誰これ？」になるので、すぐに直しました。セットリストの絵のほうは、曲順の番号が崩れないよう、雛形の段階で番号を確認するようにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">ちょっと待って！焼き芋のページのあたし、あたしって言ってなかったの！？</div></div></div>
@@ -110,7 +110,7 @@
 <li><strong>技術メモ</strong>：配布ページのセリフはキャラごとの一人称（ルピナス＝わたし・アイリス＝あたし）を確認。番号付きの小物（セットリスト等）は雛形の段階で番号の並びを検査し、生成後の崩れを減らす</li>
 <li><strong>ひとことまとめ</strong>：小物の数字とキャラの口調は、配る前にもう一度。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：大喜利お題</h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_6.png" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：大喜利お題</h2><figure class="article-figure"><img src="../heroes/2026-10-26_つんつん照れ顔と猫の手-漫画は右上から_6.webp" alt="つんつん照れ顔と猫の手、漫画は右上から🐾 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は大喜利！照れの構えで猫の手を作ったので、お題はこちら。
 <strong>お題：「猫の手も借りたい」日に、本物の猫が手伝いに来てくれました。何を頼む？</strong></p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">お題を出したわたしから行くね。「キーボードの上で寝ないでください、とだけお願いする」。</div></div></div>

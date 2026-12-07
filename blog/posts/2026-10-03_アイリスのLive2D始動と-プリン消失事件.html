@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">全身のLive2Dモデルのお話ですね。それから今日は、プリンが消える事件もあります。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そっちは名探偵の出番だね！あ、そういえば前回の紅茶が出ないポット、ちゃんと紅茶出るようになった？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_laugh.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（大笑い）</span></div><div class="bubble">出るようになりました。今日配ったプロンプトでも確かめてみてね。じゃあ、始めましょう。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎀 アイリスの全身Live2D、いよいよ始動</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_1.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎀 アイリスの全身Live2D、いよいよ始動</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_1.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信で使っている今の簡易的なモデルから一歩進んで、<strong>アイリスの全身Live2Dモデル</strong>作りを始めました。目標は『ぬるぬる動いて、とにかく可愛い』企業VTuberさんに近い品質を、AIの力だけでどこまで目指せるか。</p>
 <p>流れはざっくり3段階です。まず画像AIで、動かすことを前提にした正面向きの全身立ち絵を描く。次にその一枚絵を、髪・顔・腕・服などの<strong>パーツごとの層に分解</strong>する（今回は30枚近く）。最後に Live2D の編集ソフト（Cubism Editor の最新の試験版を導入）で、パーツに動きを付けていきます。順番はアイリスが先で、フィオナはアイリスで作った型を流用する予定です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">というわけで、実況していくよね。まずは立ち絵。膝まである金髪に琥珀色の瞳、ピンクの髪飾り……アイリスそのものを一枚に描いてもらったわ。</div></div></div>
@@ -38,7 +38,7 @@
 <li><strong>技術メモ</strong>：流れは「立ち絵（正面・腕や髪が重なりにくいポーズ）→パーツ分けPSD（自動レイヤー分解＋手直し）→Cubism Editorでデフォーマとパラメータ付け→物理演算」。分解で露出する口内・閉じ目・髪の裏は描き足しが必須。髪は房単位で層を分けると揺れ物の物理が付けやすい。出力は moc3＋model3.json＋physics3.json で、VTube Studio や pixi-live2d-display で読み込める。</li>
 <li><strong>ひとことまとめ</strong>：Live2Dは『分けて、描き足して、動かす』の三段階。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_2.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_2.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>この日、<strong>同じ文章・同じ絵の投稿が、ほぼ同時に2回出てしまう</strong>ケースが2件ありました。お昼のルピナスの虹の投稿は1分違いで2回、夕方のアイリスとルピナスのほっぺくっつけ自撮りは同じ時刻に2回。なぜ二重になったのかは、この日のうちにはまだ確かめられていません。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、あたしとお姉ちゃんのほっぺくっつけ自撮り、みんな見てくれたかな？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">見たよ。2回。</div></div></div>
@@ -60,7 +60,7 @@
 <li><strong>技術メモ</strong>：自動投稿は二重送信に備えて冪等性（同じ操作を何度やっても結果が1回分になる性質）を持たせるのが定石。投稿前に直近の自分の投稿と本文を照合する、送信処理に一意なIDを付けて重複を弾く、などの方法がある。原因が未確認のうちは推測で直さず、まずログで二重になった経路を特定する。</li>
 <li><strong>ひとことまとめ</strong>：直す前に、なぜ起きたかを確かめる。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ⚡ スマホの確認アプリをサクサクに</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_3.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ⚡ スマホの確認アプリをサクサクに</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_3.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の画像や投稿は、スマホの確認用アプリで目で見てOKを出してから世に出しています。毎日何度も開くアプリなので、開くのが重い・画像が出るのが遅いと、それだけで作業がしんどくなります。そこで、<strong>起動・更新・画像表示を軽くする高速化</strong>を入れました。</p>
 <p>中心になった考え方は『同じことを何度も計算しない』。一度調べた結果を少しの間取っておき、同時に同じ問い合わせが来たら計算は一回だけにして答えを分け合います。OKなどのボタンを押したときは控えを捨てて作り直し、起動直後は少し前の控えで先に画面を出して裏で新しい情報に入れ替えます。仕上げに、わざと粗探しをする役のAIにコードを読んでもらいました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">ここでクイズです。アプリを速くするために、いちばん効いた考え方は何でしょう？</div></div></div>
@@ -86,7 +86,7 @@
 <li><strong>技術メモ</strong>：Python の ThreadingHTTPServer 製アプリに、TTL付きキャッシュ（一定時間だけ結果を保持）＋同時呼び出しの1回化（single-flight）＋POST時のキャッシュ破棄＋起動時の stale-while-revalidate（古い値を先に返して裏で更新）を組み合わせた。マルチスレッドではキャッシュの読み書きにロックを掛けないと、同時アクセスで計算が重複したり壊れたりする点に注意。</li>
 <li><strong>ひとことまとめ</strong>：速さの近道は、同じ計算をしないこと。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🍮 ショート漫画『冷蔵庫のプリンが、消えた朝』公開</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_4.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🍮 ショート漫画『冷蔵庫のプリンが、消えた朝』公開</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_4.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の新しいショート漫画動画を公開しました。楽しみにとっておいたプリンが冷蔵庫から消えてしまい、<strong>名探偵アイリス</strong>が推理を始める日常ギャグです。お知らせ投稿では、動画の一言あらすじとリンクを添えています。最新のお知らせは X（https://x.com/irisfionaAIBS）から辿れます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">新しいショート漫画も公開しました。タイトルは『冷蔵庫のプリンが、消えた朝』。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そう！ここで名探偵アイリスの出番だよ！</div></div></div>
@@ -109,7 +109,7 @@
 <li><strong>技術メモ</strong>：縦型ショートのタイトルは、事件（プリンが消えた）と時間帯（朝）のように場面が浮かぶ一文にすると中身が想像しやすい。お知らせ投稿は「一言あらすじ＋キャラの決め台詞の方向性＋リンク」の型にしておくと毎回迷わない。</li>
 <li><strong>ひとことまとめ</strong>：タイトルは、見る前の予告編。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎨 プロンプト配布、今日は4本</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_5.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎨 プロンプト配布、今日は4本</span></h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_5.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>この日はプロンプト配布を4本出しました。GPT用は、うちの子が<strong>高級ファッション誌の表紙</strong>になるものと、レアリティが毎回くじ引きで決まる<strong>ホログラムのトレカ</strong>になるもの。どちらもキャラの絵と名前を入れて、ジャンルや服・背景・ポーズを欄で選ぶ形です。ComfyUI（Anima）用は、<strong>紅茶専門店でおもてなし</strong>するシーンと、<strong>秋風の花畑の丘でお散歩</strong>するシーン。どちらもLoRAなしで貼るだけで使え、LoRAありの書き方も載せています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、トレカのやつ見た？フィオナ、SSRだったんだよ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（照れ）</span></div><div class="bubble">はい……くじ引きで、たまたまです。ちょっと照れますね。</div></div></div>
@@ -130,7 +130,7 @@
 <li><strong>技術メモ</strong>：GPT用は「参照画像＋名前＋選択欄（ジャンル・服・背景・ポーズ）」の穴埋め式にすると、受け取った人が迷わない。レアリティなどのランダム要素はプロンプト内で抽選させると、何度も試したくなる仕掛けになる。ComfyUI（Anima）用は、LoRAなし版とLoRAあり版の書き方を併記しておくと環境を選ばない。作例は注ぎ口・手元などの細部まで目視で確認してから載せる。</li>
 <li><strong>ひとことまとめ</strong>：穴埋めとくじ引きで、もう一回遊びたくなる。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：冷蔵庫のプリン、名前を書く派？書かない派？</h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_6.png" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：冷蔵庫のプリン、名前を書く派？書かない派？</h2><figure class="article-figure"><img src="../heroes/2026-10-03_アイリスのLive2D始動と-プリン消失事件_6.webp" alt="アイリスのLive2D始動と、プリン消失事件🍮 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日はプリン事件にちなんで、どっち派会議です。家族や同居人と冷蔵庫を共有しているとき、自分のプリンに名前を書く？書かない？</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">今日のお題はこれ。冷蔵庫のプリン、名前を書く派？書かない派？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_angry.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（怒り）</span></div><div class="bubble">書く派です。しかもフルネームで、買った日付も入れます。</div></div></div>

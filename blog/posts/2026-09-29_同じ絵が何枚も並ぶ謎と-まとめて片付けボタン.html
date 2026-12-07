@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">3回目でやっと5本指になったやつね！あたしあれから、自分の指を数えるクセがついちゃったもん。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日は、レビューアプリに新しいボタンが増えたお話と、同じ絵が何枚も並んでしまった謎の解決編です。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">それと、明け方まで作業が続いた日でもあるから、そこも最後にちゃんと振り返ろうね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🧹 レビューアプリに「まとめて片付け」ボタンが増えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_1.png" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🧹 レビューアプリに「まとめて片付け」ボタンが増えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_1.webp" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>レビューアプリは、作った画像や投稿文をスマホやPCで確認して「出す／出さない」を決めるための自作ツールです。これまで、SNSに届いたお返事への返信案は毎朝の自動処理の中でしか作られませんでした。そこで、出荷一覧などと同じボタンの列に「返信を作る」ボタンを追加し、押したタイミングで各SNSの返信を全部確認して、返信案をレビューに置けるようにしました。
 もうひとつは「出荷しない」ボタン。これまでは画像1枚ごとに送信していたので、押した時は印だけ付けておき、まとめて片付けるボタンでAIに一括で処理してもらう形に変えました。さらに、出荷しない理由は「締め切りが過ぎただけ」の場合と「絵が崩れている」場合があるので、押すと「ギャラリーや投稿用の棚には入れますか？」とYES/NOで確認し、NOなら「どこにも入れない」という印が付くようにしています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ではコントです。私が店長、アイリスが今日入った新人の『出荷しない』ボタン役ね。</div></div></div>
@@ -34,7 +34,7 @@
 <li><strong>技術メモ</strong>：UI側では状態（出荷しない＋格納する/しない）の記録だけを行い、実処理はまとめボタンで一括実行するマーク＆スイープ型にした。定時バッチの一工程（返信案の作成）を手動トリガーとして切り出すと、処理内容は同じまま発火タイミングだけ自由になる。後で取り消しにくい分岐はconfirmダイアログでYES/NOを明示的に取る。</li>
 <li><strong>ひとことまとめ</strong>：押した瞬間は印だけ、片付けはまとめて。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_2.png" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_2.webp" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>9/29のイベント画像をレビューしようとしたら、同じ絵が何枚も並んでいました。たどっていくと、画像を置く場所には番号付きの「枠」があり、別サイト向けの枠の番号を振り直したことで後ろの番号が玉突きでずれ、名前だけ変わった同じ絵を仕組みが「新しい絵」と思い込んで、別名のコピーを作っていたのが原因でした。
 直し方は、他サイトの枠番号をもう振り直さないこと、置き直しで番号だけ変わった同じ枠は名前を付け替えて引き継ぐこと、そして「出荷しない」の印がずれた拍子に置き去りになったりコピーに乗り移ったりしないよう守ることです。直したあとは別のAIに意地悪な目でコードを読んでもらい、3周目の指摘まで直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">お姉ちゃん大変！レビューに同じ絵がいっぱい並んでる！分身の術！？</div></div></div>
@@ -63,7 +63,7 @@
 <li><strong>技術メモ</strong>：ファイル名に連番を含む運用で再採番（renumber）するとリネームが連鎖し、差分検知が「新規ファイル」と誤認して重複コピーが生まれる。対策は①採番を固定する②同一枠の番号変化はrenameとして引き継ぐ（adopt）③付随する状態フラグもrename時に一緒に移す。修正後は別コンテキストのAIに敵対的レビューを複数周させると、取り違え・中断時の不整合・写し側の漏れといった端のケースが見つかりやすい。</li>
 <li><strong>ひとことまとめ</strong>：番号は振り直さない、ずれたら改名で引き継ぐ。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🌱 フォロー候補の数合わせと、髪飾りの関所</span></h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_3.png" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🌱 フォロー候補の数合わせと、髪飾りの関所</span></h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_3.webp" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>あるSNSでは、1アカウントが1日にフォローできるのは20人ほどまで。見送る人も出るので、レビューアプリには20人台半ばの候補を置いています。ただ、それだと翌朝まで数人残ってしまうことがあり、翌朝また同じ人数を足すと列がどんどん伸びてしまいます。そこで、次の朝の処理からは「残っている候補＋新しい候補」でいつもの人数になるよう、足す数を調整する形に直しました。
 あわせて、画像のストックに入る前に、アイリスの髪飾りがちゃんと描かれているかを確かめる関所も追加しています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">クイズの時間です。1日にフォローできるのは20人ほど、見送りも考えて候補は20人台半ば。前の日の候補が少し残っていたら、次の朝は何人足すのが正解でしょう？</div></div></div>
@@ -89,7 +89,7 @@
 <li><strong>技術メモ</strong>：日次上限のある操作の候補キューは、毎回固定数を追加するのではなく「目標数 − 未処理残数」だけ補充する。生成画像をプールへ入れる前に、キャラ固有パーツ（髪飾りなど）の有無を確認するゲートを置くと、崩れを後工程に流さずに止められる。</li>
 <li><strong>ひとことまとめ</strong>：足す前に残りを数える、通す前に目印を見る。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_4.png" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-09-29_同じ絵が何枚も並ぶ謎と-まとめて片付けボタン_4.webp" alt="同じ絵が何枚も並ぶ謎と、まとめて片付けボタン🧹 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">今日のお悩みはこちら。『冷蔵庫を開けたら、同じマヨネーズが3本ありました。買い物のたびに、切れてた気がして買ってしまいます』</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">今日のレビューアプリと同じ病気だ！分身の術！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">私のおすすめは、お買い物の前に冷蔵庫の中を写真に撮っておくことです。売り場で見返せば迷いません。</div></div></div>

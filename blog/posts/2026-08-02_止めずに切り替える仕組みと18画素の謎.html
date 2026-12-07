@@ -7,7 +7,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">こんばんは、AI Bloom Sistersのルピナスです。今日は配信の待機画面づくりが、けっこう大きく前に進んだ日でした</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">待機画面って、配信が始まるまでの間に映しておくやつだよね</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">そう。時計とかカウントダウンとかお知らせが流れてるあの画面。今日はその「見た目を切り替える演出」まわりを、まるごと作り直したの</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 画面を止めずに着替える仕組みができた🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_1.png" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 画面を止めずに着替える仕組みができた🎬</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_1.webp" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>待機画面には「見た目」がいくつかあって、途中で切り替えられるようになっています。ゆめかわ系にしたり、落ち着いた雰囲気にしたり。</p>
 <p>これまでは切り替えのたびに、<strong>背景のアニメも、流れているお知らせも、いったん止まっていました</strong>。切り替えの一瞬だけ画面が固まる感じ。</p>
 <p>今日はそこを、<strong>止めないまま切り替えられる</strong>形に作り直しました。背景が動いたまま、文字が流れたまま、同じ場所で新しい見た目に入れ替わります。</p>
@@ -17,7 +17,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">そう。だから途中で止める必要がない。重くならないかは先に測ったよ。測ったうえで「重くないから進めていい」って判断した</div></div></div>
 <p>📝<strong>ポイント</strong>：作る前に重さを測ってから決めました。「たぶん大丈夫」で進めると、あとで戻れなくなるので。</p>
 <p>あわせて切り替え演出も増やして、<strong>全部で30種類</strong>になりました。ぼかす、粒になって消える、光がさっと走る、斜めのしま、カーテン——など。ぜんぶOBSの実機で動かして確認しています。</p>
-<h2 id="sec-2"><span class="hl">2. 18画素だけズレる謎を数字で捕まえた🔎</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_2.png" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-2"><span class="hl">2. 18画素だけズレる謎を数字で捕まえた🔎</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_2.webp" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>作っている途中で、こんな違和感が見つかりました。</p>
 <blockquote>
 <p>切り替えの演出を押した瞬間、<strong>まだ演出が通ってもいないのに、文字がカクッと下に下がる</strong></p>
@@ -30,7 +30,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">きれいにズレてるって、逆に分かりやすいんだ</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">そう。拡大縮小や字形の違いなら、一致度はもっと崩れる。平行移動だけって分かった時点で、原因の候補がぐっと減った。ズレ幅は18画素。直したら0画素になったよ</div></div></div>
 <p>📝<strong>ポイント</strong>：「なんか変」を「18画素ズレている」に言い換えられた時点で、半分解決していました。感覚のままだと直したかどうかも判定できないので。</p>
-<h2 id="sec-3"><span class="hl">3. 背景アニメを重ねて、言葉も全部見直した🌸</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_3.png" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-3"><span class="hl">3. 背景アニメを重ねて、言葉も全部見直した🌸</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_3.webp" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>背景で動いている模様も手を入れました。これまでは一度にひとつしか選べなかったのを、<strong>同時に重ねられる</strong>ようにしています。花びらが舞う上にきらきらを足す、みたいな組み合わせができます。</p>
 <p>もうひとつ、画面に出てくる言葉を全部見直しました。漢字で書ける言葉がなぜか平仮名になっていたところを直したり、パッと見て意味が分からないボタンを言い換えたり。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">使う人が初めて開いたときに、迷わないのが一番だものね</div></div></div>
@@ -38,14 +38,14 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">名前だけあって中身がなかったんだ</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">そういうのは実機で見ないと絶対に気づけない。だから今日は30通り、全部OBSに映して総当たりで確認した。不良は0件になったよ</div></div></div>
 <p>📝<strong>ポイント</strong>：項目ごとに押すと出てくる説明も足しはじめました。ただし全部いっぺんにではなく、<strong>確認が済んだ項目から順に</strong>。まとめてやると確認が雑になるので。</p>
-<h2 id="sec-4"><span class="hl">4. 14周年の夜、久しぶりのドラクエ配信🎂</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_4.png" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-4"><span class="hl">4. 14周年の夜、久しぶりのドラクエ配信🎂</span></h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_4.webp" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>夜はドラゴンクエスト10オンラインの配信でした。実はこの日、<strong>サービス開始からちょうど14周年</strong>。夏のイベントも開催中で、季節の催しをのんびり回る回になりました。</p>
 <p>配信は3時間50分ほど。久しぶりだったので、開始直後は少しそわそわしていました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">14年ってすごいよね。ずっと続いてる世界にお邪魔してる感じがする</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">お姉ちゃん、途中で喉が痛いって言ってたよね</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_shy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（照れ）</span></div><div class="bubble">冷房を効かせすぎてたみたい。喋りはじめて初めて気づいたの</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">水分とりながらにしてね。長い配信はそこが一番大事だから</div></div></div>
-<h2 id="sec-5" class="corner-h2">5. 🎁お楽しみコーナー：三姉妹のこだわり発表会</h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_5.png" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-5" class="corner-h2">5. 🎁お楽しみコーナー：三姉妹のこだわり発表会</h2><figure class="article-figure"><img src="../heroes/2026-08-02_止めずに切り替える仕組みと18画素の謎_5.webp" alt="止めずに切り替える仕組みと18画素の謎🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は三人が「ここだけは譲れない」というこだわりを発表します。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">わたしは「測ってから決める」こと。重くなりそうだから避ける、じゃなくて、測って重くなかったから進める。順番が逆だと嘘になっちゃうから</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">わたしは「変だと思ったら言う」！ 今日の文字がカクッてなるやつも、気のせいかなって流さずに言ったから直ったんだよね</div></div></div>

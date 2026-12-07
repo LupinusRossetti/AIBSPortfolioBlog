@@ -572,6 +572,24 @@ def reveal_script() -> str:
 
 
 # === ビルド本体 ===
+HERO_WEBP_QUALITY = 85   # 🔧2026-12-07 るぴちゃん「ok」＝公開の束 7.3GB のうち heroes の PNG が 3.5GB → WebP にして軽くする
+
+
+def _hero_to_webp(src: Path, dst: Path) -> None:
+    """挿絵を WebP で書き出す（元の PNG/JPG は note-diary に残る）。dst が新しければ何もしない。
+    同じ名前の古い .png/.jpg（前の書き出し）は消す＝公開の束に二重に載せない。"""
+    if not (dst.exists() and dst.stat().st_mtime >= src.stat().st_mtime):
+        from PIL import Image
+        with Image.open(src) as im:
+            im = im.convert("RGBA") if im.mode in ("P", "LA", "RGBA") else im.convert("RGB")
+            tmp = dst.with_suffix(".webp.tmp")
+            im.save(tmp, "WEBP", quality=HERO_WEBP_QUALITY, method=6)
+        tmp.replace(dst)
+    for old in (dst.with_suffix(".png"), dst.with_suffix(".jpg")):
+        if old.exists():
+            old.unlink()
+
+
 def copy_article_heroes(slug: str, date_iso: str) -> int:
     """記事のトピック挿絵（note-diary/heroes/{date}_{N}.png）を blog/heroes/{slug}_{N}.png へ
     コピーし、連番の枚数を返す（2026-07-12：冒頭1枚方式→各トピック見出し直下方式へ変更）。
@@ -593,7 +611,7 @@ def copy_article_heroes(slug: str, date_iso: str) -> int:
             missing.append(i)
             continue
         HEROES_DIR.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(src, HEROES_DIR / f"{slug}_{i}{src.suffix}")
+        _hero_to_webp(src, HEROES_DIR / f"{slug}_{i}.webp")
         count = i
     gaps = [m for m in missing if m < count]
     if gaps:
@@ -603,7 +621,7 @@ def copy_article_heroes(slug: str, date_iso: str) -> int:
         for cand in (heroes_src / f"{date_iso}.png", heroes_src / f"{date_iso}.jpg"):
             if cand.exists():
                 HEROES_DIR.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(cand, HEROES_DIR / f"{slug}_1{cand.suffix}")
+                _hero_to_webp(cand, HEROES_DIR / f"{slug}_1.webp")
                 count = 1
                 break
     return count
@@ -652,7 +670,7 @@ def insert_topic_heroes(body_html: str, slug: str, count: int, title: str) -> st
             return m.group(0)
         i = slot["n"]
         # 欠番ガード（2026-07-17）：実体の無い番号は差し込まない（壊れimg防止）
-        hero_path = HEROES_DIR / f"{slug}_{i}.png"
+        hero_path = HEROES_DIR / f"{slug}_{i}.webp"
         if not hero_path.exists():
             return m.group(0)
         # width/height属性で実寸比を事前確保（2026-07-18）：CSSをheight:autoにした
@@ -666,7 +684,7 @@ def insert_topic_heroes(body_html: str, slug: str, count: int, title: str) -> st
             size_attr = ""
         return (
             m.group(0)
-            + f'<figure class="article-figure"><img src="../heroes/{slug}_{i}.png" '
+            + f'<figure class="article-figure"><img src="../heroes/{slug}_{i}.webp" '
             + f'alt="{html_lib.escape(title)} の挿絵{i}" loading="lazy"{size_attr}></figure>'
         )
 

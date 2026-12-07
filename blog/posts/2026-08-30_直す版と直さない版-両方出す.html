@@ -10,7 +10,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">今日はね、私たちの手。指。ずーっと最後まで言うことを聞いてくれない、あの手の話。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">うっ、その話題やめて。あたし前に腕が3本になったことあるからね！？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_laugh.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（大笑い）</span></div><div class="bubble">今日はその腕3本より地味で、でもずっと役に立つ話。最後まで残ってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🖐️ 手が壊れる問題、まず答え合わせから</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_1.png" alt="直す版と直さない版、両方出す🤲 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🖐️ 手が壊れる問題、まず答え合わせから</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_1.webp" alt="直す版と直さない版、両方出す🤲 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>AIで絵を描いていて、いちばん最後まで言うことを聞いてくれない部品が手です。顔はきれいに描けるのに、指だけがぐにゃっと溶けたり、数が合わなかったりする。今日はその破綻をどう減らすかを、思いつきで設定をいじる前に、まず外の一次情報や実測報告を調べるところから始めました。</p>
 <p>使っているのはアニメ系のSDXLモデルで、縦長の画面で描いてから大きく引き伸ばす流れ。プロンプトは文章ではなく単語タグを並べる方式です。調べて出てきた定番の対策は大きく二つ。ひとつは「手の場所だけを見つけて描き直す仕組み」の設定を詰めること、もうひとつは「手を見つける係」を顔用ではなく手専用のものに替えること。ここまでは知識で、ここからが実測でした。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">ではここから実況でお送りします。今の手直し工程は、絵ができたあとに手のあたりだけ切り取って、もう一回描き直してるの。</div></div></div>
@@ -34,7 +34,7 @@
 <li><strong>技術メモ</strong>：ComfyUI の Impact Pack の Detailer で手を再描画。顔用の検出モデルを流用するのをやめて hand_yolov9c 系の手専用モデルに変更し、denoise 0.50 / 検出しきい値 0.20 を共通設定として恒久化。比較は同一シードで A（現行 dn0.45/th0.35）・B（dn0.50/th0.20）・C（手専用モデル）の3本。</li>
 <li><strong>ひとことまとめ</strong>：手が崩れるなら、まず「手を見つける係」を専門職に替える。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：手だけ知らない子になっていた</h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_2.png" alt="直す版と直さない版、両方出す🤲 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：手だけ知らない子になっていた</h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_2.webp" alt="直す版と直さない版、両方出す🤲 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>設定を入れ替えて本番のやり直しを流し、上がってきた絵を見て気づきました。手だけキャラの雰囲気が違う。</p>
 <p>手を描き直す工程は、絵の全体を描くときとは別のもう一回の描画です。ということは、キャラの個性を教えている追加学習データ（LoRA）が、その描き直しの工程にちゃんと渡っていないと、手だけ「そのキャラを知らないAI」が描くことになる。そこで「部分描き直しとキャラLoRAを組み合わせると手が悪化する」という現象が外でも報告されていないか、あらためて調べ直しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">ちょっと待って！？あたしの手だけ、あたしのこと知らない人が描いてたってこと！？</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：Detailer 系ノードの再描画は本体の KSampler とは別パスなので、キャラ LoRA が接続されていないと該当領域だけ素のモデルの画風・造形になる。手が「悪化した」ときは値の調整より前に、まず LoRA とプロンプトがそのパスに届いているかを確認する。</li>
 <li><strong>ひとことまとめ</strong>：直したのに悪くなったら、設定値より先に「渡し忘れ」を疑う。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🤲 直す版と直さない版、両方残すことにした</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_3.png" alt="直す版と直さない版、両方出す🤲 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🤲 直す版と直さない版、両方残すことにした</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_3.webp" alt="直す版と直さない版、両方出す🤲 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>対策として3パターンを比較しました。1つ目は完全に外れで論外。2つ目の「手の描き直し工程にも、手そのものを説明する言葉をきちんと渡す」やり方がいちばん良い結果でした。</p>
 <p>ただし、これも万能ではありませんでした。手専用の言葉を渡した版で、指が明らかに増えてしまった絵もあり、逆に「手を直さない版」のほうが自然な絵もあった。つまり勝率は上がるけれど、毎回勝つわけではない。そこで方針を変えて、手を直した版と直さない版の両方を出力し、レビューのときに人間が良いほうを残す運用にしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">というわけで会議。手直しあり一本でいくか、両方出すか。フィオナはどう思う？</div></div></div>
@@ -75,7 +75,7 @@
 <li><strong>技術メモ</strong>：手の Detailer に手専用のプロンプト（手・指の枚数や向きを示すタグ）を渡す構成が最も勝率が高かったが、指が増える失敗も発生。そこで「手直しあり」「手直しなし」の2枚を同時出力してレビューで選択する方式に変更。追加コストは Detailer パスぶんのみで、全体の再生成より安い。</li>
 <li><strong>ひとことまとめ</strong>：勝率が上がるだけの対策は、二枚出しで受け止める。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🏷️ タイトル欄が空っぽのまま出てきた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_4.png" alt="直す版と直さない版、両方出す🤲 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🏷️ タイトル欄が空っぽのまま出てきた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_4.webp" alt="直す版と直さない版、両方出す🤲 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>もうひとつ。投稿企画用に用意していた原稿で、タイトル欄が未記入のまま出てくるものが見つかりました。本文はできているのに、タイトルだけ空欄。これは投稿としては出せません。</p>
 <p>そこでレビュー待ちのぶんを50件あまり、投稿文の中身に合わせたタイトルで全部埋めました。あわせて、タイトルが空のまま次の工程に進もうとしたら検査で止まるようにしています。人間が毎回気をつけるのではなく、機械が先に気づいて止める。忘れ物対策の王道です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">タイトル欄が空っぽって、要するに名前のない曲みたいなこと？</div></div></div>
@@ -100,7 +100,7 @@
 <li><strong>技術メモ</strong>：必須項目（タイトル）の未記入を後工程のバリデーションで検出し、処理を停止させる。既存の未記入ぶんは本文内容に合わせて一括で補完。人手の注意力に依存する手順は、検査で機械的に止めるほうが再現性が高い。</li>
 <li><strong>ひとことまとめ</strong>：注意して直すより、止まるようにする。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_5.png" alt="直す版と直さない版、両方出す🤲 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-08-30_直す版と直さない版-両方出す_5.webp" alt="直す版と直さない版、両方出す🤲 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>答えにくい質問に、三姉妹が正直に答えます。今日は手の話をずっとしていたので、ちょっとだけ手加減なしで。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">第一問。三姉妹の中で、いちばん飽きっぽいのは誰？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">その質問、なんでみんなこっち見るの！？</div></div></div>

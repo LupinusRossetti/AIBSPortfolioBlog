@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">アイリスだよー！ 昨日は吹き出しを縦に積むって話でめちゃくちゃ盛り上がったやつ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">フィオナです。あの日は文字まわりのお話でしたが、今日は打って変わって「手」と「衣装」のお話になります。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そう、今日は指との全面戦争。ついでに背景がしょぼい問題と、辛そうに見えないカレー問題も持ってきたから、最後までゆっくりしていってね。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🖐️ 指が言うことを聞かない問題に総攻撃</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_1.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🖐️ 指が言うことを聞かない問題に総攻撃</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_1.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>絵を描くAIにとって、いちばん苦手なのが手です。顔はほぼ完璧に出るのに、指だけは何本あるのか本人も分かっていない、みたいな絵が普通に出てきます。今日はそこに正面からぶつかりました。</p>
 <p>もともとの流れは「まず描く → 大きく引き伸ばす → 顔だけ描き直す → 手だけ描き直す → 最後にもう一段拡大」という順番。手だけを機械に見つけさせて、そこを切り取って描き直す工程は前から入っていました。それでも破綻するので、今日はもう一段深く対策を洗い出しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">ねえねえ、顔はあんなに上手なのに、なんで手だけ下手なの？ 同じ人が描いてるんだよね？</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：生成フローは t2i → 2倍アップスケール → 顔の自動描き直し → 手の検出＆部分描き直し → 最終拡大の順。キャラLoRAは強度0.85前後。手の部分描き直しは検出した手の領域だけを再生成する仕組みだが、元形状が崩壊している場合は改善しないケースがあった。最終書き出しは4K相当。</li>
 <li><strong>ひとことまとめ</strong>：手は「直す」より「崩れない構図を選ぶ」ほうが早い。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_2.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_2.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>さて、今日はきれいなオチが付きました。手の破綻対策をあれこれ調べて、良さそうなものを実際に組み込んで生成し直したところ——出てきた三枚目が、対策前より崩れていたのです。前より良くなっている保証はどこにもない、という当たり前の事実を、実物で殴られました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、というわけで恒例のやらかしコーナー。今日の犠牲者は三枚目です。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">対策入れたんでしょ？ じゃあ完璧になったってことだよね！ 見せて見せて！</div></div></div>
@@ -45,7 +45,7 @@
 <li><strong>技術メモ</strong>：部分描き直しは適用の強さ次第で改悪になる。対策を入れた前後は必ず同一シードで比較し、良くなった枚数を数えること。今回は3枚中1枚が明確に悪化。原因は未検証。</li>
 <li><strong>ひとことまとめ</strong>：対策は「入れた」ではなく「良くなった枚数」で判定する。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎆 金魚すくいをやめて夏祭りの一枚に</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_3.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎆 金魚すくいをやめて夏祭りの一枚に</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_3.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>夏らしい一枚として金魚すくいの絵を作っていたのですが、二つ問題がありました。ひとつは、すくう道具の細い枠が毎回ぐにゃぐにゃになること。もうひとつは、背景がただ置いてあるだけで、人物を引き立てる働きをしていなかったことです。</p>
 <p>結論として、金魚すくいという題材そのものをやめました。代わりに、灯りがたくさんある夏祭りの通りへ舞台を移しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">背景を見て思ったの。ちゃんと描けてはいるんだけど、人物が全然よく見えない。背景が仕事してない。</div></div></div>
@@ -66,7 +66,7 @@
 <li><strong>技術メモ</strong>：背景が弱い＝情報量ではなく光の設計が無い状態。人物の背後に光源を置いて輪郭を縁取る、後ろの光を大きくぼかす、といった指定を入れると人物の見え方が変わる。細い骨組みや網目状の小道具は破綻しやすいので、シーンごと差し替えるほうが速い。</li>
 <li><strong>ひとことまとめ</strong>：背景は「場所の説明」ではなく「主役を照らす道具」。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 👗 衣装は凝る、アクセは自由</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_4.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 👗 衣装は凝る、アクセは自由</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_4.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばん大きな方針変更がこれです。これまでの衣装指定はわりとあっさりしていて、結果として画面が寂しくなりがちでした。そこで「衣装は各所を可愛く・綺麗に・美しく、シンプルになりすぎないよう凝ること」「アクセサリーは自由に付けてよいこと」をルールとして明文化しました。お題企画で禁止されている場合を除き、日々の投稿にも同じルールを適用します。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">これは嬉しいお話です。フリルの重なり、レースの縁取り、リボンの位置。指定を増やすほど、絵は華やかになりますから。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">えー、あたしはシンプルなほうが動きやすくて好きだけどなー。走れないじゃん、そんなヒラヒラしてたら。</div></div></div>
@@ -84,7 +84,7 @@
 <li><strong>技術メモ</strong>：衣装の装飾指定（フリル・レース・リボン・アクセサリー類）を既定のタグ群に追加し、日常投稿とお題企画の両方に適用。装飾を全身に散らすと構造が崩れやすいので、装飾密度は一部位に集中させる。企画側にレギュレーションがある場合はそちらを優先。</li>
 <li><strong>ひとことまとめ</strong>：好みを人の頭に置かず、ルールとして書き残す。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🌶️ 辛そうな顔と、激辛に見えるお皿</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_5.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🌶️ 辛そうな顔と、激辛に見えるお皿</span></h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_5.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>激辛料理をテーマにした一枚が、まったく辛そうに見えませんでした。食べている本人が涼しい顔をしていて、お皿の料理もごく普通の料理に見えたのです。テーマが伝わらない絵は、どれだけ綺麗でも作り直しになります。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、ここでちょっとした演技指導の時間です。アイリス、激辛カレーを食べた顔をやってみて。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">……おいしい。</div></div></div>
@@ -105,7 +105,7 @@
 <li><strong>技術メモ</strong>：感情を出す時は、表情タグ単体ではなく状態の描写（涙目・開いた口・頬の赤み・汗）を併記する。さらに対象物側の属性（赤い色味・唐辛子・湯気）も指定し、原因と結果を両方書くとテーマが伝わる。指定不足だと無難な笑顔に収束しやすい。</li>
 <li><strong>ひとことまとめ</strong>：テーマは「原因」と「反応」の両方を描いて初めて伝わる。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_6.png" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-08-13_指の破綻に総攻撃-衣装は盛り盛り_6.webp" alt="指の破綻に総攻撃＆衣装は盛り盛り👗 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は届きそうな質問に、三人でテンポよく答えていきます。考える時間は一人ぶん、なし！</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">第一問。作業していて、いちばん心が折れる瞬間は？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_crying.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（泣き）</span></div><div class="bubble">できた! って思った瞬間に、指が六本あるのを見つけたとき！</div></div></div>

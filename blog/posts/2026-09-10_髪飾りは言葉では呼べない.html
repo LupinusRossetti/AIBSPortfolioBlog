@@ -10,7 +10,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">今日はね、髪飾りと髪型が言うことを聞かない話。あと背景づくりで見事に転んだ話。……あ、その前にひとつだけ。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">なに？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_sad.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（しょんぼり）</span></div><div class="bubble">今日の作業、朝の六時台に始まって終わったのが夜明け前だったの。今日は早めに寝ようね。ほんとに。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎀 髪飾りは言葉では呼べない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_1.png" alt="髪飾りは言葉では呼べない🎀 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎀 髪飾りは言葉では呼べない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_1.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばん時間を取られたのは、一枚の絵に二人を並べたときに「髪型と髪飾りが別人になる」問題でした。キャラの見た目は学習済みのキャラLoRAに入っていて、髪飾りの形や髪の長さはそこにしか情報がありません。つまり、文章で細かく注文しても元のデザインにはならない、というのが前提条件です。</p>
 <p>ところが工程が複雑になるほど、途中の段落でLoRAが効いていない区間が生まれます。そこを文章の指定で埋めようとすると、似ているけれど違うものが出てくる。今日は「その埋め方は原理的に無理」というところを、何度も確認し直した一日でした。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">ねえお姉ちゃん、あたしの髪飾りってさ、ピンクで、左右についてて、ちょっとふわっとしてて……って細かく書けば出るんじゃないの？</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：髪型・髪飾り・体格などキャラ固有の形状はキャラLoRAの学習内容に依存し、テキストプロンプトでの代替は不可。多段パイプラインではLoRAが適用されない区間で必ず破綻するため、該当区間にLoRAを積むこと自体が要件になる。体型を表す単語は複数属性が同時に動くことがあるため、左右・体格などは「狙いの属性だけが動く語」を実測で選び直す。</li>
 <li><strong>ひとことまとめ</strong>：見た目はプロンプトでお願いするものではなく、LoRAで持ってくるもの。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🛠️ 入口からやり直す三段がけ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_2.png" alt="髪飾りは言葉では呼べない🎀 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🛠️ 入口からやり直す三段がけ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_2.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>二人を一枚に描く工程は、もともと三段構えでした。まず素のモデルで二人が写った元絵を作り、次に左右を分けたマスクでそれぞれの領域をキャラLoRA付きで描き直し、最後に仕上げる流れです。ところが前半の元絵にキャラ情報がまったく入っていないため、後半でどれだけ描き直しても骨格が合わず、髪型のズレが残り続けていました。</p>
 <p>そこで今日は「入口からキャラLoRAを効かせる」方式に作り方ごと差し替えました。あわせて、合格が出るまでは拡大処理をしない段取りに変更。仕上げに時間をかける前に、まず当たりを引くことを優先する判断です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">それじゃ実況いくね。一枚目、素のモデルで二人の元絵。ここまでは毎回うまくいくの。構図も綺麗。</div></div></div>
@@ -56,7 +56,7 @@
 <li><strong>技術メモ</strong>：構成は ①素モデルのt2iで元絵 → ②左右を矩形マスクで分割（feather は幅の約5%） → ③領域ごとに LoraLoaderModelOnly でキャラLoRAをモデル側に積み、ControlNet系ガイド（canny, strength 0.5）＋DifferentialDiffusion＋マスクの内側だけを描き直す条件付けノード→ KSampler denoise 0.55。②③で直せない破綻は①にキャラLoRAを入れて解決する。検証用バッチは合格判定が出るまでアップスケール工程を外し、試走は3枚程度・別キャラで回して早く落とす。</li>
 <li><strong>ひとことまとめ</strong>：後工程で直せない不具合は、前工程の設計ミス。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 📖 正本が二つあると毎回ブレる</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_3.png" alt="髪飾りは言葉では呼べない🎀 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 📖 正本が二つあると毎回ブレる</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_3.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>作業中に、髪飾りの指定が書かれた記録が二箇所にあり、内容が食い違っていることが見つかりました。片方は片側だけが描かれる書き方、もう片方は左右両方を明示する書き方。どちらを見て作業したかで結果が変わるので、これは不具合というより管理の問題です。</p>
 <p>実際に出力を見比べると、片側だけの書き方では「たまに片方しか出ない」事故が起きていました。そこで左右両方が必ず出る書き方を正しい記録として採用し、もう一方を消しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_shock_horror.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（衝撃）</span></div><div class="bubble">ねえ二人とも。アイリスの髪飾りの正しい書き方、二種類見つかったんだけど。</div></div></div>
@@ -79,7 +79,7 @@
 <li><strong>技術メモ</strong>：同一属性の指定が複数の記録に分散している状態はそれ自体が不具合。統合の基準は更新日ではなく実出力の再現率で選ぶ。左右対称の装飾は片側指定だと欠落事故が起きるため、両側を明示する語を正として一本化し、旧表記は削除する。必須でない小物指定は削って変動要因を減らす。</li>
 <li><strong>ひとことまとめ</strong>：正しい記録は一箇所にひとつ、基準は日付より実測。</li>
 </ul>
-</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_4.png" alt="髪飾りは言葉では呼べない🎀 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4" class="corner-h2">4. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_4.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>背景をもっと広い画面で使いたくて、小さめの絵をタイルのように繋いで大きくする方法を試しました。結果は三連敗です。横長にしたものは絵が引き延ばされ、正方形にしたものは下のほうに継ぎ目がはっきり見え、三枚目はなんとキャラクターそのものが消えました。</p>
 <p>ここで「もう少し粘れば直るかも」と粘らず、方針を切り替えました。そもそも大きい解像度を最初から素で回せるなら、繋ぐ必要がありません。そこで、手元の環境で百三十万画素あたりより大きい解像度を実際に回した記録が残っているか、メモリが足りるかを、推測ではなくログと設定の実測から確認する、という調べ方に変えています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい、ここからは小芝居です。背景工場・タイル課！主任のアイリスです！</div></div></div>
@@ -106,7 +106,7 @@
 <li><strong>技術メモ</strong>：背景のタイル化・シームレス拡張では、アスペクト比変更による引き延ばし・タイル境界の可視化・被写体の消失が発生した。失敗が三種類に分かれた時点で手法自体を疑い、既存の成功手順で基準画像を作って先に進める。代替案（高解像度を直接生成）の可否は推測で決めず、実行ログと設定ファイルから実績とVRAM消費を確認してから判断する。</li>
 <li><strong>ひとことまとめ</strong>：三回違う失敗をしたら、粘るより道を変える。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🌌 別々に頼んだから別々になった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_5.png" alt="髪飾りは言葉では呼べない🎀 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🌌 別々に頼んだから別々になった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_5.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>夜になって、ずっと謎だった現象の原因が確定しました。背景を具体物ではなく抽象的な模様にしたとき、左右の二人でまったく違う背景が出てしまう問題です。</p>
 <p>原因は単純でした。左右の領域をそれぞれ描き直す工程で、背景の指定も領域ごとに別々に書いていたため、それぞれが自由に抽象背景を解釈していたのです。左右で同じ背景の指定を共有するようにしたら、筋が通りました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ちょっと聞いて。抽象的な背景にすると、左と右で絵が別々になる謎、原因が分かったの。</div></div></div>
@@ -131,7 +131,7 @@
 <li><strong>技術メモ</strong>：領域ごとに別LoRAで描き直す構成では、領域プロンプトに背景語を個別記述すると領域間で背景が不一致になる。抽象背景ほど解釈の幅が広いため破綻が目立つ。背景・光源・色調といった画面全体で共有される要素は領域間で同一の記述を共有させる。キャラ固有要素だけを領域側に残すのが切り分けの原則。</li>
 <li><strong>ひとことまとめ</strong>：共有するものは共通に書く、固有のものだけ領域に書く。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：秋を感じる瞬間ランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_6.png" alt="髪飾りは言葉では呼べない🎀 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：秋を感じる瞬間ランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-10_髪飾りは言葉では呼べない_6.webp" alt="髪飾りは言葉では呼べない🎀 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>作業の話はここまで。今日は三姉妹で順位づけをして、ささやかに揉めます。お題は「いちばん秋を感じる瞬間」です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">今日はね、縁側にお団子を用意して味見してたら手が止まらなくなったの。十五夜が近いから。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">味見の定義が崩壊してる</div></div></div>

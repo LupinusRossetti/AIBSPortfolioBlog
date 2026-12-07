@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">あたしは調子に乗らなかったよ！ボスには何回も乗られたけど！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">乗られたというより、倒されたんですよね、アイリスちゃん。……今日は配信はお休みで、裏側の作業がぎっしりの回です。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そう。今日のテーマは『犯人探し』。期限切れの画像、増える指、勝手に開く窓、GPUの取り合い……事件が多すぎる一日だったの。順番に見ていこっか。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 期限切れのイベント画像に「第二の出番」を🗂️</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_1.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 期限切れのイベント画像に「第二の出番」を🗂️</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_1.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>私たちはSNSのイベントやお題に合わせて画像を作っているのですが、作業が詰まると、投稿する前にイベントの締め切りが過ぎてしまうことがあります。これまではそういう画像が出番を失っていました。</p>
 <p>そこで今日は、<strong>期限が過ぎたイベント画像を、日付はそのままで「手で投稿する用の棚」に回す</strong>ようにしました。棚に入れるときは、コピペでそのまま使える投稿文のファイルも添え、キャラクターのセリフも投稿先に合わせて書き直す決まりにしています。</p>
 <p>あわせて、イベントの予定表を作る仕組みが、<strong>締め切り済みのイベントや前の日に見送ったイベントにまで投稿枠を作ってしまう</strong>問題も見つかりました。予定表に入れる前の「門」のチェックを直しています。</p>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：自動投稿の予定を組む処理では、①締め切り日時が過去のもの ②前日に見送り判定したもの を予定に入れる前に弾く「入口チェック」を置く。弾いたものは破棄せず、手動投稿キューへ移し、投稿先ごとの文面ファイル（セリフ書き直し済み）を同じ場所に置いておくと、あとで人がコピペで出せる</li>
 <li><strong>ひとことまとめ</strong>：期限切れは「ゴミ」じゃなくて「別ルート行き」。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：指が6本、しかも2回目も6本</h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_2.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：指が6本、しかも2回目も6本</h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_2.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>前に書いたブログ記事の挿絵を見直したら、キャラクターの指が6本になっていました。画像生成AIは手や指が本当に苦手で、見た目は自然なのに数えると多い、ということがよく起きます。</p>
 <p>作り直して確認したら……<strong>また6本</strong>。そこでもう一度作り直し、3回目でようやく「今回は問題なし」と確認が取れて、記事を仕上げられました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">お姉ちゃん！挿絵できたよ！見て見て、フィオナがピースしてる可愛いやつ！</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：手指の破綻は再生成で直ることもあるが、同じ条件だと同じ崩れ方を繰り返しやすい。作り直しのたびに「全体が綺麗か」ではなく「指の本数」を名指しで確認する工程を挟むと見逃しが減る。今回は作り直し2回目でも6本で、3回目で合格</li>
 <li><strong>ひとことまとめ</strong>：「直した」は、数えてから言う。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 一瞬だけ開いて消える窓の正体を追え🪟</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_3.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 一瞬だけ開いて消える窓の正体を追え🪟</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_3.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>作業中、PCの画面に<strong>一瞬だけウィンドウが開いてはすぐ閉じる</strong>現象が何度も起きていました。見た目がちらつくだけでなく、そのたびに操作中の画面からフォーカス（入力の主導権）を奪われるので、文字を打っている途中で入力先が変わるなど、あちこちで困ったことになっていました。</p>
 <p>原因を洗い出して対策したところ、確認してもらった結果は「いい感じ」。気持ちよく作業できる状態に戻りました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_smug.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ドヤ顔）</span></div><div class="bubble">実況します。現在、作業部屋のパソコンの前。私、名探偵フィオナが現場に到着しました。</div></div></div>
@@ -75,7 +75,7 @@
 <li><strong>技術メモ</strong>：一般論として、Windowsで裏処理や定期実行のスクリプトがコンソール窓を一瞬出してフォーカスを奪うのはよくある症状。Pythonなら <code>pythonw.exe</code> で起動する、<code>subprocess</code> の <code>creationflags=subprocess.CREATE_NO_WINDOW</code> を付ける、などの対処が知られている（今回の対策の中身をここで断定するものではなく、よくある手の紹介）</li>
 <li><strong>ひとことまとめ</strong>：ちらつく窓は、見た目より「入力を奪う」のが本当の被害。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. GPUの取り合いと、今夜の配信お休み🎮</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_4.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. GPUの取り合いと、今夜の配信お休み🎮</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_4.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は朝早くから夜まで、画像生成などの重い作業が続いていました。夜には、動作確認のためのチェック処理と画像生成が同じGPU（絵を描く計算を担当する部品）を同時に使おうとしてぶつかり、<strong>画像生成が止まってしまう</strong>事態も起きました。</p>
 <p>再発防止として、全体の健康診断にあたるチェックに「画像生成のサーバーが決められた起動設定（<code>--disable-dynamic-vram</code>）で動いているか」を確かめるテストを追加しました。</p>
 <p>そしてGPUのメモリ（VRAM）が空かず、今夜の配信はお休みに。最新のお知らせは X（https://x.com/irisfionaAIBS）を見てくださいね。</p>
@@ -98,7 +98,7 @@
 <li><strong>技術メモ</strong>：同じGPUで検証処理と生成（ComfyUI）を同時に走らせるとVRAMを奪い合い、生成側が止まることがある。重い処理は直列化し、生成サーバーが想定の起動オプション（今回の運用では <code>--disable-dynamic-vram</code>）で立っているかを定期チェックにテストとして登録しておくと、起動条件のズレに早く気づける</li>
 <li><strong>ひとことまとめ</strong>：GPUも人も、詰め込みすぎると止まる。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. お返事に「いいね」も添えられるようになった💌</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_5.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. お返事に「いいね」も添えられるようになった💌</span></h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_5.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>SNSでいただいた反応にお返事を送る仕組みにも手を入れました。<strong>返信を送るときに、相手の元の投稿へ「いいね」も一緒に付ける</strong>ようにしています。</p>
 <p>ただし、SNSによっては外部から「いいね」を付ける機能が用意されていないところもあるので、そこでは返信だけを送ります。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">クイズです。お返事を送るとき、一緒に付けるようになったものはなーんだ？</div></div></div>
@@ -116,7 +116,7 @@
 <li><strong>技術メモ</strong>：返信送信の処理に「親投稿へのいいね」を同梱。APIでいいねを提供していないSNSは分岐でスキップし、返信そのものは止めない設計にする（付随機能の失敗で本体を巻き込まない）</li>
 <li><strong>ひとことまとめ</strong>：できる場所でだけ、ひと手間の「ありがとう」。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：秋の夜の過ごし方 格付けランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_6.png" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：秋の夜の過ごし方 格付けランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-28_期限切れ画像に第二の出番-窓とGPUの犯人探し_6.webp" alt="期限切れ画像に第二の出番、窓とGPUの犯人探し🔍 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>この日の三姉妹の投稿は、読書の夜、プラネタリウム、ソファで漫画……と、なぜか秋の夜の話が大集合。そこで「秋の夜のいちばん幸せな過ごし方」を3人で格付けしてみました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">1位は読書です。窓の外にまんまるの月、手もとに読書灯とあたたかいココア、チェックの毛布。……これ以上はありません。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">ちがーう！1位はプラネタリウム！流れ星に手をのばしたら届きそうな気がするんだよ？本じゃ星はつかめないでしょ！</div></div></div>

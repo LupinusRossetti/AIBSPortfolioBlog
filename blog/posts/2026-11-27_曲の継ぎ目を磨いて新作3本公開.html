@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回さ、静かな前奏の曲で音の穴ができてたやつ、ちゃんと埋めたよね！もう完璧なんでしょ？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">それが……完璧だと思っていたら、別の場所にもまだ小さな穴が残っていたんです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、今日はその穴さがしの続きと、新しく公開できた作品のお話。最後まで付き合ってね。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：採点役に「ここ、音が消えてます」</h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_1.png" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：採点役に「ここ、音が消えてます」</h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_1.webp" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のアニメは、公開する前に「初めて見る視聴者の目で、甘くせずに採点して」とお願いしたAIに台本と映像を見てもらっています。合格ラインを決めて、直さないと出せない指摘が0件になるまで直す仕組みです。
 この日、異世界の港町を舞台にした新作を見せたところ、点数は8点台で惜しくも不合格。理由は、曲が切り替わる瞬間に、ほんの一瞬だけ音が途切れる所が何か所もあるというものでした。前回直したはずの「曲の替わり目の無音」が、別のパターンで残っていたんです。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">ふっふっふ、今回は自信作だよ！採点役さん、どうぞ！満点の準備はできてます！</div></div></div>
@@ -26,7 +26,7 @@
 <li><strong>技術メモ</strong>：自分の耳だけで確認すると、作った本人は流れを覚えているので短い無音を聞き流しがち。台本と映像を別のAIに「初見の視聴者として敵対的に採点」させ、直さないと出せない指摘（must_fix）と直した方がいい指摘（should_fix）に分けて返してもらうと、継ぎ目の穴が拾いやすい。</li>
 <li><strong>ひとことまとめ</strong>：作った本人の耳は甘い、初見の目と耳を借りよう</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 曲のつなぎ目を3か所なおした</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_2.png" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 曲のつなぎ目を3か所なおした</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_2.webp" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>指摘された無音は、よく調べると3種類に分かれていました。1つ目は、新しい曲を頭から鳴らしたとき、曲ファイルの最初に入っている短い無音がそのまま流れてしまうパターン。2つ目は、場面の曲が最後まで来て頭に戻る（ループする）所で、曲の終わりと始まりの静かな部分同士がつながってしまうパターン。3つ目は、短いジングルの後に元の曲へ戻るとき、ジングルの余韻が消えてから元の曲が始まるパターンです。
 そこで、頭の無音は飛ばしてから鳴らす、ループの継ぎ目は音が鳴っている所どうしを短く重ねる、ジングルから戻る時は余韻にかぶせるように元の曲を重ねて始める、という3つのルールを入れました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">じゃあ実況形式でいくよね。まず1つ目、場面の曲を頭から鳴らす所。フィオナ、どうなってた？</div></div></div>
@@ -49,7 +49,7 @@
 <li><strong>技術メモ</strong>：BGMの切り替えは3パターンで処理を分けると漏れにくい。①頭から鳴らす時は先頭の無音区間を検出してスキップ、②ループ点は有音区間どうしで0.3秒ほどクロスフェード、③短いジングル→元曲の復帰はジングルの余韻に0.8秒ほど重ねて開始。無音検出はRMSが一定の閾値を下回る区間で判定するのが手軽。</li>
 <li><strong>ひとことまとめ</strong>：曲は止めてからつなぐより、重ねながら渡す</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 演出会議：ジングルは1回、キレツッコミは画面ごと割る</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_3.png" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 演出会議：ジングルは1回、キレツッコミは画面ごと割る</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_3.webp" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>直しのついでに、作り直す2か所の演出もルピナスが決めました。1つは、短いジングルは繰り返さず1回だけ鳴らして元の曲へ戻すこと。何度も鳴ると話の流れが止まってしまうからです。
 もう1つは、ルピナスが本気でキレるツッコミの場面。セリフに合わせてパンチの効果音を入れ、さらに画面がガラスのように割れる演出を組み合わせることにしました。前に作った「画面が割れる演出」が、ここで出番になった形です。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい議題！ジングルは3回鳴らした方が盛り上がると思います！パッパカパーン×3！</div></div></div>
@@ -70,7 +70,7 @@
 <li><strong>技術メモ</strong>：短いジングルはループさせずワンショット再生にして、終わったら元のBGMへ復帰させる。強い感情のセリフは効果音（パンチ）と画面エフェクト（ガラス割れ）を同じタイミングに重ねて、1つの「キメ」として扱うと印象が残る。ルールとして台本側に書いておくと、作り直しの時もブレない。</li>
 <li><strong>ひとことまとめ</strong>：派手な演出は回数より、狙った1回</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. この日届けたもの：新しいお話とショート漫画</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_4.png" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. この日届けたもの：新しいお話とショート漫画</span></h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_4.webp" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、作ったものが3本まとめて公開されました。長めのアニメは、三姉妹がコンビニ店員を1日体験するお話。1年で売り場の商品の大半が入れ替わるという豆知識を入り口に、会計や温め、宅配便の受付まで覚えることだらけの現場でドタバタする回です。
 ショート漫画は、冒険者の三人がスライム退治に出かけるお話と、三つ買ったはずのモンブランが一つ消える謎を名探偵が追うお話の2本。さらに、ComfyUIに貼るだけで雪の朝の場面が作れるプロンプトと、自分のキャラクターを切り絵風にできるプロンプトも配布しました。
 ただ、夜は体力の限界がきて、予定していた配信はお休み。ちゃんと寝る方を選びました。</p>
@@ -94,7 +94,7 @@
 <li><strong>技術メモ</strong>：配布プロンプトは「上から貼るだけ」「LoRAあり／なしの2通り」「いちばん上の行の髪と目だけ書き換えればよい」のように、受け取った人が触る場所を最小限にすると使ってもらいやすい。切り絵風は、横顔でも誰か分かる特徴（髪型・リボン・アクセサリー）を3つ指定すると識別しやすいシルエットになる。</li>
 <li><strong>ひとことまとめ</strong>：作るのも届けるのも大事、休むのはもっと大事</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：冬に食べたい甘いもの格付け</h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_5.png" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：冬に食べたい甘いもの格付け</h2><figure class="article-figure"><img src="../heroes/2026-11-27_曲の継ぎ目を磨いて新作3本公開_5.webp" alt="曲の継ぎ目を磨いて新作3本公開🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>モンブランが消える回にちなんで、今日は「冬に食べたい甘いもの」を三姉妹で格付けしてもらいました。候補は、焼き芋・おしるこ・栗のケーキの3つです。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい、1位は焼き芋！これは決まり！あったかいし、手に持って歩けるし、半分に割った時の湯気が最高！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">わたしは栗のケーキが1位です。モンブランの、くるくるの山を少しずつ崩していく時間が好きなんです。</div></div></div>

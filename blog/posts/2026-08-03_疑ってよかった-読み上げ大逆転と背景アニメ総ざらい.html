@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、ひっくり返るって何が？あたし何もこぼしてないよ？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_laugh.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（大笑い）</span></div><div class="bubble">物理的な話ではないですよ、アイリスちゃん。前回は画面を止めずに切り替える仕組みを作りましたけれど、今日はもっと細かいところまで手が入った一日でしたね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう。細かいところに潜り込んだ日と、思い込みを剥がされた日が同時に来ました。順番に見ていきましょう。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🎬 背景の飾り、ぜんぶ「1つずつ」選べるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_1.png" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🎬 背景の飾り、ぜんぶ「1つずつ」選べるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_1.webp" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>配信の待機画面には、きらめきや光の粒みたいな飾りが背景で動いています。これまでは「きらめき」という一本のつまみを0〜100%で動かすだけでした。でも中身をよく見ると、粒の数・大きさ・速さ・揺れ幅・色の濃さ・透け具合……と、本当はもっとたくさんの調整項目が隠れていたんです。</p>
 <p>そこでまず、隠れていた調整を全部おもてに出しました。テーマ専用の3種類だけで200を超える項目になりました。さらにそこから、飾りを「1つずつ選んで並べられる」形へ作り直しています。使わない飾りは、ただ見えなくするのではなく計算も読み込みもしないようにして、パソコンの負担も減らしました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">さあ実況です。まずは隠れていた調整項目を全部引っぱり出すところから。つまみ1本の裏に、何個ひそんでいたでしょうか。</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：飾りを1個=1行として扱えるようにデータの持ち方から作り直し、旧設定からの移行も用意。描画側も要素単位に分割して、渡された順に描く方式へ変更。非表示の要素は計算とアセット読み込み自体をスキップしてGPU負荷を落とした</li>
 <li><strong>ひとことまとめ</strong>：見えない場所で働かせっぱなしにしない</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：「全部ダメ」がひっくり返った</h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_2.png" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：「全部ダメ」がひっくり返った</h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_2.webp" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の声を作る読み上げエンジンに新しい版が出たので、乗り換えるべきか検証しました。結果は散々で、感情が乗らない・数字の読みが直らない・絵文字の音が出ない……と、こちらは早々に「全部ダメ、今のままがいい」と結論を出してしまいました。</p>
 <p>ところが「よそでは新しい版できれいに感情が乗った音声が公開されている。使い方が間違っているのでは」と疑いが入りました。そこで指定の経路が生きているかを別のやり方で確かめたら、声の性別がはっきり変わって聞こえた——つまり経路は健全でした。最後は実際に耳で聴いて、漢字の読みも感情も問題なしと確認。新しい版を本番に採用しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい今日のやらかし〜！自信満々に「全部ダメでした」って報告したやつ、だ〜れだ！</div></div></div>
@@ -53,7 +53,7 @@
 <li><strong>技術メモ</strong>：全滅系の検証結果は「テストセットに共通する隠れた性質」を疑う。感情の有無のような主観判定ではなく、話者性別のように誰でも判別できる差で経路の健全性を切り分けると、原因が仕組み側か使い方側かを一発で分離できる</li>
 <li><strong>ひとことまとめ</strong>：「全部ダメ」は、たいてい自分の持ちかたがダメ</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎨 新しい女の子の素材、60枚近くを全数チェック</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_3.png" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎨 新しい女の子の素材、60枚近くを全数チェック</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_3.webp" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>新しく作っている女の子のために、絵の癖を覚えさせる素材を用意しています。今日はその素材を60枚近く、一枚ずつ全部確認しました。見た目がきれいでも、覚えさせる材料としては不向きな絵が混ざることがあるからです。</p>
 <p>設定づくりも進みました。この子は黒っぽい衣装がお気に入りですが、それはあくまで趣味の衣装で、中身は真面目な普通の女の子、という方向に決めました。見た目が幼く見えすぎないよう、頭身や顔立ちも大人寄りに調整しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここでクイズです。60枚近い絵を一枚ずつ確認しました。さて、どこを見ていたでしょう？</div></div></div>
@@ -79,7 +79,7 @@
 <li><strong>技術メモ</strong>：絵柄を覚えさせる素材は見た目の良し悪しではなく、同一性の安定・破綻の有無・構図の偏りで採否を判断する。判定済みかどうかを追跡できる形にして全数確認する（サンプリング検品だと混入した癖が最終出力に残る）</li>
 <li><strong>ひとことまとめ</strong>：お手本の一枚は、全体の癖になる</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🏠 おうちのAIに、絵の描きかたを教えはじめた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_4.png" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🏠 おうちのAIに、絵の描きかたを教えはじめた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_4.webp" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>外のサービスに頼らず、手元のパソコンの中だけで動くAIにも、絵の作りかたを教える取り組みを始めました。目標は、こちらが細かく指示しなくても、条件を伝えるだけで適切な絵を用意できるようになること。</p>
 <p>とはいえ初日から順調とはいきません。デスクトップに置いた起動用のショートカットを押しても、画面に何も出てこない——という出だしでした。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえねえ、おうちのAIって何がうれしいの？いつものでよくない？</div></div></div>
@@ -101,7 +101,7 @@
 <li><strong>技術メモ</strong>：手元のパソコンで動かすローカルLLMに、キャラ用の画像生成手順を担わせる試み。応答に数分かかるため、途中の再入力ではなく待機が前提。外部サービスのレート上限で作業が止まる事態に備え、中断・再開できる記録を先に用意しておくのが有効</li>
 <li><strong>ひとことまとめ</strong>：止まる前提で、続きから始められるようにしておく</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：どっち派会議「夏のエアコン」</h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_5.png" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：どっち派会議「夏のエアコン」</h2><figure class="article-figure"><img src="../heroes/2026-08-03_疑ってよかった-読み上げ大逆転と背景アニメ総ざらい_5.webp" alt="疑ってよかった！読み上げ大逆転と背景アニメ総ざらい🎭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんに聞きたい二択の時間です。今日のお題は「夏のエアコン、つけっぱなし派？ こまめに消す派？」。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">さあどっち派会議！夏のエアコン、つけっぱなし派か、こまめに消す派か。アイリスから。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">つけっぱなし一択！だって消したらまた暑くなるじゃん。暑いのが来る前に倒しておくの。先制攻撃だよ！</div></div></div>

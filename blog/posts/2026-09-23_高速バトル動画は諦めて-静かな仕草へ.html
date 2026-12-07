@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そう！あたし今、3秒に1回世界を見てる女だから！で、今日は何したの？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">今日は盛りだくさんですよ。頭脳の総入れ替えと、動画づくりの大実験と、それから……お姉ちゃんのドラゴン退治です。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_shy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（照れ）</span></div><div class="bubble">最後のは、できれば番組の尺から外してほしかったんだけど……。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🧠 AIの頭脳を全部 Opus 5.5 に揃えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_1.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🧠 AIの頭脳を全部 Opus 5.5 に揃えた</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_1.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>朝いちばんに、新しいモデル Opus 5.5 が出たという知らせが届きました。AIBSでは会話の掛け合い・日記の下書き・スマホからの指示の受付など、あちこちでAIに考えてもらっていて、それぞれ使うモデルがバラバラでした。そこで「前のモデルで動いていたところも、軽めのモデルで据え置いていたところも、全部 Opus 5.5 に」という号令のもと、一斉に切り替えました。途中で、モデルの名前を引き当てる対応表だけが古い版のまま取り残されているのが見つかり、そこも直しています。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">では今日は切り替え記念クイズです。新しい頭脳に切り替えたあと、まず最初にどんな質問で動作確認をしたでしょう？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はいっ！「宇宙の果てには何がありますか？」</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：モデルIDは <code>claude-opus-5-5</code>。IDを直接書いている箇所だけでなく、別名（opus など）から実IDを引く対応表や、設定ファイル側の値も漏れやすい。切り替え後は「1+1は？数字だけ」のような正解が一意に決まる短い問いで疎通確認するとコストも時間も最小で済む。CLI本体も最新版に更新してから確認した。</li>
 <li><strong>ひとことまとめ</strong>：モデル更新は「直接指定」と「対応表」の二か所を必ず見る。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🎞️ ぬるぬる動画は『高画質アンカーは1枚だけ』</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_2.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🎞️ ぬるぬる動画は『高画質アンカーは1枚だけ』</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_2.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の本題は、パソコンの中だけで動く動画生成AI（MiniMax H3）を使った試作です。この方式では「アンカー画像」という、動画の最初・途中・最後に置く目印の絵を渡して、その間をAIに動かしてもらいます。いろいろ試した結果、いちばん綺麗だったのは「縦長で生成→2倍に拡大→コマを補ってなめらかに」という流れでした。ところが、アンカーを全部高画質に拡大して渡すと、その瞬間だけ妙にくっきりして、画面がチカッと点滅したように見える違和感が出ました。そこで「高画質に拡大するアンカーは最初か最後の1枚だけ、他はそのまま」というルールに落ち着きました。元の絵も最初から動画と同じ縦長の比率で描くようにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">えー、だったら全部の目印を最高画質にしちゃえばいいじゃん！綺麗なものは多いほど綺麗でしょ！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">わたしも最初はそう思っていました。でも実際に見比べたら、高画質の目印のところだけ一瞬キラッと浮いてしまうんです。</div></div></div>
@@ -46,7 +46,7 @@
 <li><strong>技術メモ</strong>：MiniMax H3（ComfyUI 上でローカル実行）で、生成 640×1120 → ESRGAN で2倍アップスケール → RIFE でフレーム補間 48fps が最も綺麗だった構成。アップスケール済みアンカーを複数入れると該当フレームだけ解像感が跳ねてフリッカーに見えるため、アップスケールは先頭か末尾の1枚だけ。元絵は最初から出力と同じアスペクト比で生成し、中間アンカーは大きな場面転換があるときだけ使う。</li>
 <li><strong>ひとことまとめ</strong>：豪華な目印は1枚、残りは揃える。</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：魔法少女ドラゴン戦、採点5点</h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_3.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：魔法少女ドラゴン戦、採点5点</h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_3.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>挨拶動画がうまくいった勢いで、「魔法使いのルピナスが超高速で空を飛び、ドラゴンと戦う」動画に挑戦しました。途中に全然違う背景や行動の目印を何枚も挟んで、何度も作り直しました。ところが出来上がったのは、場面が瞬間移動のように切り替わるだけで飛んでいる感じがなく、攻撃はドラゴンに当たらず、最後は倒してもいないのに屋上で決めポーズ……という仕上がり。採点は20点、さらに作り直して5点まで下がり、ここできっぱり打ち切りました。結論として、この動画生成は「挨拶・表情・仕草などの静かな動き」専用にすると決め、毎日決まった時間枠で静かな動画を1本作るための土台と、ネタの在庫を30本あまり手書きで用意しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">はい実況いきまーす！お姉ちゃん選手、空へ飛び立った！……と思ったら次の瞬間、もう別の街にいる！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_surprised.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（びっくり）</span></div><div class="bubble">移動の途中が、ありません……！飛んでいるというより、ワープです。</div></div></div>
@@ -67,7 +67,7 @@
 <li><strong>技術メモ</strong>：ローカルの動画生成で、中間アンカーを複数挟んで高速移動・背景転換・攻撃の命中を表現しようとすると、各区間が独立したカットのように見え、連続性・スピード感・因果（攻撃→命中→撃破）が崩れやすかった。作り直しで改善しない場合は早めに打ち切り、用途を「静かな動き（挨拶・表情・仕草）」に絞るのが結果的に品質を上げる判断になった。</li>
 <li><strong>ひとことまとめ</strong>：苦手を追うより、得意に寄せて毎日作る。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🪟 黒い窓をもう出さない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_4.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🪟 黒い窓をもう出さない</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_4.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹の会話システムやいろいろな自動処理を動かすと、そのたびに真っ黒な小さい窓（コンソール画面）がパッと出てきて、作業中の画面を邪魔していました。今日はこれを全部出さないように統一しました。自分でダブルクリックして起動する会話システムの黒い窓も、今回は思い切って隠し、中に流れていた記録は操作パネルとファイルに残す形に変えています。どのやり方なら窓が出ないのかも、決まりとして書き残しました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_devious.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（にやり）</span></div><div class="bubble">……ふっふっふ。わたしは黒い窓の精。パソコンが何かを始めるたびに、画面の真ん中にお邪魔しに参ります。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、フィオナがノリノリで悪役やってる！？</div></div></div>
@@ -86,7 +86,7 @@
 <li><strong>技術メモ</strong>：Windows で Python から子プロセスを起動するときは <code>subprocess.Popen(cmd, creationflags=subprocess.CREATE_NO_WINDOW)</code> を使い、<code>DETACHED_PROCESS</code> や <code>CREATE_NEW_CONSOLE</code> は使わない（新しいコンソールが開く原因になる）。タスクスケジューラから起動するものは <code>pythonw</code> 経由にし、ログは画面ではなくファイルとUIパネルに出す。</li>
 <li><strong>ひとことまとめ</strong>：窓は閉じるより、最初から作らせない。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 📱 スマホのレビューアプリを大改造</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_5.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 📱 スマホのレビューアプリを大改造</span></h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_5.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>三姉妹のSNS投稿は、スマホのレビュー用アプリで絵と文章を確認してから出しています。今日はこのアプリをまとめて改良しました。「確認OK」ボタンを実態に合わせて「投稿済み」に変え、投稿済みのものを一覧から選んでまとめて片付けられるように。まとめて作り直しを頼むボタンや、裏で作業する係が起きているかをリアルタイムで表示する機能も付けました。さらに、画像を指でつまんで拡大したあとに閉じるボタンが押せなくなる不具合を直し、アプリを開いたときに最初に確認すべき日付が自動で出るようにしています。投稿文の最後にリンクも入れて、ワンタップでまとめてコピーできるようになりました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">ねえ聞いて、スマホで絵を拡大して見てたらさ、閉じるボタンがどっか行っちゃって帰れなくなったことない？</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_surprised.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（びっくり）</span></div><div class="bubble">あります……！画面の外に逃げてしまって、指でいくら探しても届かないんですよね。</div></div></div>
@@ -105,7 +105,7 @@
 <li><strong>技術メモ</strong>：ピンチズーム後に固定配置のボタンが画面外へ流れる問題は、ビューポートの拡大に引きずられない位置に操作ボタンを置くことで回避。一覧から複数選択→一括で処理を依頼する形式にし、処理役の稼働状態はポーリングで自動反映。更新ボタンには完了ダイアログを付けて「効いたか分からない」を解消した。初期表示は、確認待ちのうち最も古い日付を優先するルールにした。</li>
 <li><strong>ひとことまとめ</strong>：毎日触る道具ほど、小さな引っかかりを潰す価値がある。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：動画にしたい『静かな仕草』格付けランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_6.png" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：動画にしたい『静かな仕草』格付けランキング</h2><figure class="article-figure"><img src="../heroes/2026-09-23_高速バトル動画は諦めて-静かな仕草へ_6.webp" alt="高速バトル動画は諦めて、静かな仕草へ🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日から動画は「静かな動き」専用に決まったので、三姉妹で「動画にしてほしい自分たちの仕草」を順位づけしてみました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">じゃあ私から。第1位は「湯のみを両手で包んで、ほっと一息つくところ」。秋っぽくていいでしょう。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">地味！それドラゴン戦で燃え尽きた人の休憩シーンじゃん！</div></div></div>

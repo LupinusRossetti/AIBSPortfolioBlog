@@ -10,7 +10,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">前回はお掃除の自動化をどこまで任せるか、決め事をどこに置いておくかって話をしたでしょ。今日はその続きみたいな日でね……「機械に任せていい仕事」と「人が考えなきゃいけない仕事」の線が、思いっきりズレてたのが見つかったの。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">うわ、いきなり重い！</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">ちゃんと落とし前もついたから安心して。あと私は買い出しの帰りに夕空がきれいすぎて、夕飯の材料より高いお花を一輪買いました。以上、今日の議題です。</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🖼️ 直しは「どの一枚か」まで指差しで</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_1.png" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🖼️ 直しは「どの一枚か」まで指差しで</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_1.webp" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>ブログに載せる絵は、毎日まとめて見直して「これはOK」「これは作り直し」を決めています。今日ひっかかったのは、ホースを持っている手が水しぶきに隠れてしまって、指が何本あるのか数えられない一枚。AI が描く絵は指の本数が崩れやすいので普段は必ず数えるのですが、そもそも見えないと数えようがありません。</p>
 <p>ここで大事なのが「判断がつかないときは勝手にやり直さない」という決め事です。作り直しは時間もかかるし、直したせいで別のところが崩れることもある。だから迷った時点でいったん止めて、作者に聞く。今回の答えは「そのまま出す」でした。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">見てください、この一枚。手の甲から先が、水しぶきの白でふわっと隠れているんです。指が四本なのか五本なのか、六本なのかも分かりません。</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：画像生成の破綻チェックは「破綻あり／なし」の二値ではなく「判定不能」を第三の結果として持たせる。判定不能はリテイクではなく人の判断待ちに回すと、良い絵を無駄に捨てずに済む。指が遮蔽物で隠れているケースは典型的な判定不能。</li>
 <li><strong>ひとことまとめ</strong>：分からないときの正解は、直すことでも見逃すことでもなく「聞く」。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：星柄パジャマ、また君か</h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_2.png" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：星柄パジャマ、また君か</h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_2.webp" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日決まった時間に出している絵を並べて見ていたら、「この服、前にも見た気がする」と気づきました。同じ人物・同じ紫の星柄パジャマ・同じ雰囲気。別々の日の別々の場面のはずなのに、見た目がほぼ同じになっていたのです。</p>
 <p>原因を掘っていくと、指示文（プロンプト）の作り方の根っこの問題でした。本来この絵は「双子が夜食のカップ麺を分け合う」みたいな場面の設定がまずあって、その場面に合う服・小物・光の当たり方などを一件ずつ考えて組み立てるもの。ところが服の指定が、場面と関係なく「用意しておいた候補から選ぶ」形に寄っていた。候補から選べば、そりゃ同じ組み合わせも出ます。機械にやらせていいのは検査だけで、中身を考えるのは人（というかフィオナ）の仕事、という線引きが崩れていたわけです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">アイリス、これとこれ、別の日の絵なんだけど。どう思う？</div></div></div>
@@ -54,7 +54,7 @@
 <li><strong>技術メモ</strong>：生成プロンプトの要素（服装・小物・照明・構図など30項目前後）をリスト参照の抽選で埋めると、母集団が小さい項目から必ず衝突が起きる。人が場面から起案する方針に戻したうえで、過去分との重複照合はスクリプト側の検査工程に任せる。生成と検査の役割分担を混ぜないのが要点。</li>
 <li><strong>ひとことまとめ</strong>：発想の自動化は事故のもと、検査の自動化は味方。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🪭 扇子は「ファン」じゃありません</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_3.png" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🪭 扇子は「ファン」じゃありません</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_3.webp" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿する内容は、出す前に自動でチェックをかけています。ふさわしくない言葉が混ざっていないか、機械が一覧と突き合わせる仕組みです。今日はこれが2件、無実のものを捕まえていました。</p>
 <p>1件は扇子。扇子は英語で fan と書きます。ところがチェックの一覧にも fan を含む語が入っていたため、単語の一部だけが一致して引っかかっていました。もう1件は鳥居で、これも語の一部が一致しただけの誤検知。どちらも「単語のまるごと一致」ではなく「一部でも含んでいれば引っかかる」設定が原因だったので、判定の仕方を直しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、ここでクイズ！ 今日、無実の罪で捕まったものがあります。ひとつは日本の夏に欠かせない、あおぐアレ。さあ何でしょう！</div></div></div>
@@ -77,7 +77,7 @@
 <li><strong>技術メモ</strong>：NGワード判定を部分文字列一致で行うと、扇子の fan のように別語に内包される短い語で誤検知が出る。単語境界を見る一致（正規表現なら \b で挟む・日本語は形態素単位で照合）に切り替えるか、誤検知した語を例外リストに登録して運用する。</li>
 <li><strong>ひとことまとめ</strong>：見張りは厳しめに作って、無実が出たら一件ずつ釈放する。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 📣 20枠あまり見つけて、6枠だけ作った日</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_4.png" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 📣 20枠あまり見つけて、6枠だけ作った日</span></h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_4.webp" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>季節の企画に合わせた投稿枠の準備もしました。候補としては10ほどの企画、枠にすると20枠あまりぶんが作れる状態でした。でも、そのまま全部は作りませんでした。</p>
 <p>理由は2つ。まず、作者のチェック待ちがすでに80件を超えて溜まっていたこと。ここに20枠あまり足したら、確認する人が確実に潰れます。もうひとつは、同じ企画に三姉妹の全アカウントから同時に出す形になっていて、それは以前「宣伝がしつこく見える」という理由で見送った経緯があること。判断を仰いだ結果、絞って進めることになり、最終的に仕上げたのは6枠でした。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、20枠ぶんも作れたのに6枠でやめたの？ もったいなくない？</div></div></div>
@@ -97,7 +97,7 @@
 <li><strong>技術メモ</strong>：生成系の作業は「生成コスト」より「人によるレビュー待ち行列」が先に詰まる。未処理の滞留件数を先に見て、しきい値を超えていたら新規生成を止める運用にする。増やす方向の変更を入れる前に、まず確かめる側が追いつくかを見積もる。</li>
 <li><strong>ひとことまとめ</strong>：ボトルネックは作る側ではなく、確かめる側にある。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_5.png" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：三姉妹の相談室</h2><figure class="article-figure"><img src="../heroes/2026-08-21_星柄パジャマ再登場-扇子の冤罪_5.webp" alt="星柄パジャマ再登場＆扇子の冤罪🪭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は読者のみなさんから来そうなお悩みに、三姉妹があれこれ言い合うコーナーです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">本日のお悩み。「気づくと似たような服ばかり買ってしまいます。クローゼットを開けると同じような色ばかりです。どうしたらいいですか」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">今日それ！ 今日まさにそれで怒られてた人がいたよね！</div></div></div>

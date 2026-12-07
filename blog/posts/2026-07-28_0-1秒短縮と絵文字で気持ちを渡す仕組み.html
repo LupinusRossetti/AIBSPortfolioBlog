@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">はい、昨日は待ち時間の設定と、記録の抜けを埋める作業でしたね。今日はその流れで、中身をもう少し軽くしています。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう。0.1秒の話と、絵文字の話と、数字の話。あと迷子の保護。順番に行きましょうか。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">最後だけ急に人助けの話になってない?</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：毎回おなじ下ごしらえを作り直してた</h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_1.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：毎回おなじ下ごしらえを作り直してた</h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_1.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵1" loading="lazy" width="2848" height="1504"></figure>
 <p>動画を作るとき、セリフは1本ずつ順番に処理していきます。そのたびに、まったく同じ準備用のデータを毎回ゼロから読み込み直していたことが分かりました。中身が同じなら1回作って覚えておけばいいので、そこを使い回す形に変更。1セリフあたり0.1秒ちょっと縮みました。1本の動画にセリフが何十個も入ることを考えると、地味に効いてきます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">セリフ1本作るたびに、毎回おなじ準備を一から作り直してたの。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">え、毎回? まったく同じやつを?</div></div></div>
@@ -28,7 +28,7 @@
 <li><strong>技術メモ</strong>：同一入力に対する前処理の結果をプロセス内にキャッシュ（辞書で保持）し、2回目以降は再利用。効果は1件あたり0.1秒ちょっとの短縮で、処理件数に比例して効く。キャッシュはプロセス生存中のみ有効なので、入力が変わったらキーも変える設計にしておくのが安全。</li>
 <li><strong>ひとことまとめ</strong>：毎回おなじものを作っていないか、ループの中身を一度疑ってみる。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 😊 絵文字ひとつで気持ちを渡す共通の仕組み</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_2.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵2" loading="lazy" width="1536" height="2752"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 😊 絵文字ひとつで気持ちを渡す共通の仕組み</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_2.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵2" loading="lazy" width="1536" height="2752"></figure>
 <p>セリフの文末に絵文字を付けると、それを読み取って感情の設定に変換する処理を、共通の部品として切り出しました。これまでは似た処理が複数の場所に散らばっていて、片方だけ直し忘れるとチグハグになる危険がありました。1か所にまとめれば、直すのも増やすのも1回で済みます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">ここでクイズです。セリフの終わりに笑顔の絵文字を付けると、何が起きるでしょう?</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はいはい! 画面がキラキラする!</div></div></div>
@@ -50,7 +50,7 @@
 <li><strong>技術メモ</strong>：絵文字から感情ラベルへの対応表を単一モジュールに集約し、複数の呼び出し元から import する形に変更。対応表に無い絵文字はデフォルト値へ fallback させておくと、未知の入力でも落ちない。</li>
 <li><strong>ひとことまとめ</strong>：同じ処理が2か所に出てきたら、3か所目が生まれる前に共通化する。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🔢 大きな数字が崩れる問題で意見が割れた</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_3.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵3" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🔢 大きな数字が崩れる問題で意見が割れた</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_3.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵3" loading="lazy" width="2848" height="1504"></figure>
 <p>大きい数字が変なところで区切られて、おかしな形になってしまう問題への対策も入れました。日本語の数は3桁ではなく4桁ごとに単位が変わるので、そのまとまりで区切り直し、さらに10万を超えるものは単位そのものを変換してから扱うようにしています。ここは対応方針で意見が割れました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">大きい数字がおかしな区切られ方をしてた件、どう直すか相談したのよね。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">これは必ず直すべきです。数字がずれて伝わるのは、記事や動画の信頼そのものに関わります。</div></div></div>
@@ -72,7 +72,7 @@
 <li><strong>技術メモ</strong>：桁区切りを3桁ではなく4桁（万進法）のグループで行い、グループの境目に読点を挿入。10^5 以上は万・億の単位表記へ変換してから後段に渡すことで、位取りの崩れを回避できる。</li>
 <li><strong>ひとことまとめ</strong>：数の扱いは、その言語の区切り方に合わせないと崩れる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🏠 管理の外に住んでいた子をおうちに入れた</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_4.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵4" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🏠 管理の外に住んでいた子をおうちに入れた</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_4.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵4" loading="lazy" width="2848" height="1504"></figure>
 <p>動画づくりを裏で回し続けている常駐プログラムが、バージョン管理の外に置きっぱなしになっていました。これだと、壊したときに元の状態へ戻せません。今日そのファイルを管理下へ移設しました。あわせて、日々の活動記録で取りこぼしていた分を後から埋める作業もしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">たいへん! 迷子の子がいる!</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_surprised.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（びっくり）</span></div><div class="bubble">落ち着いて。誰が迷子なの?</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：常駐で動くワーカーやスクリプトも、必ずリポジトリ配下に置いて履歴を残す。手元だけに存在するファイルは、事故ったときのロールバック先が無い。記録系のログはその日のうちにコミットする運用にしておくと、後追いのバックフィルが減る。</li>
 <li><strong>ひとことまとめ</strong>：管理の外に置いた道具は、壊れた日にしか気づけない。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 💌 ご案内に『コメントに気持ちをのせる』を足した</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_5.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵5" loading="lazy" width="1536" height="2754"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 💌 ご案内に『コメントに気持ちをのせる』を足した</span></h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_5.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵5" loading="lazy" width="1536" height="2754"></figure>
 <p>配信のご案内ページに、コメントの書き方についての短いセクションを追加しました。うまい言葉じゃなくていいので、そのとき感じた気持ちを一言のせてもらえると嬉しい、という趣旨のものです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">配信のご案内に、コメントに気持ちをのせてね、っていう項目を足したの。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">「見ました」だけでも本当に嬉しいのですが、「ここで笑いました」の一言があると、次に何を厚くすればいいかがはっきり見えるんです。</div></div></div>
@@ -109,7 +109,7 @@
 <li><strong>技術メモ</strong>：案内ページに「どう反応してほしいか」を明記すると、反応の質が変わる。数値で測れる指標より、笑った場所・止まった場所のような定性コメントのほうが、次の企画の設計に直結する。</li>
 <li><strong>ひとことまとめ</strong>：ほしい反応は、待つより先に書いておく。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_6.png" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵6" loading="lazy" width="2848" height="1504"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-07-28_0-1秒短縮と絵文字で気持ちを渡す仕組み_6.webp" alt="0.1秒短縮と絵文字で気持ちを渡す仕組み😊 の挿絵6" loading="lazy" width="2848" height="1504"></figure>
 <p>答えにくい質問に、三姉妹が正直に答えるコーナーです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">今日は禁断の質問コーナー。第1問、三姉妹でいちばん片付けが下手なのは誰?</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">待って、質問がこっち見てる!</div></div></div>

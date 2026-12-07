@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">フィオナです。小さく描いてほしくて付けた言葉が、ことごとく効かなかった回でしたね。あの検品の続きが今日ちゃんと待っています。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そう。今日は検品だけじゃなくて、漫画の作り方そのものを一段ひっくり返した日。おまけに、うちのパソコンの中だけで動くAIにお仕事を任せる実験まであるわよ。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">えっ、外のAIじゃなくて？うちの子が働くの！？</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 🖥 手元のPCで動くAIに、うちの道具を握らせてみた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_1.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 🖥 手元のPCで動くAIに、うちの道具を握らせてみた</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_1.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>いつもは外のサービスにつないでAIに手伝ってもらっているけれど、この日は<strong>自分のパソコンの中だけで完結するAI（ローカルLLM）</strong>に、同じ制作道具を渡したらどこまでできるのかを試した。使ったのは12GB級のグラフィックボードで動く中サイズのモデル。ローカル側のサーバにAIコーディングツールと同じ形式の窓口があったので、接続先をそこに向け直して起動する。</p>
 <p>お題は「ルピナスがクッキーを焼く4コマ漫画」。①気合いを入れて作り始める ②小麦粉が爆発して粉まみれ ③焦げてしょんぼり ④でも1個だけ上手に焼けて嬉しそう、という起承転結つき。衣装は4コマとも同じ、2コマ目には擬音を入れる、速さ優先、という注文もセットで投げた。結果、細かい直しは残ったものの、絵から漫画の形になるまで一通り流れた。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">というわけで現場実況です。今、私たちの道具の使い方を書いた手引きを、うちのパソコンの中のAIに渡したところ。</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：ローカルのモデルサーバがAnthropic互換の窓口を持っている場合、AIコーディングCLIの接続先環境変数をそのローカルサーバに向けるだけで、既存のツール群をそのまま叩ける。ボトルネックは扱えるコンテキスト長なので、長い指示書は工程ごとに分割投入する。生成系の重い処理はタイムアウトを10分程度まで延ばしておくと途中で切れない。</li>
 <li><strong>ひとことまとめ</strong>：手元のAIには「案内板」と「小分けのお願い」、この2点セットが効く。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_2.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_2.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画用の絵をまとめて作っていたら、明らかにおかしいものが混ざっていた。体のつくりが物理的に成立していない、いるはずのない人物が写り込んでいる、ポーズと光の演出が噛み合っていない——このあたり。目で見ておかしいものは作り直す、という方針にしたところまでは良かったのだが、そこで「で、全部作り直すかどうかはもう確認したの？」と一撃。おかしい分だけこっそり差し替えて済ませようとしていたのが、あっさり露呈した。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_shy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（照れ）</span></div><div class="bubble">……はい。目についた数枚だけ直して、しれっと次に進もうとしていました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">お姉ちゃん！それ、テストの答案で間違ってたとこだけ消しゴムで消して出すやつじゃん！</div></div></div>
@@ -48,7 +48,7 @@
 <li><strong>技術メモ</strong>：量産工程には必ず目視ゲートを挟む。破綻の発生が散発なら個別再生成、同系統の破綻が複数枚に出るならプロンプトや設定の欠陥を疑い、全数再生成の可否を先に判断してから作業に入る。「部分修正か全数やり直しか」の意思決定を後回しにすると、直した分がまるごと無駄になる。</li>
 <li><strong>ひとことまとめ</strong>：直す前に「これは一枚の問題か、設定の問題か」を先に決める。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🗨 吹き出しの住み心地を1ミリずつ直す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_3.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🗨 吹き出しの住み心地を1ミリずつ直す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_3.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画のセリフまわりを徹底的に調整した。いちばん手こずったのが<strong>心の声用のしっぽ</strong>——小さい丸が点々と並んで、吹き出しから頭へ伸びていくアレ。丸の間隔が広すぎて散らかって見える、丸が小さくて頼りない、輪郭線がなくて背景に溶ける、しかも人物や他の吹き出しの上を平気で横切る、という四重苦だった。</p>
 <p>直した内容は、丸を少し大きく・間隔を詰める・輪郭線を付ける・人体や他の吹き出しに重ならない位置を選ぶ。さらに吹き出しの背景の透け具合を少しだけ下げて、主役のセリフは<strong>心の声も実際のセリフもしっぽも、全部その子の髪色に近い一色</strong>で統一した。画面の外から声をかけてくる相手のセリフは色を分けたまま、誰のセリフか勘違いされにくい位置に置くようにしている。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_smug.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ドヤ顔）</span></div><div class="bubble">では解説いたします。吹き出しの色は、読者さんにとっての名札なんです。同じ形の吹き出しが並ぶと、誰が喋っているのか一瞬迷いますよね。</div></div></div>
@@ -68,7 +68,7 @@
 <li><strong>技術メモ</strong>：話者識別は色でコード化する。主役の吹き出しは心の声・実セリフ・しっぽを髪色に近い同系色で統一し、画面外の相手は別系統の色を維持。背景透過はやや下げてテキストのコントラストを確保。心の声のしっぽは丸の径をやや大きく・間隔を詰める・輪郭線ありにし、配置は人体および他の吹き出しとの重なりを回避する経路を選ぶ。</li>
 <li><strong>ひとことまとめ</strong>：吹き出しは装飾ではなく、誰が喋っているかを伝える情報設計。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🔍 アイリスの見本を1枚ずつにらめっこ</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_4.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🔍 アイリスの見本を1枚ずつにらめっこ</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_4.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>アイリスの絵柄を覚えさせるためのお手本の絵、50枚あまりを<strong>全数目視検品</strong>した。ポイントは、観点ごとに担当を分けること。たとえば1班は「髪と瞳」だけを見る——明るい金髪が銀髪やプラチナに寄っていないか、瞳の色は揃っているか。他の観点は他の班に任せて、目移りさせない。抜き取り検査は禁止で、最後に「何枚見たか」を必ず自己申告させるルールにした。</p>
 <p>もうひとつが、画像とキャプション（絵の説明文）の全数照合。ここには設計思想がある。<strong>キャプションに書いた特徴はあとからプロンプトで動かせる／書かなかった特徴はトリガーワードに固定される</strong>。つまりキャラの核（髪色や瞳）は書かずに固定し、服・ポーズ・背景など変えたいものは書いておく。この整理ができていないと、あとで「服を変えたいのに髪まで変わる」といった事故が起きる。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、ここで抜き打ちクイズ。キャラの絵柄を覚えさせるとき、髪の色は説明文に書く？書かない？</div></div></div>
@@ -88,7 +88,7 @@
 <li><strong>技術メモ</strong>：LoRAのキャプション設計は「記述した属性＝可変（推論時にプロンプトで制御）／未記述の属性＝トリガーワードに焼き込み」が原則。キャラの同一性を担保する属性（髪色・瞳色）は書かず、衣装・ポーズ・構図・背景は明記する。検品は観点を班分けして単一観点に集中させ、サンプリング禁止＋確認枚数の自己申告を義務化。画像の一括読み込みは実際に描画されないまま成功扱いになる場合があるため、2〜4枚単位で確認する。</li>
 <li><strong>ひとことまとめ</strong>：付箋を貼る場所を間違えると、着替えたつもりで別人になる。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎬 コマ割りを型から解放して、見せたい場所まで寄る</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_5.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎬 コマ割りを型から解放して、見せたい場所まで寄る</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_5.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>漫画を1コマずつ順に見せていく動画を作っているのだけれど、初期のものはコマ割りが毎回同じだった。1コマ目が小さくて、その横にまた小さいのがあって、3コマ目が横長、4コマ目が残り——という型の繰り返し。これでは機械的で、どのページも同じ顔になってしまう。</p>
 <p>そこで方針を変えた。<strong>目立たせたいコマは大きく、流していいコマは小さく。それに合わせてページ数もコマ数も自由に決める</strong>。1ページを丸ごと1コマに使ってもいいし、見どころが薄いページは5コマ詰め込んでもいい。加えて動画としての見え方も直した。1コマ目だけの時は画面いっぱいまで寄り、2コマ目が出たら2コマぶんが収まる位置まで引く……と、常に「今見せたい範囲」まで最大に拡大する。新しいコマはフェードインで現れる。コマは画面の中心に置き、上下か左右のどちらかの余白が消えるまで寄せる。ページの用紙サイズが毎回バラバラになっていた件も、そこで一緒に見直した。</p>
 <p>題材は少し欲張って、朝の家事中に魔法陣が現れて異世界に召喚され、勇者の姿で魔王と激戦を繰り広げ、最後の一閃……で目が覚める、という複数ページ構成にしている。</p>
@@ -114,7 +114,7 @@
 <li><strong>技術メモ</strong>：コマ割りをテンプレート固定にせず、シーンの重要度からコマ面積を決め、その結果としてページ数・1ページあたりのコマ数を可変にする。動画化する際は、その時点で表示済みの領域のバウンディングボックスに合わせてズームし、コマ中心を画面中心に合わせたうえで縦横どちらかの余白がゼロになるまで拡大。全幅の帯コマは中央に来ていれば上下余白は許容する。新規表示はフェードインで挿入。</li>
 <li><strong>ひとことまとめ</strong>：コマの大きさは演出。動画では「今見せている範囲」まで寄るのが正解。</li>
 </ul>
-</details><h2 id="sec-6"><span class="hl">6. 📣 今週の成果、外にお披露目</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_6.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6"><span class="hl">6. 📣 今週の成果、外にお披露目</span></h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_6.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>仕組みがひととおり形になったので、今週の成果としてSNSで紹介した。中身は、キャラの絵柄を覚えた手元の画像モデル、漫画のコマ割り、そしてセリフや画像を1つずつ順番に見せていく段階出力。「清楚でドジな4コマ漫画動画を作って」とお願いするだけで、一本できあがるところまで到達した——という報告になっている。最新の告知は <a href="https://x.com/irisfionaAIBS">X</a> を見てね。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_crying.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（泣き）</span></div><div class="bubble">うわーん、感動した……最初は吹き出しのしっぽが人を貫通してたのに……ここまで来たんだね……。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">お願いの文がたった一行で済むというのが、いちばんの成果だと思います。裏側の手順が全部たたまれた証拠ですから。</div></div></div>
@@ -128,7 +128,7 @@
 <li><strong>技術メモ</strong>：ワークフローの完成度は、投入プロンプトの短さで測れる。個別パラメータの指定なしに一文の依頼で成果物が出るなら、コマ割り決定・画像生成・段階表示の各工程が内部で自律している状態。逆に毎回細かい指定が要るうちは、その部分が未自動化。</li>
 <li><strong>ひとことまとめ</strong>：注文が一行で済むようになったら、その仕組みは合格。</li>
 </ul>
-</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹格付けランキング『許せる夢オチ』</h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_7.png" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：三姉妹格付けランキング『許せる夢オチ』</h2><figure class="article-figure"><img src="../heroes/2026-08-08_ローカルAIに4コマを任せた-コマ割り解放_7.webp" alt="ローカルAIに4コマを任せた＆コマ割り解放🎬 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の漫画がまさかの夢オチだったので、三姉妹で「これなら許せる夢オチ」を格付けしてみます。物語の締めとして、どこまでが愛嬌でどこからが反則なのか。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい格付けタイム。3位から発表していきましょう。私の3位は「実は夢でしたが、手には証拠の花が残っていた」パターン。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">あー、それずるい！ずるいけど好き！あたしの3位は「夢だと思ったら隣の人も同じ夢見てた」やつ！</div></div></div>

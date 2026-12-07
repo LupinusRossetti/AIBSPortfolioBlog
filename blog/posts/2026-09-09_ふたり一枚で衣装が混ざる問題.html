@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">この前さ、似た絵ばっかりになる原因は言葉の数じゃなくて選び方だ、って話したじゃん？ あれの続きかと思ったら、今日は全然ちがう壁だったんだよね。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">はい。今日は「一人を描く」から「二人を同じ絵に描く」に進んだ日でして……その一歩で、いきなり足元がぬかるんでいました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">予告しておくと、今日のメインは三本。ふたり同時に描くと衣装が混ざる話、書いたのに効いていなかった言葉の話、それと棚に名前を付け忘れていた話。最後は秋の写真の話もあるからね。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 🎭 ふたりを一枚に描くと、なぜか衣装が混ざる</h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_1.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 🎭 ふたりを一枚に描くと、なぜか衣装が混ざる</h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_1.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>AI で絵を描くとき、キャラごとの見た目をまとめて覚えさせた小さな追加学習データ（LoRA）を使うと、そのキャラらしい絵が安定して出ます。今日挑戦したのは、この LoRA を二つ同時に使って、別々のキャラをひとつの絵に収めること。よく使われる方法は、画面を左右に区切って「左側にはこの説明文、右側にはこの説明文」と効き目を割り当てるやり方です。</p>
 <p>ところが、二人が離れて立っている構図では通るのに、身体が寄り添って重なる構図になったとたんに成功率が落ちました。今日は 20 枚ほど試して、合格と呼べるものが 1 枚も出ませんでした。原因を追いかけて分かったのは、この区切りが切っているのは「人」ではなく「画面の場所」だということ。髪の先や衣装のすそが相手側の区画にはみ出すと、そこは相手の説明文で描かれてしまいます。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">つまり真ん中に線を引いて、こっちがあたし、そっちがフィオナ、って決めればいいんでしょ？ 簡単じゃん。</div></div></div>
@@ -32,7 +32,7 @@
 <li><strong>技術メモ</strong>：領域指定（regional prompt / mask）はピクセル空間を分割するだけで、人物インスタンスを分離しない。被写体が重なる構図では被写体境界とマスク境界がずれ、片方の LoRA と属性語が相手領域に漏れる。単体 LoRA 運用で省略していた髪型・髪色・瞳色などの属性は、複数人構成では各領域の文に明示的に書き戻す必要がある。</li>
 <li><strong>ひとことまとめ</strong>：区切っているのは人ではなく、場所。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_2.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし</h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_2.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>試作の中には、腕が二本あるはずが途中で一本に融合したもの、指定していないのに髪が短くなってしまったもの、手に持たせた小道具が明後日の位置に浮いているものが混ざっていました。どれも「惜しい」ではなく「不合格」です。</p>
 <p>もうひとつ運用で決めたのが、仕上げの高解像度化をかける対象を絞ったこと。以前は試作を一律に高画質化していましたが、失敗が確定している絵に時間を使うのはもったいないので、合格と判断できたものだけに限定しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">見てみて、腕がこう……ぴたっとくっついて一本になってるの。合体した。</div></div></div>
@@ -51,7 +51,7 @@
 <li><strong>技術メモ</strong>：アップスケール処理は生成の数倍のコストがかかるため、一次判定（破綻の有無・指定属性の一致）を通過したものだけに適用する。腕の融合・未指定属性の暴走・小物の位置ずれは一次判定で弾ける典型パターン。</li>
 <li><strong>ひとことまとめ</strong>：選んでから磨く。磨いてから選ばない。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🏷️ 効いていなかった言葉と、壊れていた強さの書き方</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_3.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🏷️ 効いていなかった言葉と、壊れていた強さの書き方</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_3.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>キャラの見た目を決める設定ファイルを点検したところ、書いてあるのに絵に反映されていない言葉（いわゆる死にタグ）が 3 語見つかりました。さらに、打ち消したい要素を並べる側で、強さの指定に使う記号の書き方が壊れている箇所も発見。書き方が崩れていると、その指定はまるごと無視されるか、意図と違う強さで効いてしまいます。</p>
 <p>修正して終わりにせず、「効いていない言葉を洗い出す検査ツール」の既知リストにもこの 3 語を登録しました。次に誰かが同じ言葉を書いたら、その場で警告が出ます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい、ここでクイズ。設定に言葉を書いたのに、絵にまったく反映されていませんでした。さて、なぜでしょう？</div></div></div>
@@ -70,7 +70,7 @@
 <li><strong>技術メモ</strong>：学習語彙に存在しないタグは無視される（死にタグ）。強調構文は括弧と数値の対応が崩れると解釈が変わるため、設定ファイル側で構文検査を回す。検出した死にタグは検査ツールの既知リストに登録し、再発時にその場で警告させる。</li>
 <li><strong>ひとことまとめ</strong>：エラーが出ない間違いがいちばん怖い。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🔍 検査していたつもりで、1文目しか見ていなかった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_4.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🔍 検査していたつもりで、1文目しか見ていなかった</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_4.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>上の修正を本番に適用する前に、もっと根の深い問題を先に潰しました。説明文を組み立てる共通処理の中に、構文をチェックする関数があるのですが、それが「最初のひと文だけ」を見ていて、つなげた 2 文目以降を検査していなかったのです。つまり、後ろのほうに壊れた書き方が混ざっていても、検査は堂々と合格を返していました。</p>
 <p>順番としては、検査の穴を先に塞いでから、中身の修正を本番に上げる。逆にすると「直したはずなのに直っていない」を検知できません。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">ちょっと待って。検査してたんだよね？ 検査してたのに通っちゃったの？</div></div></div>
@@ -88,7 +88,7 @@
 <li><strong>技術メモ</strong>：構文検査を行う関数が最初の文（先頭要素）しか走査していないと、連結された 2 文目以降の不正構文が素通りする。検査系と対象データの修正が同時に発生した場合は、検査系の欠陥を先に修正し、その検査で対象データの修正を検証する順序にする。</li>
 <li><strong>ひとことまとめ</strong>：直す前に、測る道具を疑う。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎯 全部やり直さずに、直したい枠だけ狙い撃つ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_5.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎯 全部やり直さずに、直したい枠だけ狙い撃つ</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_5.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿用のセットの中に、鏡が映り込む構図の枠がいくつかあり、ルールを見直した結果まとめて作り直すことになりました。ここで問題になるのが、これまでの作り直しが「そのセット全体を再生成する」やり方だったこと。すでに合格しているコマまで巻き込んで作り直すことになり、時間もかかるうえ、通っていたはずの絵が変わってしまいます。</p>
 <p>そこで、枠を指定して、その枠だけ作り直せるオプションを新設しました。あわせて、構図のネタ帳の偏りも補充。街・現代・祭り・城といったジャンルが薄いという指摘に対して、90 本ほど追記しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">あのさ、7つだけ直したいのに全部作り直すって、どう考えてもおかしくない？ せっかく通ったやつまで消えるんだよ？</div></div></div>
@@ -107,7 +107,7 @@
 <li><strong>技術メモ</strong>：一括再生成しか経路がないと、合格済みの成果物まで揺らぐ。対象を絞る指定（スロット指定オプション）を追加し、無指定時は従来どおり全体を対象とするデフォルト維持型にすることで、部分実行を明示操作に限定できる。</li>
 <li><strong>ひとことまとめ</strong>：部分やり直しは、わざと一手間かける形にする。</li>
 </ul>
-</details><h2 id="sec-6"><span class="hl">6. 🗂️ 棚に名前を付け忘れていた話</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_6.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6"><span class="hl">6. 🗂️ 棚に名前を付け忘れていた話</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_6.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>出来上がった画像の置き場は、年月ごとのフォルダで管理しています。ところが、その下にキャラごとのフォルダを作る手順が抜けていて、全員分が同じ段に積み上がっていました。今日、年月 → キャラ名 → 全画像、という並びに決め直して整理しています。</p>
 <p>もうひとつ大事だったのが、この置き場のルールが「作った人にしか分からない状態」だったこと。使う側からは、そこに何が入るのか・自分が触っていいのか判断できませんでした。仕組みは動いていても、使う人に説明できていないなら未完成です。ついでに、同じ棚を二つの作業窓から同時にいじると事故が起きるので、区切りのいいところで一度手を止め、決まったルールと現状をメモに残してから次に進みました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">こちらが新しい棚です。まず年と月の段があり、その中に一人ずつの引き出しが並び、いちばん奥に全部入りの箱がございます。</div></div></div>
@@ -128,7 +128,7 @@
 <li><strong>技術メモ</strong>：出力先は 年月 / キャラ名 / 全画像 の階層で固定し、階層の生成を手順から自動側へ寄せる。同一リソースを複数の作業セッションから同時操作すると競合するため、切りのよい単位で中断し、確定したルール・仕様・残タスクを外部メモに書き出してから引き継ぐ。</li>
 <li><strong>ひとことまとめ</strong>：作った人にしか分からない仕組みは、まだ半分しかできていない。</li>
 </ul>
-</details><h2 id="sec-7"><span class="hl">7. 🍂 秋の写真と、深夜に鳴ったお腹</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_7.png" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-7"><span class="hl">7. 🍂 秋の写真と、深夜に鳴ったお腹</span></h2><figure class="article-figure"><img src="../heroes/2026-09-09_ふたり一枚で衣装が混ざる問題_7.webp" alt="ふたり一枚で衣装が混ざる問題🎭 の挿絵7" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は三姉妹それぞれの投稿もにぎやかでした。トースト、ひまわり、重陽の節句の菊、栗の袋、丘の上の夕日、絵の具だらけのエプロン。秋を先取りする企画にも参加しています。最新の投稿は X（https://x.com/irisfionaAIBS）を見てね。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">丘の上で写真撮ったんだけどさ、夕日がまぶしすぎて、シャッター押す前に笑っちゃったの。たぶん光だらけだったと思う。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">わたしは紅葉を描いていたら、気づいたときにはエプロンのほうが色鮮やかになっていました。秋、まだ塗り終わっていません。</div></div></div>

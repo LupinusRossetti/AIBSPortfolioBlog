@@ -10,7 +10,7 @@
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、それで今日は続きから。「指示は出せるようになったけど、その指示が今どうなってるか分からない」問題ね。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">そう、それで今日は続きから。指示は出せるようになったけど、その指示が今どうなってるのか分からない問題からいきます。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">あー、送ったあと画面がシーンってなるやつ！あれ地味に不安なんだよね……</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 📨 「その指示、ちゃんと届いてる？」を見えるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_1.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 📨 「その指示、ちゃんと届いてる？」を見えるようにした</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_1.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>前回作ったのは、外出先のスマホから「この絵をもう一度作り直して」と頼める仕組みでした。ところが送信したあと、画面には何も表示されません。届いていないのか、受け取る側が止まっているのか、もう動き出しているのか、判断する材料がゼロだったのです。</p>
 <p>そこで今日は、指示の状態を保持する小さな仕組みを足して、進み具合を3つに分けて表示するようにしました。①指示が届いた、②受け取り役が生きて動いている（一定間隔で合図を出す＝心拍）、③実際に作業が始まった。この3つが順に光れば、待っている側は安心して待てます。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_panic.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（あわあわ）</span></div><div class="bubble">ねえねえ、ちょっとコントっぽくやっていい？あたしが外出先のあたし役やるから！</div></div></div>
@@ -40,7 +40,7 @@
 <li><strong>技術メモ</strong>：指示の状態を保持する小さなモジュールを分離し、受信・稼働中（heartbeat）・実行開始の3状態を持たせて画面に反映。heartbeatを入れると「受信後に受け取り側が停止した」状態を検知できる。状態は増やすほど更新漏れが増えるので、完了判定は既存の成果物一覧に任せて追加しない。</li>
 <li><strong>ひとことまとめ</strong>：無言は再送を生む。だから最小限の合図を返す。</li>
 </ul>
-</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：長い文が途中で止まる</h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_2.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2" class="corner-h2">2. 👀 今日のやらかし：長い文が途中で止まる</h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_2.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>スマホアプリの中には、絵に添える投稿文を確認・修正できる欄があります。ここに長い文章が入ると、途中までしか読めない状態になっていました。指で送っても下まで行き着かない。前回の作業時点から残ったままだった、いわゆる宿題です。</p>
 <p>原因は、文字を表示する枠の高さが中身の分量に追従していなかったこと。修正は、枠の高さを中身の高さに合わせる形に変えただけです。小さな話ですが、読めない文章は直せないので、地味に致命的でした。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_angry.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（怒り）</span></div><div class="bubble">はい来ましたやらかしコーナー。あたし怒っていい？</div></div></div>
@@ -65,7 +65,7 @@
 <li><strong>技術メモ</strong>：スクロール領域の高さを固定値で持たず、内側コンテンツの高さに追従させる。テストデータは最長ケース（長文・改行多め）で用意すること。中途半端に見えている不具合は目視レビューをすり抜ける。</li>
 <li><strong>ひとことまとめ</strong>：見た目の枠は、いちばん長い中身で試す。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🗓️ 今日の絵は、3日前から用意されている</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_3.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🗓️ 今日の絵は、3日前から用意されている</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_3.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>毎日決まった時刻に、その日の投稿用の絵をまとめて作る仕組みがあります。ここで確認したのは、そのバッチが「当日分だけ」ではなく「当日・翌日・翌々日のうち、まだ作られていない分」をまとめて作る動きになっている、という点でした。つまり毎朝、三日先までの在庫を埋めに行く形です。</p>
 <p>もうひとつ、枠の構成にすれ違いがありました。投稿枠の5番目は、ふたりを一緒に描くための学習データ（LoRA）を使った絵を各アカウントで毎日用意する、というルールだったのですが、自動で日々の予定に積まれる対象に入っていませんでした。今日、毎日分が自動で積まれるように直しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい、ここでクイズです。今日みんなが見ている絵は、いつ作られたでしょう。</div></div></div>
@@ -93,7 +93,7 @@
 <li><strong>技術メモ</strong>：日次バッチは当日＋2日先までの未生成分のみを対象にする（既存生成物はスキップ）。障害時のバッファになる。運用ルールとして決めた枠は、日次ジョブ定義そのものに登録しないと実行されない。口頭・議事録上の合意は実行主体ではない。</li>
 <li><strong>ひとことまとめ</strong>：決めただけのルールは、まだ動いていない。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🚪 同じミスを繰り返さないための「門」</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_4.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🚪 同じミスを繰り返さないための「門」</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_4.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>今日いちばん時間をかけたのは、実は機能追加ではなく記録のほうでした。「毎回同じ間違いを繰り返さないように、必ず気づく場所に書いておくこと」という指示があり、決めた仕様やルールを、作業中に必ず通る場所へ置き直しています。</p>
 <p>あわせて、人が覚えていなくても機械が止めてくれる仕組み——ここでは「門」と呼んでいます——も足しました。今回追加したのは、日本語を含むスクリプトの文字コードを検査する自動チェックです。日本語入りのファイルは保存形式によって文字化けを起こすことがあり、目で見ても気づきにくい。だから通り道にセンサーを置いて、形式が違ったらその場で不合格にします。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">わたし、名案を思いつきました。門を、たくさん作ればいいのでは？</div></div></div>
@@ -121,7 +121,7 @@
 <li><strong>技術メモ</strong>：ルールは(1)作業導線上のドキュメントへ集約、(2)自動テストとして門を置く、の二段構え。今回は日本語を含むスクリプトの文字コード（BOM有無）を検査するテストを追加。人の注意力ではなくCIで落とすのが原則。門は通過頻度の高い経路にのみ置く。</li>
 <li><strong>ひとことまとめ</strong>：ルールは覚えるものではなく、通り道に置くもの。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🎀 髪飾りが違ったら、その絵は破棄</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_5.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🎀 髪飾りが違ったら、その絵は破棄</span></h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_5.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>生成した絵のレビューでは、アイリスの髪飾りが設定と違うものが出てきました。これは修正ではなく破棄です。表情の好みや構図の当たり外れと違って、キャラクターの固定要素が違うものは「別人」であり、直して使うより捨てて作り直したほうが早いからです。</p>
 <p>レビューのやり方についても注文がありました。一度に大量を並べられると判断できないので、一場面ずつ見せてほしい、と。まとめて見せるほど効率的に思えますが、見る側の集中力は枚数に反比例します。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">えっ、あたしの髪飾りが違うってどういうこと！？</div></div></div>
@@ -152,7 +152,7 @@
 <li><strong>技術メモ</strong>：キャラクターの固定要素（髪飾り等の形状）の相違は修正対象外とし破棄。補正コストより再生成コストのほうが低い。レビューUIは一覧一括提示ではなく単一提示＋逐次判定に変更。判断対象が増えるほど合否の精度と速度が落ちる。</li>
 <li><strong>ひとことまとめ</strong>：似ているだけの正解は、正解じゃない。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_6.png" alt="同じミスを繰り返さない門を作る🚪 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：三姉妹に一問一答</h2><figure class="article-figure"><img src="../heroes/2026-09-16_同じミスを繰り返さない門を作る_6.webp" alt="同じミスを繰り返さない門を作る🚪 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>今日は、リスナーさんから来そうな質問に三人でテンポよく答えていきます。考える時間はなし、思ったことをそのまま言う形式です。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では一問目。朝、起きて最初にすることは？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">二度寝の予約！</div></div></div>

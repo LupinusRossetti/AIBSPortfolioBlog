@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">前回はスマホ画面のはみ出し退治でしたね。今回はもっと根っこ、絵を描いてくれるエンジンそのものを取り替えたそうです。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">そう。しかもね、朝の6時台から動き出して、日付が変わっても作業してたみたい。……途中でちゃんと寝て、お仕事にも行ってから戻ってきたって聞いたけど、それでも詰め込みすぎだからね。無理はしないでほしいな。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">お姉ちゃんの第一声が心配なの、もう番組の名物だね！</div></div></div>
-<h2 id="sec-1"><span class="hl">1. 絵の土台をまるごと引っ越したら別次元だった🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_1.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1"><span class="hl">1. 絵の土台をまるごと引っ越したら別次元だった🎨</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_1.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>これまでの画像生成では、いわゆる定番のベースモデルを使っていました。今回はそれを新しいモデル（Anima）に乗り換え、どの設定で回すのがいちばん安定するかを実際に生成しながら決め直しています。</p>
 <p>乗り換えは絵柄が変わるだけの話ではありません。土台が変われば、その上に乗せる追加学習（LoRA）も作り直しが必要になります。実際、キャラ用のLoRAは新しい土台に合わせた第2版を作って移行しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい実況スタート。今、新しいモデルで1枚目が出てきました。……あ、これは、いい。</div></div></div>
@@ -27,7 +27,7 @@
 <li><strong>技術メモ</strong>：ベースモデルを移行したら、サンプラー・step・CFG・解像度などの生成設定は勘で流用せず実測で1本化する。旧モデル向けに学習したLoRAはそのままでは噛み合わないので、新モデル前提で再学習（v2）が必要</li>
 <li><strong>ひとことまとめ</strong>：土台を変えるときは、設定も覚えさせる材料も作り直す前提で予定を組む</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 小柄だけど子どもじゃない、の難しさ🌸</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_2.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 小柄だけど子どもじゃない、の難しさ🌸</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_2.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>新しい土台で人物を出してみたところ、キャラが小柄すぎて子どもに見えてしまうことが分かりました。狙っているのは「背は小さいけれど大人の女性」です。</p>
 <p>そこで、体型に関する指示の出し方を20通りほど並べて生成し、どれが意図どおりに見えるかを見比べました。結論は、体型を細かく言葉で指定するのをやめて、学習させたモデル側に任せるほうが安定する、というもの。あわせて、他のクリエイターさんが公開している瞳と品質まわりのタグの組み合わせも試し、こちらは採用となりました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_normal.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ふつう）</span></div><div class="bubble">えー、小柄にしたいんでしょ？だったら小柄って書けばよくない？書いたとおりになるのがAIじゃん。</div></div></div>
@@ -46,7 +46,7 @@
 <li><strong>技術メモ</strong>：体型系のプロンプトは削り、体型はLoRA側の学習内容に委ねる。一方で瞳や品質に関するタグは追加が有効だった。足す／削るはタグの種類ごとに比較して判断する</li>
 <li><strong>ひとことまとめ</strong>：指示は多いほど効くわけじゃない、効かせたい所だけ書く</li>
 </ul>
-</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：比較画像が全部そっくりで迷子</h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_3.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3" class="corner-h2">3. 👀 今日のやらかし：比較画像が全部そっくりで迷子</h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_3.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>20通りの比較を作ったのはいいのですが、出来上がった画像がどれも似ていて、どれがどの条件で作ったものか本人が分からなくなりました。せっかく比べても、選んだ絵の作り方を再現できなければ意味がありません。</p>
 <p>対処はシンプルで、比較用の置き場を作り、番号とテーマがひと目で分かる名前を付け直しました。採用したものには印を付けて、後から迷わないようにしています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">――というわけで小芝居。ここは選考会場です。アイリス、審査員どうぞ。</div></div></div>
@@ -67,7 +67,7 @@
 <li><strong>技術メモ</strong>：条件比較の出力は、条件ごとにフォルダを分け、番号＋検証テーマ＋条件名でファイル名を付ける。採用分にはファイル名側に採用マークを入れると、後工程での取り違えが起きにくい</li>
 <li><strong>ひとことまとめ</strong>：比べる前に、名前の付け方を決めておく</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 顎まるく大作戦、基準の絵を描き直しマラソン✨</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_4.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 顎まるく大作戦、基準の絵を描き直しマラソン✨</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_4.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>キャラを何枚描いても同じ人に見えるようにするには、基準になる1枚（アンカー画像）が要ります。今回は全身と顔アップの2枚を作り直しました。</p>
 <p>これが一発では決まりません。髪色が指定と違う、キャラの特徴であるリボンとブローチが付いていない、リボンが左右対称になっていない、顔が細長くて顎がとがっている……と、指摘のたびに作り直し。最終的には参考画像を見せながら、直したい部品ごとに説明を添える方式に落ち着き、髪型と髪色は固定しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">1枚目、できました。……髪色、違うね。</div></div></div>
@@ -89,7 +89,7 @@
 <li><strong>技術メモ</strong>：アンカー画像は文章指示だけで狙わず、参考画像を渡したうえで直したい部品（髪色・装飾・輪郭）ごとに個別の説明を添える。一度で決めきらず、直近の出力を新しいアンカーに置き換えて差分修正を重ねる。髪型・髪色は早めに固定するとブレが減る</li>
 <li><strong>ひとことまとめ</strong>：基準の1枚は、作り直しの回数をケチらない</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. タグの断捨離、言葉を減らすほど安定する🎀</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_5.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. タグの断捨離、言葉を減らすほど安定する🎀</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_5.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>学習用の素材に付ける説明文（キャプション）の見直しもしました。リボン関係の総称的なタグが複数入っていたのですが、実際の画像と突き合わせたところ、そのタグが付いている根拠が髪のリボンだけ、という画像が多数見つかりました。</p>
 <p>キャラの髪リボンは、呼び出し用の合言葉（トリガー）側に覚えさせる方針です。であれば総称タグは矛盾のもとなので、3語まとめて外すことにしました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_happy.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（笑顔）</span></div><div class="bubble">というわけで、今日はお片付けのお話です。似た意味の言葉が3つも重なっていたので、思いきって手放しました。</div></div></div>
@@ -109,7 +109,7 @@
 <li><strong>技術メモ</strong>：キャプションの総称タグは、実画像と根拠を照合してから残す／落とすを判断する。特徴をトリガーワード側に吸収させる方針なら、同じ特徴を指す一般タグは削除して競合を避ける</li>
 <li><strong>ひとことまとめ</strong>：タグは足し算より引き算のほうが効く場面がある</li>
 </ul>
-</details><h2 id="sec-6"><span class="hl">6. コマ割り練習と、全部1台でやる夢の現実☕</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_6.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6"><span class="hl">6. コマ割り練習と、全部1台でやる夢の現実☕</span></h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_6.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>この日は、漫画のコマ割り（縦・横・斜め）や吹き出し、擬音の配置を組む練習画像も作りました。各コマの絵さえ用意できれば、ページとして組み上げる仕組み自体はもうある、という段階です。</p>
 <p>あわせて、家のPC1台でどこまで同時にできるかの実感も投稿しています。ローカルで動く言語モデルと画像生成を同時に走らせるのは、今の構成だとかなり厳しい。それなりのPCがあれば費用をかけずに作れる一方、非力な環境なら時間貸しのGPUを借りたほうが安く済みそう、という所感でした。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">ここでクイズです。家のPC1台で、絵を描くAIと文章を書くAIを同時に動かしました。さて何が起きるでしょう。</div></div></div>
@@ -131,7 +131,7 @@
 <li><strong>技術メモ</strong>：ローカルLLMと画像生成の同時実行はVRAMの取り合いになり、13世代CPU＋RTX 4070Ti級の構成でも実用的とは言い難い。制作量が少ないうちは時間課金のクラウドGPUのほうが総額で安く収まる可能性がある</li>
 <li><strong>ひとことまとめ</strong>：全部ローカルは可能だけど、同時にやろうとすると詰まる</li>
 </ul>
-</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：AIあるある大喜利🎤</h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_7.png" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵7" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-7" class="corner-h2">7. 🎁 お楽しみコーナー：AIあるある大喜利🎤</h2><figure class="article-figure"><img src="../heroes/2026-08-05_絵の土台お引っ越しと顎まるく大作戦_7.webp" alt="絵の土台お引っ越しと顎まるく大作戦✨ の挿絵7" loading="lazy" width="1536" height="1024"></figure>
 <p>お題ひとつ、三姉妹がそれぞれ回答します。今日のお題はこちら。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">お題！「AIに絵を頼んだら、頼んでないのに毎回ついてくるもの」！はいアイリス。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">指！指が増える！一本おまけしてくれる優しさ！</div></div></div>

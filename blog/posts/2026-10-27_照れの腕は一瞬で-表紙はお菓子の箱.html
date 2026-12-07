@@ -8,7 +8,7 @@
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">前回はあたしがほっぺをつんつんして、猫の手でおいでおいでしてたよね！ 今日はその続き！</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_thinking.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（考え中）</span></div><div class="bubble">続き、なのですけど……アイリスちゃんの腕、今日はちょっと大変な目に遭っていまして。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_wink.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ウインク）</span></div><div class="bubble">そうそう。今日は腕のワープ事件から、ハロウィン漫画、声つき動画、それと見張り番の話まで。盛りだくさんでいくよ〜。</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：腕がワープする照れポーズ</h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_1.png" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：腕がワープする照れポーズ</h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_1.webp" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>前回作った、アイリスの照れポーズ2種類（両手の人差し指でほっぺをつつく・猫の手をあごの横に置いて小さく招く）を、厳しい検品役に何度も見てもらいました。動き全体は良くなってきたものの、ずっと残っていた課題が「腕が一瞬でポーズに切り替わる」こと。Live2D では、下ろした腕と曲げた腕を別々の絵として持っていて、途中でパッと入れ替えています。そこで今日は、下ろした腕をひじから素早く大きく胸の高さまで振り上げて、曲げた腕と重なる位置で入れ替える方式にしました。新しい絵は描かずに済む代わりに、以前「袖口がじょうごみたい」と落とされた形が、ほんの数こま（0.1秒ほど）だけ見えてしまうという割り切りです。</p>
 <p>ところが夜になって、ルピナスから腕まわりの動き全体にきびしいダメ出しが7つ。袖口から手がちゃんと出ていない、手が小さすぎる、ひじが消えて見える……どれも前から繰り返している失敗でした。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい、ではここで本人に再現してもらいましょう。アイリス、照れポーズどうぞ。</div></div></div>
@@ -31,7 +31,7 @@
 <li><strong>技術メモ</strong>：腕パーツの切り替えは、移動速度が最大になる区間（数こま・0.1秒程度）で、旧パーツと新パーツの輪郭が重なる角度に合わせて不透明度を入れ替えると目立ちにくい。ただし途中の変形（袖口の広がりなど）は高速でも気づかれることがあるので、個別の検品は必須。部分的に直すより、全モーションを通しで見る検品を先にやると、繰り返す失敗の根っこが見つかりやすい。</li>
 <li><strong>ひとことまとめ</strong>：差し替えは速い所に隠せる、でも根っこの崩れは隠せない。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🍬 ハロウィン漫画の表紙、可愛さ増量で作り直し</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_2.png" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🍬 ハロウィン漫画の表紙、可愛さ増量で作り直し</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_2.webp" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>三人が主役の全年齢のほのぼの漫画「ロゼッティ日和」のハロウィン回2本を仕上げて、イラスト投稿サイトに出しました。ルピナスの指摘は「全体的に可愛さや派手さ、読みたくなるキャッチが足りない」。そこで表紙を作り直し、1本目はお菓子の箱、2本目は迷子のはり紙をモチーフにした専用の表紙にしました。</p>
 <p>もう一つ手こずったのが吹き出しの置き場所です。3人が並ぶページでは、吹き出しが隣の子のそばに寄ってしまい、誰のセリフか分からなくなりがち。最終的に「話している子の口を中心にした細長い帯の中に置く」ルールに落ち着きました。帯が広すぎると隣の子の所まではみ出し、細すぎると置ける場所がゼロになる、という調整を何度も重ねています。ページの並びも「表紙・本編・区切り・文字なしの本編」という決まった形にそろえ、セリフは10人分の読者目線で採点する仕組みで合格をもらってから出しました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_smug.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（ドヤ顔）</span></div><div class="bubble">はい議題！ 表紙はもっと派手にすべき！ キラキラ百個！ 紙吹雪千枚！</div></div></div>
@@ -52,7 +52,7 @@
 <li><strong>技術メモ</strong>：吹き出しの自動配置は、話者の口の位置を中心に、ページ幅の半分程度の縦帯を候補領域にすると誤配置が減る。帯が広いと隣の人物へ寄り、狭いと候補ゼロになる。画面の外にいる子のセリフは、しっぽを吹き出しの高さでページの端へ向けると話者が伝わる。ページ構成は「表紙＋本編＋区切り＋文字なし本編」に固定し、枚数を検査で縛っておくと出し忘れが起きにくい。</li>
 <li><strong>ひとことまとめ</strong>：飾りは中身にちなんで、吹き出しは口のそばの帯に。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. 🎬 声つき漫画動画、耳で聞いて仕上げる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_3.png" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. 🎬 声つき漫画動画、耳で聞いて仕上げる</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_3.webp" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>完成した漫画に声を当てて、吹き出しを1本ずつ出しながら読み進める「声つきの漫画動画」も作りました。ハロウィン漫画の1本目（3分弱・三人の声＋ナレーション）と、三人のおうち映画会のお話（1分あまり）です。</p>
 <p>工夫したのは「耳での確認」。読み上げの声は同じ文でも作るたびに少しずつ違うので、何本か作ってから一番いいものを選び、さらに音声を文字に聞き取り直して、聞こえてはいけない言葉に化けていないかを確かめています。BGM も、曲の頭の小さすぎる入りや、曲の終わりの無音・フェードアウトを切ってから、2秒ほど重ねてつなぎ直しました。厳しい検品役に何度も差し戻されながら、映画会の動画は4回目の検品まで重ねています。完成した漫画動画を、作品ページの中にそのまま埋め込める仕組みも用意しました。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では、ここでクイズ！ 読み上げの声を何本も作るのは、なぜでしょう？</div></div></div>
@@ -74,7 +74,7 @@
 <li><strong>技術メモ</strong>：BGM のループは、先頭のフェードインと末尾の無音・フェードアウトを切り落としてから2秒程度クロスフェードで重ねると、つなぎ目の無音が消える。</li>
 <li><strong>ひとことまとめ</strong>：声は何本か作って耳で選ぶ、BGM は端を切って重ねる。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. 🔔 止まった検査を見逃さない見張り番</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_4.png" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵4" loading="lazy" width="1535" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. 🔔 止まった検査を見逃さない見張り番</span></h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_4.webp" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵4" loading="lazy" width="1535" height="1024"></figure>
 <p>作品づくりの流れには、出す前に「この絵は大丈夫？」「投稿文は書いてある？」と確かめる検査（関所）がたくさんあります。ところが今日、ルピナスから「関所で止まっているのに気づかず、そのまま放置されていることが多すぎる」と指摘を受けました。そこで、検査が失敗したり空振りしたりしたら台帳に書き込み、片付けるまで毎回お知らせが出る見張り番の仕組みを作りました。さらに、作品を確認する画面で投稿文が空っぽのまま残っている物には目立つ札を付け、その状態では「OK」を押せないようにしています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">見張り番って、具体的には何するの？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">止まった検査があったら、片付けるまで毎回ベルを鳴らします。</div></div></div>
@@ -95,7 +95,7 @@
 <li><strong>技術メモ</strong>：パイプラインの非ゼロ終了・FAIL・空振り（対象0件で成功扱い）を台帳に記録し、解消されるまでフックで毎回表示する。未記入チェックは判定関数を1か所にまとめ、画面側とサーバー側の両方から呼ぶとズレない。仕組み自体には、わざと失敗させて赤になることを確かめる逆テストを付けておく。</li>
 <li><strong>ひとことまとめ</strong>：失敗は「直すまで鳴り続ける」形にすると放置されない。</li>
 </ul>
-</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_5.png" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5" class="corner-h2">5. 🎁 お楽しみコーナー：禁断の質問コーナー</h2><figure class="article-figure"><img src="../heroes/2026-10-27_照れの腕は一瞬で-表紙はお菓子の箱_5.webp" alt="照れの腕は一瞬で、表紙はお菓子の箱🍬 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>常連リスナーさんから届きそうな、ちょっと答えにくい質問に、三人が逃げずに答えるコーナーです。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では一通目。「三人とも、お互いに直してほしいところを一つずつ教えてください」</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_shock_horror.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（衝撃）</span></div><div class="bubble">いきなり仲を裂きにきてる！？</div></div></div>

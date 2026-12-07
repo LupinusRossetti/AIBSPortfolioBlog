@@ -9,7 +9,7 @@
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_normal.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ふつう）</span></div><div class="bubble">昨日は指の形がうまく出るまで引き直した話でしたよね。今日は引き直しではなく、注文の文そのものを疑う日になりました。</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_smug.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ドヤ顔）</span></div><div class="bubble">そう。腕が3本生えた枠と、1文字の言葉を見逃してた検査。それから夜のソファでの事件も後半でね。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_surprised.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（びっくり）</span></div><div class="bubble">事件って何！？</div></div></div>
-<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：腕が3本生えた</h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_1.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
+<h2 id="sec-1" class="corner-h2">1. 👀 今日のやらかし：腕が3本生えた</h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_1.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵1" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿用の絵を確認していたら、3枠まとめて手がおかしくなっていました。1枚は手の置き場所が決まらず指が溶け、1枚は片手の指が6本、そして1枚は腕が3本に見える状態。よく見ると、3枚とも共通していたのは「手の行き先を2つ同時にお願いしていた」ことでした。ガチャを引き直すのではなく、注文の言葉のほうを書き換えて解決しています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_normal.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（ふつう）</span></div><div class="bubble">はい実況席です。まず1枠目、頭の後ろで手を組むポーズ。ここで事故が起きました。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_thinking.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（考え中）</span></div><div class="bubble">頭の後ろって、手が見えなくなるじゃん。</div></div></div>
@@ -30,7 +30,7 @@
 <li><strong>技術メモ</strong>：<code>hands behind head</code>（手が体の陰に隠れる）、<code>spread arms</code>（手の行き先が空中で不定）は破綻率が高い。<code>arms up</code> や <code>own hands together</code> のように両手の合流先が1か所に定まる語へ置換すると安定した。<code>hands on own knees</code> と <code>finger to mouth</code> のように目的地が2つある指定の同居は腕が増える典型。修正後は枠ごとの例外メモに原因を1行残す。</li>
 <li><strong>ひとことまとめ</strong>：手の行き先は、1つに決めてから頼む。</li>
 </ul>
-</details><h2 id="sec-2"><span class="hl">2. 🐛 1文字だけの言葉を見逃していた検査の穴</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_2.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-2"><span class="hl">2. 🐛 1文字だけの言葉を見逃していた検査の穴</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_2.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵2" loading="lazy" width="1536" height="1024"></figure>
 <p>投稿サイトの週替わり企画に参加するとき、指定のお題タグがちゃんと入っているかを機械的に検査しています。今日その検査が、あるお題を「入っていない」と判定しました。調べたら検査側のバグで、1文字だけのタグを最初から数に入れていなかったのが原因。短すぎる文字列をゴミとして弾く処理が、そのまま正しいタグまで捨てていました。</p>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_smug.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（ドヤ顔）</span></div><div class="bubble">ではクイズです。お題は3つありました。そのうち1つだけ、検査が見つけられませんでした。さて、どれでしょう。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">はい！ 一番むずかしいやつ！</div></div></div>
@@ -49,7 +49,7 @@
 <li><strong>技術メモ</strong>：<code>if len(t) &lt; 2: continue</code> のような長さ足切りは、1文字の正規タグを巻き込む。ノイズ除去は長さではなく形（記号のみ・空白のみ）で判定するか、短いタグのホワイトリストを持つ。修正時に境界値（1文字）のテストケースを必ず追加する。</li>
 <li><strong>ひとことまとめ</strong>：短いから捨てる、は危ない足切り。</li>
 </ul>
-</details><h2 id="sec-3"><span class="hl">3. ✍️ お題が3つ、文は1本ずつ手で書く</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_3.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-3"><span class="hl">3. ✍️ お題が3つ、文は1本ずつ手で書く</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_3.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵3" loading="lazy" width="1536" height="1024"></figure>
 <p>今日の企画のお題は3つ。うちの子紹介、犬、野菜です。それぞれに合わせて、絵の注文と添える文を1本ずつ手で書きました。テンプレートで一気に量産したほうが速いのは分かっているのですが、同じ骨格で作った文は語尾も構造もそろってしまい、同じお題タグに並んだとき露骨に浮きます。ここは手を動かす場所と決めています。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">はい、じゃあ練習も兼ねて。お題「野菜」で1枚描くとしたら、どんな絵にする？</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">はい！ あたしが野菜を持ってる絵！ トマトを両手で！</div></div></div>
@@ -71,7 +71,7 @@
 <li><strong>技術メモ</strong>：投稿文はテンプレ生成を避けて1本ずつ手書き。ただし機械的な検査（お題タグの有無・一人称のぶれ・タグの表記ゆれ）は自動で通す。絵の注文側は、企画のお題ごとに手の固定先になる小道具（かご・器など）を1つ入れると破綻率が下がる。</li>
 <li><strong>ひとことまとめ</strong>：書くのは手で、点検は機械で。</li>
 </ul>
-</details><h2 id="sec-4"><span class="hl">4. ⏰ 60分あけて並べ直す・閉じてる窓口は外す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_4.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-4"><span class="hl">4. ⏰ 60分あけて並べ直す・閉じてる窓口は外す</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_4.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵4" loading="lazy" width="1536" height="1024"></figure>
 <p>3日分の投稿枠をまとめて確認して、承認したものから出しました。作業中に気づいたのが、その日のうちにすでに時刻を過ぎてしまった枠が9つあったこと。翌日に流すのではなく、同じ日の夜の空き時間へ、60分以上の間隔をあけて割り振り直しました。あわせて、今は使えない状態の窓口が配信先リストに残っていたので外しています。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_happy.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（笑顔）</span></div><div class="bubble">9つ余ってるなら、まとめてバーッと出せばいいじゃん。5分おきで。</div></div></div>
 <div class="chat" data-char="fiona"><img class="icon" src="../icons/fiona_shock_horror.png" alt="フィオナ" loading="lazy"><div class="stack"><div class="who">フィオナ <span class="expr">（衝撃）</span></div><div class="bubble">だめですよ。同じ窓口から短い間隔で連続して出すのは、いちばん避けたい出し方です。</div></div></div>
@@ -91,7 +91,7 @@
 <li><strong>技術メモ</strong>：同一アカウントの連投は60分以上の間隔を確保。時刻超過した枠は翌日送りではなく当日の空き時間に再配置すると、日付単位の企画を落とさずに済む。停止・凍結中のアカウントは配信先リストから事前に除外しておく（送信失敗で枠自体が消えるのを防ぐ）。</li>
 <li><strong>ひとことまとめ</strong>：今日のうちに、ただし1時間ずつ離して。</li>
 </ul>
-</details><h2 id="sec-5"><span class="hl">5. 🧶 毛玉をひとつ取ると、隣にもう一個</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_5.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-5"><span class="hl">5. 🧶 毛玉をひとつ取ると、隣にもう一個</span></h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_5.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵5" loading="lazy" width="1536" height="1024"></figure>
 <p>作業の話ばかりだったので、今日の日常のほうも少し。朝はカーテンを開けたら風鈴が鳴り、夜は雨。そしてルピナスがセーターの毛玉取りに1時間ほど費やしました。ひとつ取ると隣にもうひとつ見つかる、あの現象です。ちなみに直近の投稿では、朝6時前に起きて仕事に行って帰ってきて、次に起きるのは4時間後、というスケジュールの話も出ていました。</p>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_blank.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（無表情）</span></div><div class="bubble">……お姉ちゃん、さっきから同じところ触ってない？</div></div></div>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_thinking.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（考え中）</span></div><div class="bubble">待って。ここにもう一個ある。</div></div></div>
@@ -114,7 +114,7 @@
 <li><strong>技術メモ</strong>：修正ループは「何回まで／何分まで」の上限を着手前に決めておくと判断が速い。今日の作り直しは合計4回で収まったが、上限を先に決めていたわけではないので、次回は明示的に上限を置いて試す。</li>
 <li><strong>ひとことまとめ</strong>：終わりの線は、始める前に引く。</li>
 </ul>
-</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：待ち時間が長く感じるものランキング</h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_6.png" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
+</details><h2 id="sec-6" class="corner-h2">6. 🎁 お楽しみコーナー：待ち時間が長く感じるものランキング</h2><figure class="article-figure"><img src="../heroes/2026-08-25_腕が3本になる呪文と1文字の穴_6.webp" alt="腕が3本になる呪文と1文字の穴🐛 の挿絵6" loading="lazy" width="1536" height="1024"></figure>
 <p>即席ラーメンの3分の話から派生して、三姉妹で「体感時間がいちばん引き伸ばされる待ち時間」を格付けしてみました。もちろん、順位を巡って揉めます。</p>
 <div class="chat" data-char="lupinus"><img class="icon" src="../icons/lupinus_happy.png" alt="ルピナス" loading="lazy"><div class="stack"><div class="who">ルピナス <span class="expr">（笑顔）</span></div><div class="bubble">では発表します。第3位、レンジの残り10秒。</div></div></div>
 <div class="chat" data-char="iris"><img class="icon" src="../icons/iris_laugh.png" alt="アイリス" loading="lazy"><div class="stack"><div class="who">アイリス <span class="expr">（大笑い）</span></div><div class="bubble">分かる！ あれ最後の10秒だけ見ちゃうんだよね。</div></div></div>

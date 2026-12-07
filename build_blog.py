@@ -70,6 +70,22 @@ DIARY_THUMBS = DIARY_DIR / "thumbs"        # Gemini イラスト置き場（Lupi
 CLAUDECODE_DIARY = Path(r"C:\ClaudeCode\note-diary")
 CLAUDECODE_DIARY_THUMBS = CLAUDECODE_DIARY / "thumbs"  # gen_blog_thumb.py の出力先（実態）
 
+
+def _import_check_file():
+    """🔧2026-12-07 親A 840d3745＝禁止語の検査は正本 C:\ClaudeCode
+ote-diary から読む。
+    12/02 に LupinusPrivate 側の古い写しを退避したら check_forbidden_topics.py も消え、
+    それ以来「見つからない→検査なし」で黙って同期・公開していた（blogreply-1206 の報告）。見つからなければ止める。門＝test_blog_forbidden_import.py"""
+    import sys as _sys
+    for base in (CLAUDECODE_DIARY, DIARY_DIR):
+        if (base / "check_forbidden_topics.py").exists():
+            if str(base) not in _sys.path:
+                _sys.path.insert(0, str(base))
+            from check_forbidden_topics import check_file
+            return check_file
+    print("🛑 check_forbidden_topics.py が見つからない＝禁止語の検査ができないので止める", flush=True)
+    raise SystemExit(2)
+
 NAME_TO_CHAR = {"ルピナス": "lupinus", "アイリス": "iris", "フィオナ": "fiona"}
 CHAR_TO_NAME = {v: k for k, v in NAME_TO_CHAR.items()}
 EXPR_JP = {
@@ -1839,13 +1855,7 @@ def sync_articles_from_claudecode():
     """
     if not CLAUDECODE_DIARY.exists():
         return
-    import sys as _sys
-    _sys.path.insert(0, str(DIARY_DIR))
-    try:
-        from check_forbidden_topics import check_file
-    except ImportError:
-        check_file = None
-        print("[sync] check_forbidden_topics.py が見つからない → 禁止語チェックなしで同期します", flush=True)
+    check_file = _import_check_file()
     DIARY_DIR.mkdir(parents=True, exist_ok=True)
     synced = []
     rejected = []
@@ -1926,12 +1936,7 @@ def _check_forbidden_before_build():
     note-diary 配下の全mdをスキャンし、ヒットがあれば exit して build中断。
     """
     import sys
-    sys.path.insert(0, str(DIARY_DIR))
-    try:
-        from check_forbidden_topics import check_file
-    except ImportError:
-        print("[warn] check_forbidden_topics.py が見つからない → 検査スキップ", flush=True)
-        return
+    check_file = _import_check_file()
     ng = []
     for p in sorted(DIARY_DIR.glob("*.md")):
         ok, hits = check_file(p)

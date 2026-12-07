@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,92 @@
   }
  },
  "counts": {
-  "sfw:fiona": 492,
-  "sfw:lupinus": 621,
-  "sfw:iris": 549,
+  "sfw:lupinus": 623,
+  "sfw:iris": 551,
+  "sfw:fiona": 494,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "f7f06530777c",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の体育館のチアの練習。アイリスが両手のポンポンを突き上げて空中で両足を大きく開くジャンプを決め、フィオナはとなりで",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/lupinus/f7f06530777c.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/f7f06530777c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "ebf84dc7966b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 夕焼けの手すりの前で指のフレームを作って",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/iris/ebf84dc7966b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ebf84dc7966b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b1ce056a8345",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の市場の果物屋。ルピナスが紙袋に山もりの林檎がこぼれそうになって、両手を前に出して受け止めようと身をのりだし、目を",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/lupinus/b1ce056a8345.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/b1ce056a8345_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "67af4c4f929c",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のリビング。クリスマスツリーの日、フィオナが金と赤と銀の玉でかざったもみの木の前で、右手で赤い玉のかざりを高い枝へ",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/fiona/67af4c4f929c.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/67af4c4f929c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "33813b7f16e7",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子柄の風呂敷で、年末の贈り物を包む",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/fiona/33813b7f16e7.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/33813b7f16e7_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "10ceb0e0f73b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の高原。アイリスがくちびるで大きなしゃぼん玉をふくらませながら、白いミトンの手で氷のかけらを大事そうに持ち、ま",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/iris/10ceb0e0f73b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/10ceb0e0f73b_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "f63ac5cae3e5",
    "char": "fiona",

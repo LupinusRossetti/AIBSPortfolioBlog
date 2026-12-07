@@ -23,14 +23,40 @@
   }
  },
  "counts": {
+  "sfw:lupinus": 616,
+  "sfw:iris": 544,
   "sfw:fiona": 487,
-  "sfw:lupinus": 615,
-  "sfw:iris": 543,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "e27658a86e50",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の朝の軒下でつららを見上げて人さし指を",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/e27658a86e50.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/e27658a86e50_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9e4ba851f15c",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が美術館の名画になるプロンプト（",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/9e4ba851f15c.webp",
+   "thumb": "images/gallery-sns/sfw/iris/9e4ba851f15c_t.webp",
+   "w": 853,
+   "h": 1280
+  },
   {
    "id": "9bc26e5e352f",
    "char": "fiona",

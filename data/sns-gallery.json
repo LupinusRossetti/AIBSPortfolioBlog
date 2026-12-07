@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 616,
-  "sfw:iris": 544,
-  "sfw:fiona": 487,
+  "sfw:fiona": 492,
+  "sfw:lupinus": 621,
+  "sfw:iris": 549,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "f63ac5cae3e5",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#こたつコンテスト 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/f63ac5cae3e5.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/f63ac5cae3e5_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "e27658a86e50",
    "char": "lupinus",
@@ -41,6 +54,32 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/lupinus/e27658a86e50.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/e27658a86e50_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "bb2bccf388fb",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ぴっスー 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/bb2bccf388fb.webp",
+   "thumb": "images/gallery-sns/sfw/iris/bb2bccf388fb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "af2dc5154749",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#こたつコンテスト 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/af2dc5154749.webp",
+   "thumb": "images/gallery-sns/sfw/iris/af2dc5154749_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -58,6 +97,19 @@
    "h": 1280
   },
   {
+   "id": "9d640b4bd34b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#世界滅亡後も勤務中 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/9d640b4bd34b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/9d640b4bd34b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "9bc26e5e352f",
    "char": "fiona",
    "nsfw": false,
@@ -67,6 +119,71 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/fiona/9bc26e5e352f.webp",
    "thumb": "images/gallery-sns/sfw/fiona/9bc26e5e352f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "97f3e0de4e73",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#世界滅亡後も勤務中",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/97f3e0de4e73.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/97f3e0de4e73_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "94cd46a73b33",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#もっちゃもっちゃ 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/94cd46a73b33.webp",
+   "thumb": "images/gallery-sns/sfw/iris/94cd46a73b33_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "903cf90e04f1",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#こたつコンテスト",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/903cf90e04f1.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/903cf90e04f1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "828a8f7d5a22",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#もっちゃもっちゃ 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/828a8f7d5a22.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/828a8f7d5a22_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "81a383c22942",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ぴっスー 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/81a383c22942.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/81a383c22942_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -84,6 +201,32 @@
    "h": 1280
   },
   {
+   "id": "79d54054e005",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#世界滅亡後も勤務中 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/79d54054e005.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/79d54054e005_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5d48dfd683e6",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#幻",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/5d48dfd683e6.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/5d48dfd683e6_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "48107722ef4b",
    "char": "iris",
    "nsfw": false,
@@ -93,6 +236,32 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/iris/48107722ef4b.webp",
    "thumb": "images/gallery-sns/sfw/iris/48107722ef4b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4599ca09428e",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#もっちゃもっちゃ",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/4599ca09428e.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/4599ca09428e_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "40074aa909c4",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#幻 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/40074aa909c4.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/40074aa909c4_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -136,6 +305,19 @@
    "h": 1280
   },
   {
+   "id": "11d2f26763e4",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ぴっスー",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/11d2f26763e4.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/11d2f26763e4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "0efd3b820ba8",
    "char": "fiona",
    "nsfw": false,
@@ -145,6 +327,19 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/fiona/0efd3b820ba8.webp",
    "thumb": "images/gallery-sns/sfw/fiona/0efd3b820ba8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "09003238cd96",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#幻 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/09003238cd96.webp",
+   "thumb": "images/gallery-sns/sfw/iris/09003238cd96_t.webp",
    "w": 720,
    "h": 1280
   },

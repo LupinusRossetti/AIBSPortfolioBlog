@@ -23,14 +23,40 @@
   }
  },
  "counts": {
-  "sfw:iris": 541,
-  "sfw:fiona": 486,
-  "sfw:lupinus": 614,
+  "sfw:fiona": 487,
+  "sfw:lupinus": 615,
+  "sfw:iris": 543,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "9bc26e5e352f",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "夜明けの熱気球の大会の草原。浮かびかけた熱気球のかごの縁につかまったフィオナが、頭上で燃えあがるバーナーの炎に照らされて",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/9bc26e5e352f.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/9bc26e5e352f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7addadb5426a",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼、音の日。ルピナスが古いレコードプレーヤーの前で大きなヘッドホンを両手でそっと耳にあてて目を閉じ、針を落としたばか",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/7addadb5426a.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/7addadb5426a_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "48107722ef4b",
    "char": "iris",
@@ -45,6 +71,19 @@
    "h": 1280
   },
   {
+   "id": "3ad30d46dd3f",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の屋外のスケートリンク。まん中でアイリスが両腕を大きく広げてくるくるスピンしながら大笑いし、手前でフィオナがへりの",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/3ad30d46dd3f.webp",
+   "thumb": "images/gallery-sns/sfw/iris/3ad30d46dd3f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "3ab4aaf6319d",
    "char": "iris",
    "nsfw": false,
@@ -55,6 +94,19 @@
    "src": "images/gallery-sns/sfw/iris/3ab4aaf6319d.webp",
    "thumb": "images/gallery-sns/sfw/iris/3ab4aaf6319d_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2b1a2e20fdb3",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の爬虫類カフェ。アイリスの頭の上に、店のおとなしいトカゲがのしっとのぼってきて、アイリスは頭を動かせないまま、こち",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/2b1a2e20fdb3.webp",
+   "thumb": "images/gallery-sns/sfw/iris/2b1a2e20fdb3_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {

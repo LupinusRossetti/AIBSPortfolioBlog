@@ -18,7 +18,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false   # 🔧2026-12-07 子の push のたびに公開が取り消し合い6回続けて終わらなかった＝走っている公開は最後まで（待ちは最新の1本だけ残る）
 
 jobs:
   deploy:

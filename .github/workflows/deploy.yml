@@ -49,3 +49,5 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000   # 🔧2026-12-07 るぴちゃん「上限を伸ばす」＝既定10分で 12/04・12/06 に4回落ちた（束 7GB）→30分

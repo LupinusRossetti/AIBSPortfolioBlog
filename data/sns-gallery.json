@@ -23,14 +23,53 @@
   }
  },
  "counts": {
-  "sfw:iris": 552,
-  "sfw:lupinus": 624,
-  "sfw:fiona": 497,
+  "sfw:lupinus": 630,
+  "sfw:fiona": 504,
+  "sfw:iris": 559,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "e7c8ca3cb2c2",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷい謎バトル11",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/lupinus/e7c8ca3cb2c2.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/e7c8ca3cb2c2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d633ca092188",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#付き合ってください! 3",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/fiona/d633ca092188.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/d633ca092188_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "cf5c52939b03",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷい謎バトル11 2",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/iris/cf5c52939b03.webp",
+   "thumb": "images/gallery-sns/sfw/iris/cf5c52939b03_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "c9ad2835dfbe",
    "char": "iris",
@@ -41,6 +80,45 @@
    "date": "2026-12-08",
    "src": "images/gallery-sns/sfw/iris/c9ad2835dfbe.webp",
    "thumb": "images/gallery-sns/sfw/iris/c9ad2835dfbe_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b9920101baa4",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#新聞 2",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/iris/b9920101baa4.webp",
+   "thumb": "images/gallery-sns/sfw/iris/b9920101baa4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "af9cc6c83162",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ちちぷい謎バトル11 3",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/fiona/af9cc6c83162.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/af9cc6c83162_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a942c940d721",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#付き合ってください! 2",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/iris/a942c940d721.webp",
+   "thumb": "images/gallery-sns/sfw/iris/a942c940d721_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -84,6 +162,19 @@
    "h": 720
   },
   {
+   "id": "2be8c644b621",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#付き合ってください!",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/lupinus/2be8c644b621.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/2be8c644b621_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "21a8712ea868",
    "char": "fiona",
    "nsfw": false,
@@ -93,6 +184,19 @@
    "date": "2026-12-08",
    "src": "images/gallery-sns/sfw/fiona/21a8712ea868.webp",
    "thumb": "images/gallery-sns/sfw/fiona/21a8712ea868_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "013283f37c4d",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#新聞 3",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/fiona/013283f37c4d.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/013283f37c4d_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -110,6 +214,19 @@
    "h": 1280
   },
   {
+   "id": "eceaad9d552c",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#理想の冬コーデ 3",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/fiona/eceaad9d552c.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/eceaad9d552c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "ebf84dc7966b",
    "char": "iris",
    "nsfw": false,
@@ -119,6 +236,19 @@
    "date": "2026-12-07",
    "src": "images/gallery-sns/sfw/iris/ebf84dc7966b.webp",
    "thumb": "images/gallery-sns/sfw/iris/ebf84dc7966b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "bec9236c2113",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#理想の冬コーデ 2",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/iris/bec9236c2113.webp",
+   "thumb": "images/gallery-sns/sfw/iris/bec9236c2113_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -159,6 +289,19 @@
    "src": "images/gallery-sns/sfw/fiona/33813b7f16e7.webp",
    "thumb": "images/gallery-sns/sfw/fiona/33813b7f16e7_t.webp",
    "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "11eca306c60d",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#理想の冬コーデ",
+   "date": "2026-12-07",
+   "src": "images/gallery-sns/sfw/lupinus/11eca306c60d.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/11eca306c60d_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -210,6 +353,19 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/iris/bb2bccf388fb.webp",
    "thumb": "images/gallery-sns/sfw/iris/bb2bccf388fb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b1e84674386d",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#例のアレ 2",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/iris/b1e84674386d.webp",
+   "thumb": "images/gallery-sns/sfw/iris/b1e84674386d_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -396,6 +552,19 @@
    "h": 1280
   },
   {
+   "id": "433a38c8b29b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#例のアレ 3",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/fiona/433a38c8b29b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/433a38c8b29b_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "40074aa909c4",
    "char": "fiona",
    "nsfw": false,
@@ -483,6 +652,19 @@
    "date": "2026-12-06",
    "src": "images/gallery-sns/sfw/iris/09003238cd96.webp",
    "thumb": "images/gallery-sns/sfw/iris/09003238cd96_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0141ad2a4542",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#例のアレ",
+   "date": "2026-12-06",
+   "src": "images/gallery-sns/sfw/lupinus/0141ad2a4542.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/0141ad2a4542_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -4348,6 +4530,32 @@
    "h": 1280
   },
   {
+   "id": "585cb96755e3",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ",
+   "date": "2026-11-15",
+   "src": "images/gallery-sns/sfw/fiona/585cb96755e3.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/585cb96755e3_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "329dab7a1ef1",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#アイリス",
+   "date": "2026-11-15",
+   "src": "images/gallery-sns/sfw/iris/329dab7a1ef1.webp",
+   "thumb": "images/gallery-sns/sfw/iris/329dab7a1ef1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "2ce2a5ea0937",
    "char": "iris",
    "nsfw": false,
@@ -4504,6 +4712,19 @@
    "h": 1280
   },
   {
+   "id": "b7412a6a1540",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ",
+   "date": "2026-11-14",
+   "src": "images/gallery-sns/sfw/fiona/b7412a6a1540.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/b7412a6a1540_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "b594feafb71d",
    "char": "lupinus",
    "nsfw": false,
@@ -4552,6 +4773,19 @@
    "date": "2026-11-14",
    "src": "images/gallery-sns/sfw/fiona/93fe8b027ff9.webp",
    "thumb": "images/gallery-sns/sfw/fiona/93fe8b027ff9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8c36fee337ad",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#アイリス",
+   "date": "2026-11-14",
+   "src": "images/gallery-sns/sfw/iris/8c36fee337ad.webp",
+   "thumb": "images/gallery-sns/sfw/iris/8c36fee337ad_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -4617,6 +4851,19 @@
    "date": "2026-11-14",
    "src": "images/gallery-sns/sfw/iris/5db1560416ca.webp",
    "thumb": "images/gallery-sns/sfw/iris/5db1560416ca_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "54ced4b54bbb",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス",
+   "date": "2026-11-14",
+   "src": "images/gallery-sns/sfw/lupinus/54ced4b54bbb.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/54ced4b54bbb_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -5007,6 +5254,19 @@
    "date": "2026-11-12",
    "src": "images/gallery-sns/sfw/fiona/d452ebc34e10.webp",
    "thumb": "images/gallery-sns/sfw/fiona/d452ebc34e10_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c361fa1ff069",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス",
+   "date": "2026-11-12",
+   "src": "images/gallery-sns/sfw/lupinus/c361fa1ff069.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c361fa1ff069_t.webp",
    "w": 720,
    "h": 1280
   },

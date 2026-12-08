@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "items": [
   {
    "id": "ep199_20261201_1803",
@@ -119,6 +119,22 @@
    "kind": "long"
   },
   {
+   "id": "20261124_panki",
+   "video_id": "gjBNRMITQew",
+   "url": "https://youtube.com/shorts/gjBNRMITQew",
+   "title": "台所のボウル ひと晩でなにかが育ってる",
+   "date": "2026-11-24",
+   "thumb": "images/gallery-videos/20261124_panki.jpg"
+  },
+  {
+   "id": "20261123_kashitsuki",
+   "video_id": "1GjvlAdx7jY",
+   "url": "https://youtube.com/shorts/1GjvlAdx7jY",
+   "title": "加湿器のつまみ いちばん強くしたら",
+   "date": "2026-11-23",
+   "thumb": "images/gallery-videos/20261123_kashitsuki.jpg"
+  },
+  {
    "id": "ep173_20261116_0904",
    "video_id": "s8HN8x594fs",
    "url": "https://youtu.be/s8HN8x594fs",
@@ -135,6 +151,14 @@
    "date": "2026-11-19",
    "thumb": "images/gallery-videos/ep175_20261117_0456.jpg",
    "kind": "long"
+  },
+  {
+   "id": "20261118_yutanpo",
+   "video_id": "z7gGsfwAA4M",
+   "url": "https://youtube.com/shorts/z7gGsfwAA4M",
+   "title": "湯たんぽ ひとつしかないのに",
+   "date": "2026-11-18",
+   "thumb": "images/gallery-videos/20261118_yutanpo.jpg"
   },
   {
    "id": "ep172_20261116_0034",
@@ -161,6 +185,14 @@
    "title": "初雪 いちばんに見つけるだけなのに",
    "date": "2026-11-17",
    "thumb": "images/gallery-videos/20261117_hatsuyuki.jpg"
+  },
+  {
+   "id": "20261116_dragon",
+   "video_id": "CODoxIc6-Js",
+   "url": "https://youtube.com/shorts/CODoxIc6-Js",
+   "title": "ドラゴンの卵 あたためるだけなのに",
+   "date": "2026-11-16",
+   "thumb": "images/gallery-videos/20261116_dragon.jpg"
   },
   {
    "id": "ep171_20261113_1546",

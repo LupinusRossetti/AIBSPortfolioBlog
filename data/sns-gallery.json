@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 623,
-  "sfw:iris": 551,
-  "sfw:fiona": 494,
+  "sfw:iris": 552,
+  "sfw:lupinus": 624,
+  "sfw:fiona": 496,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "c9ad2835dfbe",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の公園。朝のランニングの途中のアイリスが白い息をはきながら、うっすら雪と霜の積もった芝の上を片足でけりあげて、足も",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/iris/c9ad2835dfbe.webp",
+   "thumb": "images/gallery-sns/sfw/iris/c9ad2835dfbe_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9579c953e7e2",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの畑。冬野菜収穫の頃、ルピナスが白い息をはきながら、とれたての大根とキャベツを入れたかごを両腕でかかえて、こちらに",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/lupinus/9579c953e7e2.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/9579c953e7e2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7a54daed31a8",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の寝室。並べたふとんで先に眠ったフィオナが「……はい、いま行きます……」と寝言を言い、となりのルピナスが思わず小声",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/fiona/7a54daed31a8.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/7a54daed31a8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2e1df0811473",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜、開演前のプラネタリウム。紺の案内係の制服のフィオナが、だれもいない客席のリクライニングシートにあおむけにもたれ、",
+   "date": "2026-12-08",
+   "src": "images/gallery-sns/sfw/fiona/2e1df0811473.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/2e1df0811473_t.webp",
+   "w": 1280,
+   "h": 720
+  },
   {
    "id": "f7f06530777c",
    "char": "lupinus",

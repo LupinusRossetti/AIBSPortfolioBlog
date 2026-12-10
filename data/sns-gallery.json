@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,79 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 630,
-  "sfw:fiona": 504,
-  "sfw:iris": 559,
+  "sfw:lupinus": 632,
+  "sfw:iris": 561,
+  "sfw:fiona": 505,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "de226bcb5241",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の公園のクレープの屋台の前。アイリスが自分の顔より大きなクレープに大口でかぶりついて、ほっぺと鼻の頭まで生クリ",
+   "date": "2026-12-09",
+   "src": "images/gallery-sns/sfw/lupinus/de226bcb5241.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/de226bcb5241_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6f1868524cb9",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のおみやげ銘菓を作るプロンプト（",
+   "date": "2026-12-09",
+   "src": "images/gallery-sns/sfw/iris/6f1868524cb9.webp",
+   "thumb": "images/gallery-sns/sfw/iris/6f1868524cb9_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "423eec81bc3c",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の窓辺。白いダウンジャケットのアイリスが、新しいピンクの毛糸の手袋をはめた片手をあごに当てて、ふわふわの手ざわりに",
+   "date": "2026-12-09",
+   "src": "images/gallery-sns/sfw/iris/423eec81bc3c.webp",
+   "thumb": "images/gallery-sns/sfw/iris/423eec81bc3c_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "3a1354476ab8",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼。ピンクのフードつきジャケットのフィオナが前かがみになって、すっくと背をのばしたレッサーパンダと鼻先で見つめ合い、",
+   "date": "2026-12-09",
+   "src": "images/gallery-sns/sfw/fiona/3a1354476ab8.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/3a1354476ab8_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "2e8e89f2dd04",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "白い息の朝にちなんで、白い息とニット帽と",
+   "date": "2026-12-09",
+   "src": "images/gallery-sns/sfw/lupinus/2e8e89f2dd04.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/2e8e89f2dd04_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "e7c8ca3cb2c2",
    "char": "lupinus",

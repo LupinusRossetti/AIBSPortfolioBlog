@@ -60,7 +60,7 @@ jobs:
         run: |
           pip install --quiet "pillow==12.*"
           git ls-files -s > /tmp/blobs.txt
-          python shrink_site_images.py _site --map /tmp/blobs.txt --cache .shrink_cache --limit-mb 1000
+          python shrink_site_images.py _site --map /tmp/blobs.txt --cache .shrink_cache --limit-mb 1000 --sns-mp4-keep-days 2
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

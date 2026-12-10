@@ -63,6 +63,19 @@ def main():
         check("'cache'" in out2, "⑦ 2回目はキャッシュを使う")
         rc3, _ = run([str(site), "--limit-mb", "0", "--jobs", "1"])
         check(rc3 == 1, "⑧ 上限を超えたら rc=1（Pages に投げない）")
+        # 🎬 出し終えた sns の mp4（12/10 るぴちゃん「出し終えた動画を外す」）
+        sn = site / "images/sns/lilia"
+        sn.mkdir(parents=True)
+        for n in ("2026-12-01_mv_old.mp4", "2026-12-09_mv_yday.mp4", "2026-12-10_mv_today.mp4", "2026-12-02_mv_paged.mp4"):
+            (sn / n).write_bytes(b"\0" * 100)
+        (site / "p.html").write_text('<video src="images/sns/lilia/2026-12-02_mv_paged.mp4">', encoding="utf-8")
+        rc4, out4 = run([str(site), "--jobs", "1", "--sns-mp4-keep-days", "2", "--today", "2026-12-10"])
+        check(not (sn / "2026-12-01_mv_old.mp4").exists(), "⑨ 一昨日より前の sns の mp4 は束から外す")
+        check((sn / "2026-12-09_mv_yday.mp4").exists() and (sn / "2026-12-10_mv_today.mp4").exists(), "⑩ 今日と昨日の mp4 は残す（まだ投稿前かもしれない）")
+        check((sn / "2026-12-02_mv_paged.mp4").exists(), "⑪ ページが貼っている mp4 は古くても残す")
+        (sn / "2026-12-01_mv_old.mp4").write_bytes(b"\0" * 100)
+        run([str(site), "--jobs", "1"])
+        check((sn / "2026-12-01_mv_old.mp4").exists(), "⑫ 引数なしなら何も外さない")
     print("ALL OK" if not bad else "🚨 NG あり")
     return 1 if bad else 0
 

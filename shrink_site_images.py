@@ -10,7 +10,9 @@
 　→ 置き場ごとの長辺＋q75 にした（下の PROFILE）。最後に _site 全体を測り、--limit-mb を超えたら rc=1（Pages に投げて落ちる前に止める）。
 """
 import argparse
+import datetime as dt
 import os
+import re
 import shutil
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -120,8 +122,42 @@ def load_map(path):
     return m
 
 
+SNS_MP4_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_.*\.mp4$", re.I)
+
+
+def drop_posted_sns_mp4(root: Path, keep_days: int, today: dt.date) -> list:
+    """🎬 images/sns の漫画動画（mp4）は Threads に渡すためだけの置き場（publish_sns_image.py）。
+    Threads は投稿の時に URL から取り込むので、投稿が済めば公開に要らない（2026-12-10 るぴちゃん「出し終えた動画を外す」）。
+    ファイル名の日付が today から keep_days 日より前の物を _site の写しから外す（元のリポジトリには残る）。
+    投稿は日付の当日か翌朝（12/08 の物が 12/09 07:21）なので keep_days=2＝今日と昨日の物は残す。
+    どこかのページ（html）が名前を貼っていれば外さない。"""
+    cut = today - dt.timedelta(days=keep_days - 1)
+    sns = root / "images" / "sns"
+    if not sns.is_dir():
+        return []
+    cands = []
+    for f in sns.rglob("*.mp4"):
+        m = SNS_MP4_RE.match(f.name)
+        if m and dt.date.fromisoformat(m.group(1)) < cut:
+            cands.append(f)
+    if not cands:
+        return []
+    pages = "".join(p.read_text(encoding="utf-8", errors="ignore") for p in root.rglob("*.html"))
+    dropped = []
+    for f in cands:
+        if f.name in pages:
+            print(f"  残す（ページが貼っている）: {f.relative_to(root).as_posix()}")
+            continue
+        f.unlink()
+        dropped.append(f.relative_to(root).as_posix())
+    return dropped
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
+    ap.add_argument("--sns-mp4-keep-days", type=int, default=0,
+                    help="0＝外さない。2＝ファイル名の日付が今日と昨日の sns の mp4 だけ残す")
+    ap.add_argument("--today", help="試験用（YYYY-MM-DD）。既定は日本時間の今日")
     ap.add_argument("root")
     ap.add_argument("--map")
     ap.add_argument("--cache")
@@ -140,6 +176,13 @@ def main(argv=None) -> int:
             rel = f.relative_to(root).as_posix()
             jobs.append((str(f), rel, blobs.get(rel), a.cache))
     total0 = tree_bytes(root)
+    if a.sns_mp4_keep_days > 0:
+        today = (dt.date.fromisoformat(a.today) if a.today
+                 else dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date())
+        dropped = drop_posted_sns_mp4(root, a.sns_mp4_keep_days, today)
+        print(f"🎬 出し終えた sns の mp4 を束から外した {len(dropped)} 本")
+        for d in dropped:
+            print(f"  外した: {d}")
     stats = {}
     b_sum = a_sum = 0
     with ProcessPoolExecutor(max_workers=a.jobs) as ex:

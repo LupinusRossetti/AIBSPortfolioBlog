@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 634,
-  "sfw:iris": 561,
-  "sfw:fiona": 506,
+  "sfw:lupinus": 636,
+  "sfw:fiona": 507,
+  "sfw:iris": 562,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "ab83a35941eb",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の明るい台所。打ち粉の山がのった木の台の前で、紺と白の麻の葉もようの着物に白い前掛けと白い三角巾のルピナスが、太い",
+   "date": "2026-12-10",
+   "src": "images/gallery-sns/sfw/lupinus/ab83a35941eb.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/ab83a35941eb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a0b9a2ca7d58",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の瀬の晴れた朝の古い商家の玄関先。アイリスが背丈ほどもある青い竹の束を肩にかついで得意げに歯を見せて笑い、ルピナスがし",
+   "date": "2026-12-10",
+   "src": "images/gallery-sns/sfw/lupinus/a0b9a2ca7d58.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/a0b9a2ca7d58_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9ad2061ae06d",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年賀状を書き始める頃にちなんで、年賀はが",
+   "date": "2026-12-10",
+   "src": "images/gallery-sns/sfw/fiona/9ad2061ae06d.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/9ad2061ae06d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8bd5493e5f5f",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の晴れた朝の温泉街の湯だまりの前。もうもうと上がる湯気の中で、白いポンポンのニット帽にオレンジのダウンジャケット、水色",
+   "date": "2026-12-10",
+   "src": "images/gallery-sns/sfw/iris/8bd5493e5f5f.webp",
+   "thumb": "images/gallery-sns/sfw/iris/8bd5493e5f5f_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "de226bcb5241",
    "char": "lupinus",

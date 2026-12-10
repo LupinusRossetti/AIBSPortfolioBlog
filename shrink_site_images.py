@@ -1,0 +1,161 @@
+# -*- coding: utf-8 -*-
+"""🗜 公開の束（_site）の画像だけを縮める（2026-12-10 るぴちゃん「画像を圧縮する」）
+なぜ＝公開の束 2.45GB・画像 1 万枚で、Pages の公開が「Found 0 artifact(s)」や 30 分の打ち切りで落ち続けた（公式の目安は 1GB）。
+元の画像はリポジトリに残したまま。deploy.yml が rsync で _site に集めた後に、_site の中の写しだけを書き換える。
+ファイル名と拡張子は変えない（リンクの書き換えなし）。縮めた方がほとんど変わらない時は元のまま。
+  python shrink_site_images.py _site [--map blobs.txt] [--cache DIR] [--limit-mb 1000] [--jobs N]
+  --map＝`git ls-files -s` の出力（パス→blob の番号）。--cache と一緒に使うと、縮めた物を blob の番号ごとにしまって次から使い回す
+やり方の出どころ＝DR（cwebp 公式・ctrl.blog・upload-pages-artifact の上限・libvips）：WebP は method 6・PNG は大きい時だけ 256 色（誤差拡散）。
+🔁12/10 の試し（元の画像から）：長辺 2048・q85＝2470→2060MB／長辺 1600・q80＝1317MB（gallery-sns の 1280 の絵は q80 では縮まず残った）
+　→ 置き場ごとの長辺＋q75 にした（下の PROFILE）。最後に _site 全体を測り、--limit-mb を超えたら rc=1（Pages に投げて落ちる前に止める）。
+"""
+import argparse
+import os
+import shutil
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+from PIL import Image
+
+EXTS = {".webp", ".png", ".jpg", ".jpeg"}
+MIN_BYTES = 40_000        # これより小さい物は触らない
+PNG_QUANT_OVER = 150_000  # PNG は縮小のあとも これより大きければ 256 色に減らす
+KEEP_RATIO = 0.92         # 新しい方が元の 92% 以上なら元のまま（劣化だけ増えるので）
+# 置き場ごとの（長辺, 画質）。上から先に当たった物。表示が小さい所は小さく
+PROFILE = [
+    ("blog/thumbs/", 640, 75),     # ブログ一覧のカードのサムネ（PNG）
+    ("blog/heroes/", 1200, 75),    # 記事の見出しの絵（本文の幅）
+    ("", 1280, 75),                # ギャラリーの拡大・配布ページの作例など
+]
+VERSION = "v1"  # 設定を変えたら上げる（キャッシュの鍵に入る）
+
+
+def profile_for(rel):
+    for pre, mx, q in PROFILE:
+        if rel.startswith(pre):
+            return mx, q
+    return PROFILE[-1][1:]
+
+
+def encode(p: Path, out: Path, max_side: int, q: int):
+    im = Image.open(p)
+    if getattr(im, "n_frames", 1) > 1:
+        return False
+    im.load()
+    w, h = im.size
+    long_side = max(w, h)
+    if long_side > max_side:
+        r = max_side / long_side
+        im = im.resize((max(1, round(w * r)), max(1, round(h * r))), Image.LANCZOS)
+    ext = p.suffix.lower()
+    if ext == ".webp":
+        im.save(out, "WEBP", quality=q, method=6)
+    elif ext in (".jpg", ".jpeg"):
+        if im.mode not in ("RGB", "L"):
+            im = im.convert("RGB")
+        im.save(out, "JPEG", quality=q, optimize=True, progressive=True)
+    else:  # .png＝まず可逆（縮小と optimize）。それでも大きい時だけ 256 色
+        im.save(out, "PNG", optimize=True)
+        if out.stat().st_size > PNG_QUANT_OVER:
+            src = im if im.mode in ("RGB", "RGBA") else im.convert("RGBA" if "A" in im.mode else "RGB")
+            qim = src.quantize(256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.FLOYDSTEINBERG)
+            out2 = out.with_name(out.name + "2")
+            qim.save(out2, "PNG", optimize=True)
+            if out2.stat().st_size < out.stat().st_size:
+                os.replace(out2, out)
+            else:
+                out2.unlink()
+    return True
+
+
+def shrink(args):
+    path, rel, blob, cache = args
+    p = Path(path)
+    before = p.stat().st_size
+    if before < MIN_BYTES:
+        return before, before, "small"
+    max_side, q = profile_for(rel)
+    key = None
+    if cache and blob:
+        key = Path(cache) / f"{blob}_{VERSION}_{max_side}_{q}{p.suffix.lower()}"
+        if key.exists():
+            shutil.copyfile(key, p)
+            return before, key.stat().st_size, "cache"
+        keep = key.with_suffix(key.suffix + ".keep")
+        if keep.exists():
+            return before, before, "kept"
+    tmp = p.with_name(p.name + ".shrink_tmp")
+    try:
+        if not encode(p, tmp, max_side, q):
+            return before, before, "anim"
+        after = tmp.stat().st_size
+        if after >= before * KEEP_RATIO:
+            tmp.unlink()
+            if key:
+                key.with_suffix(key.suffix + ".keep").touch()
+            return before, before, "kept"
+        os.replace(tmp, p)
+        if key:
+            shutil.copyfile(p, key)
+        return before, after, "shrunk"
+    except Exception as e:  # 壊れた画像などは元のまま
+        if tmp.exists():
+            tmp.unlink()
+        return before, before, f"error:{type(e).__name__}"
+
+
+def tree_bytes(root: Path) -> int:
+    return sum(f.stat().st_size for f in root.rglob("*") if f.is_file())
+
+
+def load_map(path):
+    m = {}
+    if path:
+        for line in Path(path).read_text(encoding="utf-8").splitlines():
+            meta, _, rel = line.partition("\t")
+            parts = meta.split()
+            if len(parts) >= 2:
+                m[rel] = parts[1]
+    return m
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("root")
+    ap.add_argument("--map")
+    ap.add_argument("--cache")
+    ap.add_argument("--limit-mb", type=int, default=1000)
+    ap.add_argument("--jobs", type=int, default=os.cpu_count() or 2)
+    a = ap.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows の cp932 で絵文字が落ちた（12/10）
+    root = Path(a.root)
+    blobs = load_map(a.map)
+    if a.cache:
+        Path(a.cache).mkdir(parents=True, exist_ok=True)
+    jobs = []
+    for f in root.rglob("*"):
+        if f.is_file() and f.suffix.lower() in EXTS:
+            rel = f.relative_to(root).as_posix()
+            jobs.append((str(f), rel, blobs.get(rel), a.cache))
+    total0 = tree_bytes(root)
+    stats = {}
+    b_sum = a_sum = 0
+    with ProcessPoolExecutor(max_workers=a.jobs) as ex:
+        for b, af, st in ex.map(shrink, jobs, chunksize=8):
+            k = st.split(":")[0]
+            stats[k] = stats.get(k, 0) + 1
+            b_sum += b
+            a_sum += af
+    total1 = tree_bytes(root)
+    print(f"画像 {len(jobs)} 枚 {stats}  画像 {b_sum/1e6:.0f}MB → {a_sum/1e6:.0f}MB")
+    print(f"_site 全体 {total0/1e6:.0f}MB → {total1/1e6:.0f}MB（上限の門 {a.limit_mb}MB）")
+    if total1 > a.limit_mb * 1e6:
+        print("🚨 まだ上限を超えている＝Pages に投げずに止める（PROFILE の長辺か画質を下げる）")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

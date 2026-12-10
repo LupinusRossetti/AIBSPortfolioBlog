@@ -44,6 +44,23 @@ jobs:
             --exclude='README.md' \
             --exclude='pilots.html' \
             ./ _site/
+      # 🗜2026-12-10 るぴちゃん「画像を圧縮する」＝公開の束 2.45GB が Pages の上限 1GB を超え「Found 0 artifact(s)」で落ち続けた。
+      # 元の画像はリポジトリに残し、_site の写しだけを縮める（置き場ごとの長辺＝ギャラリー等 1280・記事の見出し 1200・ブログのサムネ 640・q75・大きい PNG は 256 色・名前と拡張子はそのまま＝リンクの書き換えなし＝shrink_site_images.py の PROFILE）。
+      # 縮めても 1000MB を超えたら、ここで止める（Pages に投げて落ちる前に）。
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      # 縮めた物は git の blob の番号ごとにしまって使い回す（1万枚を毎回縮めると 4 コアで 40 分近い＝12/10 の試し）
+      - uses: actions/cache@v4
+        with:
+          path: .shrink_cache
+          key: shrink-v1-${{ github.run_id }}
+          restore-keys: shrink-v1-
+      - name: Shrink images in _site
+        run: |
+          pip install --quiet "pillow==12.*"
+          git ls-files -s > /tmp/blobs.txt
+          python shrink_site_images.py _site --map /tmp/blobs.txt --cache .shrink_cache --limit-mb 1000
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -23,8 +23,8 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 640,
-  "sfw:fiona": 510,
+  "sfw:lupinus": 641,
+  "sfw:fiona": 513,
   "sfw:iris": 563,
   "sfw:three": 14
  },
@@ -3399,6 +3399,19 @@
    "h": 1280
   },
   {
+   "id": "c07837c253b2",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 13",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/lupinus/c07837c253b2.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c07837c253b2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "b8cb0427af72",
    "char": "lupinus",
    "nsfw": false,
@@ -3451,6 +3464,19 @@
    "h": 1280
   },
   {
+   "id": "987a431ccd24",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ 5",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/fiona/987a431ccd24.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/987a431ccd24_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "94d44023569d",
    "char": "lupinus",
    "nsfw": false,
@@ -3473,6 +3499,32 @@
    "date": "2026-11-23",
    "src": "images/gallery-sns/sfw/iris/94c3d02e1439.webp",
    "thumb": "images/gallery-sns/sfw/iris/94c3d02e1439_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "895b003de9ae",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ 3",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/fiona/895b003de9ae.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/895b003de9ae_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "80d56146841b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ 16",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/fiona/80d56146841b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/80d56146841b_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -12790,7 +12842,7 @@
    "nsfw": false,
    "r18": false,
    "level": null,
-   "title": "夜のサロンのグランドピアノ。ルピナスが弾き、フィオナがピアノに寄りかかって歌い、アイリスがピアノの上に頬づえをついて聞き",
+   "title": "夜のサロンのグランドピアノ。ルピナスが弾",
    "date": "2026-10-24",
    "src": "images/gallery-sns/sfw/lupinus/4817f4f2d816.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/4817f4f2d816_t.webp",

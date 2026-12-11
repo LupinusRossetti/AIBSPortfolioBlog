@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,92 @@
   }
  },
  "counts": {
+  "sfw:lupinus": 640,
+  "sfw:fiona": 510,
   "sfw:iris": 563,
-  "sfw:fiona": 508,
-  "sfw:lupinus": 636,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "f4faf727715d",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の暮れの夕方の大きなスーパーの年越しの買い出し。ショッピングカートのかごの前にちょこんと乗ったアイリスが前を指さして大",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/lupinus/f4faf727715d.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/f4faf727715d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "dd884a393732",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のお守りを作るプロンプト（GPT",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/lupinus/dd884a393732.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/dd884a393732_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "3b55ba1f787b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝の乗馬クラブの馬場。木の柵のそばで、茶色の乗馬ジャケットにチェックのベスト、白いジャボ、白いキュロット、茶色の",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/fiona/3b55ba1f787b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/3b55ba1f787b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1d73a8e92999",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の屋内のカーリングの体験場。アイリスがブラシで氷をごしごし必死にこすりながら「まがれーっ！」と叫び、フィオナはスト",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/lupinus/1d73a8e92999.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/1d73a8e92999_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "150aaffaf9fa",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の澄んだ夜空にちなんで、毛糸のマフラー",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/lupinus/150aaffaf9fa.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/150aaffaf9fa_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "109c370bc722",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の朝の森で雪をのせた枝をつかんで髪に雪",
+   "date": "2026-12-11",
+   "src": "images/gallery-sns/sfw/fiona/109c370bc722.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/109c370bc722_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "b7778c39f671",
    "char": "iris",

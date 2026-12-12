@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 641,
-  "sfw:fiona": 513,
-  "sfw:iris": 563,
+  "sfw:lupinus": 643,
+  "sfw:iris": 564,
+  "sfw:fiona": 514,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "d2ada2e655f9",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の高原の牧場。木の柵の前で、アイリスがえさのバケツを高く持ち上げたら、もこもこのアルパカ三頭にいっせいに顔を寄",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/lupinus/d2ada2e655f9.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/d2ada2e655f9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "ccc884785108",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の暮れの夜のボウリング場。アイリスが投げた球がまっすぐ転がっていくのを見送り、ストライクの音に片手のこぶしを突き上げて",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/iris/ccc884785108.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ccc884785108_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a1b14847b573",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "漢字の日にちなんで、大きな筆と半紙、墨と",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/lupinus/a1b14847b573.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/a1b14847b573_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "322f537d6b99",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の花屋さんの店先。赤いポインセチアの鉢がずらりと並ぶ前で、フィオナが自分の顔が隠れそうなほど大きな鉢を両腕でよいし",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/fiona/322f537d6b99.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/322f537d6b99_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f4faf727715d",
    "char": "lupinus",

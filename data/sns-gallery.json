@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 585,
+  "sfw:iris": 586,
   "sfw:lupinus": 664,
-  "sfw:fiona": 524,
+  "sfw:fiona": 525,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -136,6 +136,19 @@
    "h": 1280
   },
   {
+   "id": "c6cc4fb960fd",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の冬限定ホットドリンクを作るプロ",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/fiona/c6cc4fb960fd.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/c6cc4fb960fd_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "c46ed8160c01",
    "char": "iris",
    "nsfw": false,
@@ -158,6 +171,19 @@
    "date": "2026-12-13",
    "src": "images/gallery-sns/sfw/lupinus/c09f7485c72e.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/c09f7485c72e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b0bca6bc2905",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の夜の電話ボックスで受話器を耳にあてて",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/iris/b0bca6bc2905.webp",
+   "thumb": "images/gallery-sns/sfw/iris/b0bca6bc2905_t.webp",
    "w": 720,
    "h": 1280
   },

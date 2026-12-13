@@ -23,8 +23,8 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 643,
-  "sfw:iris": 564,
+  "sfw:lupinus": 646,
+  "sfw:iris": 565,
   "sfw:fiona": 514,
   "sfw:three": 14
  },
@@ -58,6 +58,19 @@
    "h": 1280
   },
   {
+   "id": "c19de0894ea4",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のステッカーシートを作るプロンプ",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/iris/c19de0894ea4.webp",
+   "thumb": "images/gallery-sns/sfw/iris/c19de0894ea4_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "a1b14847b573",
    "char": "lupinus",
    "nsfw": false,
@@ -80,6 +93,19 @@
    "date": "2026-12-12",
    "src": "images/gallery-sns/sfw/fiona/322f537d6b99.webp",
    "thumb": "images/gallery-sns/sfw/fiona/322f537d6b99_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "18e830d6c3e5",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の朝の湖のほとりでしゃがんで泳いできた",
+   "date": "2026-12-12",
+   "src": "images/gallery-sns/sfw/lupinus/18e830d6c3e5.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/18e830d6c3e5_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -3672,6 +3698,19 @@
    "h": 1280
   },
   {
+   "id": "3fee34a53025",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 17",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/lupinus/3fee34a53025.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/3fee34a53025_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "3d5a11753fd9",
    "char": "lupinus",
    "nsfw": false,
@@ -3696,6 +3735,19 @@
    "thumb": "images/gallery-sns/sfw/fiona/33772fb888ee_t.webp",
    "w": 1280,
    "h": 720
+  },
+  {
+   "id": "2ef0d2608418",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 6",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/lupinus/2ef0d2608418.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/2ef0d2608418_t.webp",
+   "w": 1280,
+   "h": 1280
   },
   {
    "id": "25639ec89fd9",

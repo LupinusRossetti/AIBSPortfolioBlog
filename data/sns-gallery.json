@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 586,
-  "sfw:lupinus": 664,
-  "sfw:fiona": 525,
+  "sfw:iris": 587,
+  "sfw:lupinus": 666,
+  "sfw:fiona": 526,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -54,6 +54,19 @@
    "date": "2026-12-13",
    "src": "images/gallery-sns/sfw/lupinus/ff2db2a8c137.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/ff2db2a8c137_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "fd978891404b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "正月事始めの年の暮れの昼、三姉妹の家の明るい居間。白い三角巾にピンクのニットと白いエプロンのフィオナが、ほうきを両手で持",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/fiona/fd978891404b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/fd978891404b_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -198,6 +211,19 @@
    "src": "images/gallery-sns/sfw/iris/afbbce7f1d30.webp",
    "thumb": "images/gallery-sns/sfw/iris/afbbce7f1d30_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a60eacee654e",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝。紺の縞の着物に白いショールのルピナスが、水のしずくの光る銀のひしゃくを片手に、白い息をはきながら片目をつむっ",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/lupinus/a60eacee654e.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/a60eacee654e_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -471,6 +497,32 @@
    "src": "images/gallery-sns/sfw/fiona/26c8840d82cd.webp",
    "thumb": "images/gallery-sns/sfw/fiona/26c8840d82cd_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "18382639ef39",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年末の夜のこたつで積み木のタワーのゲーム。アイリスが一本抜いた瞬間に木のタワーががらがら崩れて両手で頭を抱えてのけぞり、",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/lupinus/18382639ef39.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/18382639ef39_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1430cd1d28c6",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の山の斜面のみかん畑。ジャージ姿のアイリスが、つやつやのみかんを両腕いっぱいにかかえこみ、いちばん上のひとつが",
+   "date": "2026-12-13",
+   "src": "images/gallery-sns/sfw/iris/1430cd1d28c6.webp",
+   "thumb": "images/gallery-sns/sfw/iris/1430cd1d28c6_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {

@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:iris": 587,
-  "sfw:lupinus": 666,
-  "sfw:fiona": 526,
+  "sfw:iris": 588,
+  "sfw:fiona": 527,
+  "sfw:lupinus": 669,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "ae07908a70ca",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "日暮れが早まる頃の、冬の夕方4時すぎの住宅街の坂道。ファーの襟の赤いダッフルコートのアイリスが、帰り道でふと見上げた街灯",
+   "date": "2026-12-14",
+   "src": "images/gallery-sns/sfw/iris/ae07908a70ca.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ae07908a70ca_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "9b75f3e7f80d",
    "char": "iris",
@@ -41,6 +54,58 @@
    "date": "2026-12-14",
    "src": "images/gallery-sns/sfw/iris/9b75f3e7f80d.webp",
    "thumb": "images/gallery-sns/sfw/iris/9b75f3e7f80d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "92b8f50a227b",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の日の温室で鉢植えのピンクの花に顔を寄",
+   "date": "2026-12-14",
+   "src": "images/gallery-sns/sfw/fiona/92b8f50a227b.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/92b8f50a227b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "75bbc407c85e",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "夜のサロンのグランドピアノ。ルピナスが弾",
+   "date": "2026-12-14",
+   "src": "images/gallery-sns/sfw/lupinus/75bbc407c85e.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/75bbc407c85e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "31180661d344",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝の日本庭園の池のほとり。紺の着物のルピナスが、石の上にしゃがみこんで、てのひらにのせた麩を水面へそっと差し出し",
+   "date": "2026-12-14",
+   "src": "images/gallery-sns/sfw/lupinus/31180661d344.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/31180661d344_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "219a6825a182",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の三姉妹の家の狭い玄関。3人が同時に出かけようとして扉の前で大渋滞。アイリスが片足でぴょんぴょん跳ねながらブーツに",
+   "date": "2026-12-14",
+   "src": "images/gallery-sns/sfw/lupinus/219a6825a182.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/219a6825a182_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -8474,7 +8539,7 @@
    "nsfw": false,
    "r18": false,
    "level": null,
-   "title": "うさぎカフェの柵の中。床にぺたんと座ったフィオナのひざに白いうさぎが乗って鼻をひくひくさせ、アイリスが手のひらのにんじん",
+   "title": "うさぎカフェの柵の中。床にぺたんと座った",
    "date": "2026-11-04",
    "src": "images/gallery-sns/sfw/iris/44c039e94b23.webp",
    "thumb": "images/gallery-sns/sfw/iris/44c039e94b23_t.webp",

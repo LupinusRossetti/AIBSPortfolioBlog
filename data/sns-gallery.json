@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,40 @@
   }
  },
  "counts": {
-  "sfw:fiona": 540,
-  "sfw:iris": 593,
+  "sfw:iris": 594,
+  "sfw:fiona": 541,
   "sfw:lupinus": 678,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "c736e9e5e08b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 年の瀬の神社のお焚き上げの火の前でマフラ",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/iris/c736e9e5e08b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/c736e9e5e08b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a1dabc4b2dd5",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のキャラ弁を作るプロンプト（GP",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/fiona/a1dabc4b2dd5.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/a1dabc4b2dd5_t.webp",
+   "w": 853,
+   "h": 1280
+  },
   {
    "id": "ff19d4ceff4a",
    "char": "fiona",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:iris": 588,
-  "sfw:fiona": 527,
+  "sfw:fiona": 530,
+  "sfw:iris": 589,
   "sfw:lupinus": 669,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 3,
  "items": [
+  {
+   "id": "ff19d4ceff4a",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大樹に組まれた木の見張り台。朝もやの森を見下ろして、緑の外套と革の胸当て・手首の革のカフスのフィオナが弓を引き絞り、差し",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/fiona/ff19d4ceff4a.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/ff19d4ceff4a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8cc8bf9035d1",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の山の天文台のドームの中。星もようの紺のデニムの作業ジャンパーを着た案内係のフィオナが、大きな白い望遠鏡の接眼レン",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/fiona/8cc8bf9035d1.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/8cc8bf9035d1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "18ee628179d0",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年賀郵便の受付が始まった冬の昼、町かどの赤い丸ポストの前。ピンクのボアのコートに白い水玉の赤いマフラーのフィオナが、ひと",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/fiona/18ee628179d0.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/18ee628179d0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "05d5451fdfe7",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の丘の上の原っぱ。アイリスが大きな赤いひし形の凧の糸をにぎって枯れ草の上を全力で走り、凧がぐんぐん青い空へ上が",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/iris/05d5451fdfe7.webp",
+   "thumb": "images/gallery-sns/sfw/iris/05d5451fdfe7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "ae07908a70ca",
    "char": "iris",

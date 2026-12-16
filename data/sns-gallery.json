@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:fiona": 539,
-  "sfw:iris": 592,
-  "sfw:lupinus": 673,
+  "sfw:fiona": 540,
+  "sfw:iris": 593,
+  "sfw:lupinus": 676,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
- "held": 3,
+ "held": 4,
  "items": [
   {
    "id": "ff19d4ceff4a",
@@ -4257,6 +4257,32 @@
    "h": 1280
   },
   {
+   "id": "e475d5645347",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 2",
+   "date": "2026-11-24",
+   "src": "images/gallery-sns/sfw/lupinus/e475d5645347.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/e475d5645347_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "e06621d31d5c",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#アイリス 4",
+   "date": "2026-11-24",
+   "src": "images/gallery-sns/sfw/iris/e06621d31d5c.webp",
+   "thumb": "images/gallery-sns/sfw/iris/e06621d31d5c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "d57bd5b4ba23",
    "char": "iris",
    "nsfw": false,
@@ -4267,6 +4293,19 @@
    "src": "images/gallery-sns/sfw/iris/d57bd5b4ba23.webp",
    "thumb": "images/gallery-sns/sfw/iris/d57bd5b4ba23_t.webp",
    "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "d46a25bb87c9",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#フィオナ 8",
+   "date": "2026-11-24",
+   "src": "images/gallery-sns/sfw/fiona/d46a25bb87c9.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/d46a25bb87c9_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -4422,6 +4461,19 @@
    "date": "2026-11-24",
    "src": "images/gallery-sns/sfw/iris/240a1a49a85c.webp",
    "thumb": "images/gallery-sns/sfw/iris/240a1a49a85c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1ce74399ec9c",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 4",
+   "date": "2026-11-24",
+   "src": "images/gallery-sns/sfw/lupinus/1ce74399ec9c.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/1ce74399ec9c_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -4658,6 +4710,19 @@
    "thumb": "images/gallery-sns/sfw/fiona/7626eae2c4d0_t.webp",
    "w": 1280,
    "h": 720
+  },
+  {
+   "id": "6ea5f3e342a9",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス 3",
+   "date": "2026-11-23",
+   "src": "images/gallery-sns/sfw/lupinus/6ea5f3e342a9.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/6ea5f3e342a9_t.webp",
+   "w": 720,
+   "h": 1280
   },
   {
    "id": "614f20e8b686",

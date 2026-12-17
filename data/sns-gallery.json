@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:iris": 594,
+  "sfw:lupinus": 679,
+  "sfw:iris": 597,
   "sfw:fiona": 541,
-  "sfw:lupinus": 678,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "eb046a911f7b",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "飛行機の日にちなんで、紙飛行機と冬の澄ん",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/lupinus/eb046a911f7b.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/eb046a911f7b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3b1a6ea2ebf0",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝、アイリスがジョギングの途中で白い息をはあっと大きく吐き、汗をぬぐいながらどや顔",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/iris/3b1a6ea2ebf0.webp",
+   "thumb": "images/gallery-sns/sfw/iris/3b1a6ea2ebf0_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "382f045066e4",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の屋内の大きなトランポリンパーク。となり合ったトランポリンでアイリスとフィオナが同時に高く跳ね、空中でアイリスは両",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/iris/382f045066e4.webp",
+   "thumb": "images/gallery-sns/sfw/iris/382f045066e4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "09179c098356",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "うさぎカフェの柵の中。床にぺたんと座った",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/iris/09179c098356.webp",
+   "thumb": "images/gallery-sns/sfw/iris/09179c098356_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "c736e9e5e08b",
    "char": "iris",

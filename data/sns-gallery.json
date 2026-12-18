@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 681,
+  "sfw:lupinus": 682,
   "sfw:iris": 600,
-  "sfw:fiona": 542,
+  "sfw:fiona": 543,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "f9e57c251373",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のクリスマスの靴下を作るプロンプ",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/lupinus/f9e57c251373.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/f9e57c251373_t.webp",
+   "w": 853,
+   "h": 1280
+  },
   {
    "id": "eb046a911f7b",
    "char": "lupinus",
@@ -67,6 +80,19 @@
    "date": "2026-12-17",
    "src": "images/gallery-sns/sfw/iris/382f045066e4.webp",
    "thumb": "images/gallery-sns/sfw/iris/382f045066e4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0b00ba96bf12",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬晴れの雪の丘を赤いそりで滑り降りてミト",
+   "date": "2026-12-17",
+   "src": "images/gallery-sns/sfw/fiona/0b00ba96bf12.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/0b00ba96bf12_t.webp",
    "w": 720,
    "h": 1280
   },

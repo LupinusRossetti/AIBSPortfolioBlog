@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 679,
-  "sfw:iris": 597,
-  "sfw:fiona": 541,
+  "sfw:lupinus": 680,
+  "sfw:iris": 599,
+  "sfw:fiona": 542,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -84,6 +84,45 @@
    "h": 1280
   },
   {
+   "id": "ef3ffc7ddc9c",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "夜ふけのキッチンで、アイリスとフィオナが一つのカップ麺を分け合う。アイリスが麺をふーふーして差し出し、フィオナが照れなが",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/iris/ef3ffc7ddc9c.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ef3ffc7ddc9c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "e2f10ca4d32f",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の岬の灯台の灯室。紺の灯台守の制服を着たルピナスが、自分の背より大きなガラスのレンズを白い布でていねいに磨き、レン",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/lupinus/e2f10ca4d32f.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/e2f10ca4d32f_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "e1e0fb19f877",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の屋外のスケートリンク。赤いダウンジャケットのアイリスが、両腕を大きく広げてよろよろバランスをとりながら、それでも",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/iris/e1e0fb19f877.webp",
+   "thumb": "images/gallery-sns/sfw/iris/e1e0fb19f877_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "c736e9e5e08b",
    "char": "iris",
    "nsfw": false,
@@ -107,6 +146,19 @@
    "src": "images/gallery-sns/sfw/fiona/a1dabc4b2dd5.webp",
    "thumb": "images/gallery-sns/sfw/fiona/a1dabc4b2dd5_t.webp",
    "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "91fa5c4b2d0f",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "紙の記念日の冬の昼、窓辺の机。白いニットのフィオナが、真っ白な包み紙で包んだ小さなプレゼントの箱にピンクのリボンを結び終",
+   "date": "2026-12-16",
+   "src": "images/gallery-sns/sfw/fiona/91fa5c4b2d0f.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/91fa5c4b2d0f_t.webp",
+   "w": 720,
    "h": 1280
   },
   {

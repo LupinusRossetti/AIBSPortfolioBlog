@@ -23,8 +23,8 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 680,
-  "sfw:iris": 599,
+  "sfw:lupinus": 681,
+  "sfw:iris": 600,
   "sfw:fiona": 542,
   "sfw:three": 14
  },
@@ -249,6 +249,32 @@
    "date": "2026-12-15",
    "src": "images/gallery-sns/sfw/fiona/8cc8bf9035d1.webp",
    "thumb": "images/gallery-sns/sfw/fiona/8cc8bf9035d1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6972644a671b",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の飛び出すクリスマスカードを作る",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/iris/6972644a671b.webp",
+   "thumb": "images/gallery-sns/sfw/iris/6972644a671b_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "528e409a5058",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の夜の屋台の前でマフラーを巻いて湯気の",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/lupinus/528e409a5058.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/528e409a5058_t.webp",
    "w": 720,
    "h": 1280
   },

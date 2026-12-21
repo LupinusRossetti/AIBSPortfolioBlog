@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:fiona": 546,
-  "sfw:lupinus": 685,
-  "sfw:iris": 604,
+  "sfw:fiona": 548,
+  "sfw:lupinus": 686,
+  "sfw:iris": 606,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -97,6 +97,19 @@
    "h": 1280
   },
   {
+   "id": "912572916e6d",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#こんな勇者はいやだ。 3",
+   "date": "2026-12-18",
+   "src": "images/gallery-sns/sfw/fiona/912572916e6d.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/912572916e6d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "546438ff9539",
    "char": "iris",
    "nsfw": false,
@@ -132,6 +145,19 @@
    "date": "2026-12-18",
    "src": "images/gallery-sns/sfw/iris/4b53bda28b72.webp",
    "thumb": "images/gallery-sns/sfw/iris/4b53bda28b72_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "48b1b18d557f",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#こんな勇者はいやだ。 2",
+   "date": "2026-12-18",
+   "src": "images/gallery-sns/sfw/iris/48b1b18d557f.webp",
+   "thumb": "images/gallery-sns/sfw/iris/48b1b18d557f_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -380,6 +406,45 @@
    "src": "images/gallery-sns/sfw/lupinus/c6928da38e5b.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/c6928da38e5b_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "c597bcab4353",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#翼",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/lupinus/c597bcab4353.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/c597bcab4353_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c2dd26157017",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#翼 3",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/fiona/c2dd26157017.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/c2dd26157017_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "a95c966f50b0",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#翼 2",
+   "date": "2026-12-15",
+   "src": "images/gallery-sns/sfw/iris/a95c966f50b0.webp",
+   "thumb": "images/gallery-sns/sfw/iris/a95c966f50b0_t.webp",
+   "w": 720,
    "h": 1280
   },
   {

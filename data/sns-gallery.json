@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:fiona": 549,
+  "sfw:iris": 610,
+  "sfw:fiona": 550,
   "sfw:lupinus": 686,
-  "sfw:iris": 607,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "810259b53374",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の古い体育館の卓球台。ネットの右側でアイリスが、ラケットを思いきり振り抜いてスマッシュを打ちこみ、歯を見せて大笑い",
+   "date": "2026-12-20",
+   "src": "images/gallery-sns/sfw/iris/810259b53374.webp",
+   "thumb": "images/gallery-sns/sfw/iris/810259b53374_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "80c8baa2dc9c",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "霧笛記念日にちなんで、朝の港の桟橋。黄色いレインコートのフィオナが、船の霧笛が「ぼーっ」と鳴った瞬間、片手で耳もとをおさ",
+   "date": "2026-12-20",
+   "src": "images/gallery-sns/sfw/fiona/80c8baa2dc9c.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/80c8baa2dc9c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "680188f005c1",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜、アイドルの衣装のアイリスがステージでマイクを口もとに寄せ、もう片方の手で客席を指さして、ばちんとウインクする",
+   "date": "2026-12-20",
+   "src": "images/gallery-sns/sfw/iris/680188f005c1.webp",
+   "thumb": "images/gallery-sns/sfw/iris/680188f005c1_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "5027a79a6cca",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の厩舎。乗馬服のアイリスが、自分の背丈ほどもある大きな藁の束を片手でずるずる引きずりながら通路を歩き、ぎゅっと目を",
+   "date": "2026-12-20",
+   "src": "images/gallery-sns/sfw/iris/5027a79a6cca.webp",
+   "thumb": "images/gallery-sns/sfw/iris/5027a79a6cca_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "e2cbc439abde",
    "char": "fiona",

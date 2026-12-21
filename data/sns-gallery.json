@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:fiona": 548,
+  "sfw:fiona": 549,
   "sfw:lupinus": 686,
-  "sfw:iris": 606,
+  "sfw:iris": 607,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "e2cbc439abde",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の冬限定ハンドクリームを作るプロ",
+   "date": "2026-12-19",
+   "src": "images/gallery-sns/sfw/fiona/e2cbc439abde.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/e2cbc439abde_t.webp",
+   "w": 853,
+   "h": 1280
+  },
   {
    "id": "b391342b3823",
    "char": "fiona",
@@ -82,6 +95,19 @@
    "thumb": "images/gallery-sns/sfw/lupinus/0e0a689be725_t.webp",
    "w": 1280,
    "h": 720
+  },
+  {
+   "id": "0dd46525cae1",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 凍った水たまりの丸い氷を持って笑うアイリ",
+   "date": "2026-12-19",
+   "src": "images/gallery-sns/sfw/iris/0dd46525cae1.webp",
+   "thumb": "images/gallery-sns/sfw/iris/0dd46525cae1_t.webp",
+   "w": 720,
+   "h": 1280
   },
   {
    "id": "91581d68d675",

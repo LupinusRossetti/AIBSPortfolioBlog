@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 694,
+  "sfw:lupinus": 695,
   "sfw:fiona": 556,
   "sfw:iris": 616,
   "sfw:three": 14
@@ -4032,6 +4032,19 @@
    "date": "2026-11-28",
    "src": "images/gallery-sns/sfw/iris/b7047f2efdad.webp",
    "thumb": "images/gallery-sns/sfw/iris/b7047f2efdad_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "aea998eda141",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ルピナス",
+   "date": "2026-11-28",
+   "src": "images/gallery-sns/sfw/lupinus/aea998eda141.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/aea998eda141_t.webp",
    "w": 720,
    "h": 1280
   },

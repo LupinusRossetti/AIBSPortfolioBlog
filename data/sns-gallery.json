@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "chars": {
   "lupinus": {
    "name": "ルピナス",
@@ -23,14 +23,131 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 695,
-  "sfw:fiona": 556,
-  "sfw:iris": 616,
+  "sfw:fiona": 558,
+  "sfw:iris": 622,
+  "sfw:lupinus": 696,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
  "held": 4,
  "items": [
+  {
+   "id": "b2b84d0abc66",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の暮れの夜の冬のお祭り、屋台の電球の明かりの中。フィオナが、自分で巻いた桃色のわたあめを片手に持って、思ったよりふんわ",
+   "date": "2026-12-25",
+   "src": "images/gallery-sns/sfw/fiona/b2b84d0abc66.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/b2b84d0abc66_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "6780c9237405",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の小さな駅のホーム、駅員のフィオナが金色の笛をくわえてぴーっと吹きながら、白い手袋の片手で発車の旗をかかげる",
+   "date": "2026-12-25",
+   "src": "images/gallery-sns/sfw/fiona/6780c9237405.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/6780c9237405_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "47bada90f127",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の暮れの昼の三人の家の明るい居間。大掃除で出た大きな段ボールをいくつもつなげて、アイリスとフィオナが秘密基地を作った。",
+   "date": "2026-12-25",
+   "src": "images/gallery-sns/sfw/iris/47bada90f127.webp",
+   "thumb": "images/gallery-sns/sfw/iris/47bada90f127_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3f6ddab1e2c5",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "クリスマスにちなんで、クリスマスの昼の居間。プレゼントの箱から出てきたサンタの帽子のくまのぬいぐるみを、アイリスが丸いク",
+   "date": "2026-12-25",
+   "src": "images/gallery-sns/sfw/iris/3f6ddab1e2c5.webp",
+   "thumb": "images/gallery-sns/sfw/iris/3f6ddab1e2c5_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "fc9e80a768f4",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が熱帯魚になったら（ひらひらのひ",
+   "date": "2026-12-24",
+   "src": "images/gallery-sns/sfw/iris/fc9e80a768f4.webp",
+   "thumb": "images/gallery-sns/sfw/iris/fc9e80a768f4_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "93bb8b4ea7cc",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の暮れの冬晴れの昼の広い川原の土手。いちばん前でアイリスが、赤と白のしまの無地の四角い凧の糸を両手で持って、凧が高く上",
+   "date": "2026-12-24",
+   "src": "images/gallery-sns/sfw/iris/93bb8b4ea7cc.webp",
+   "thumb": "images/gallery-sns/sfw/iris/93bb8b4ea7cc_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "71b6cec93277",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "クリスマス・イヴにちなんで、キャンドルと",
+   "date": "2026-12-24",
+   "src": "images/gallery-sns/sfw/lupinus/71b6cec93277.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/71b6cec93277_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2a7bd9923ddf",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の体操クラブの練習場。前転しようとして横にころんと倒れたアイリスが、青いマットの上に横向きに寝そべったまま、くやし",
+   "date": "2026-12-24",
+   "src": "images/gallery-sns/sfw/iris/2a7bd9923ddf.webp",
+   "thumb": "images/gallery-sns/sfw/iris/2a7bd9923ddf_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "23779f8c23a2",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の動物園のペンギンの岩場、飼育員のアイリスがうつぶせに寝そべって足をぱたぱたさせ、目の前のペンギンと同じ目の高",
+   "date": "2026-12-24",
+   "src": "images/gallery-sns/sfw/iris/23779f8c23a2.webp",
+   "thumb": "images/gallery-sns/sfw/iris/23779f8c23a2_t.webp",
+   "w": 1280,
+   "h": 720
+  },
   {
    "id": "ff199006c65e",
    "char": "lupinus",

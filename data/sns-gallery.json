@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 715,
-  "sfw:fiona": 575,
-  "sfw:iris": 642,
+  "sfw:lupinus": 719,
+  "sfw:fiona": 576,
+  "sfw:iris": 643,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -54,6 +54,19 @@
    "date": "2026-12-28",
    "src": "images/gallery-sns/sfw/fiona/f0c7bb3d1534.webp",
    "thumb": "images/gallery-sns/sfw/fiona/f0c7bb3d1534_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "ee7e8f8f7b78",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 大みそかの台所で年越しそばをお盆で運んで",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/iris/ee7e8f8f7b78.webp",
+   "thumb": "images/gallery-sns/sfw/iris/ee7e8f8f7b78_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -110,6 +123,19 @@
    "h": 1280
   },
   {
+   "id": "b036e0955e47",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "ガラス工房の吹きガラス体験。長い竿の先でオレンジに光るガラス玉に、フィオナがほっぺをふくらませて息を吹きこみ、横のルピナ",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/lupinus/b036e0955e47.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/b036e0955e47_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "8e741a267035",
    "char": "fiona",
    "nsfw": false,
@@ -120,6 +146,32 @@
    "src": "images/gallery-sns/sfw/fiona/8e741a267035.webp",
    "thumb": "images/gallery-sns/sfw/fiona/8e741a267035_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "71ce22390239",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の静かな博物館の鉱物の展示室。ガラスの台の上に、半分に割られた大きな石が口をあけ、その内側に紫の水晶の結晶がびっし",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/lupinus/71ce22390239.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/71ce22390239_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "6d2b83f6a7dd",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の色のテディベア（名札つき・ポラ",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/fiona/6d2b83f6a7dd.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/6d2b83f6a7dd_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
@@ -171,6 +223,19 @@
    "date": "2026-12-28",
    "src": "images/gallery-sns/sfw/iris/3bae8db681ea.webp",
    "thumb": "images/gallery-sns/sfw/iris/3bae8db681ea_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "391250b04876",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の大きなガラスの温室の蝶の庭。南国の花のあいだを色とりどりの蝶がふわふわ舞うなか、アイリスの頭のてっぺんから肩まで",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/lupinus/391250b04876.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/391250b04876_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -263,6 +328,19 @@
    "src": "images/gallery-sns/sfw/lupinus/06ca2a47877b.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/06ca2a47877b_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "00c3671c5097",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "仕事納めの日の夕方の自宅の書斎。片付いた机の上に今年のカレンダーと閉じた手帳、湯気の立つティーカップ。ルピナスがティーカ",
+   "date": "2026-12-28",
+   "src": "images/gallery-sns/sfw/lupinus/00c3671c5097.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/00c3671c5097_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {

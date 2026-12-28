@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "items": [
   {
    "id": "ep213_20261216_1142",
@@ -18,6 +18,38 @@
    "date": "2026-12-24",
    "thumb": "images/gallery-videos/ep195_20261127_0051.jpg",
    "kind": "long"
+  },
+  {
+   "id": "20261215_planet",
+   "video_id": "12H4s2I2Dro",
+   "url": "https://youtube.com/shorts/12H4s2I2Dro",
+   "title": "お姉ちゃんの星の案内つきプラネタリウム",
+   "date": "2026-12-15",
+   "thumb": "images/gallery-videos/20261215_planet.jpg"
+  },
+  {
+   "id": "20261215_ashiyu",
+   "video_id": "6jm7LMQTzyU",
+   "url": "https://youtube.com/shorts/6jm7LMQTzyU",
+   "title": "雪の温泉街で足湯から出られない",
+   "date": "2026-12-15",
+   "thumb": "images/gallery-videos/20261215_ashiyu.jpg"
+  },
+  {
+   "id": "20261214_tebukuro",
+   "video_id": "yoSqNz80vkE",
+   "url": "https://youtube.com/shorts/yoSqNz80vkE",
+   "title": "駅で消える片方の手袋",
+   "date": "2026-12-14",
+   "thumb": "images/gallery-videos/20261214_tebukuro.jpg"
+  },
+  {
+   "id": "20261213_nikuman",
+   "video_id": "CV5eq0MeEkE",
+   "url": "https://youtube.com/shorts/CV5eq0MeEkE",
+   "title": "肉まんをぴったり三等分",
+   "date": "2026-12-13",
+   "thumb": "images/gallery-videos/20261213_nikuman.jpg"
   },
   {
    "id": "20261212_imo",
@@ -45,6 +77,14 @@
    "kind": "long"
   },
   {
+   "id": "20261211_skate",
+   "video_id": "iAVd3CJekR4",
+   "url": "https://youtube.com/shorts/iAVd3CJekR4",
+   "title": "ルピナス先生のスケート教室",
+   "date": "2026-12-11",
+   "thumb": "images/gallery-videos/20261211_skate.jpg"
+  },
+  {
    "id": "20261211_obake",
    "video_id": "PYN975dGNhM",
    "url": "https://youtube.com/shorts/PYN975dGNhM",
@@ -60,6 +100,14 @@
    "date": "2026-12-11",
    "thumb": "images/gallery-videos/ep205_20261207_1054.jpg",
    "kind": "long"
+  },
+  {
+   "id": "20261209_poinsettia",
+   "video_id": "h3bwzoB-pcI",
+   "url": "https://youtube.com/shorts/h3bwzoB-pcI",
+   "title": "真っ赤なポインセチアの花はどこ",
+   "date": "2026-12-09",
+   "thumb": "images/gallery-videos/20261209_poinsettia.jpg"
   },
   {
    "id": "20261209_hamster",

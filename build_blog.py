@@ -765,6 +765,35 @@ def load_posts():
     return posts
 
 
+REDIRECTS_JSON = SITE_DIR / "data" / "blog_redirects.json"   # {旧slug: 新slug}
+
+
+def write_redirects(live_slugs) -> int:
+    """題を変えて公開し直した記事の古い URL に「移動しました」のページを置く（archive.html と同じ形・2026-12-28）。
+    孤児クリーンアップの後に呼ぶ（毎回消えて毎回作り直す）。今の記事と同じ slug・行き先の無い行は書かない。"""
+    if not REDIRECTS_JSON.exists():
+        return 0
+    n = 0
+    for old, new in json.loads(REDIRECTS_JSON.read_text(encoding="utf-8")).items():
+        if old in live_slugs:
+            continue
+        if new not in live_slugs:
+            print(f"[WARN] 移動の案内の行き先が無い: {old} → {new}")
+            continue
+        href = html_lib.escape(f"{new}.html")
+        (POSTS_DIR / f"{old}.html").write_text(
+            '<!DOCTYPE html><html lang="ja"><head><meta charset="UTF-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
+            '<title>ページが移動しました | Lupinus Rossetti Diary</title>'
+            f'<link rel="canonical" href="{href}"><meta http-equiv="refresh" content="0; url={href}">'
+            f'</head><body><p>この日記は <a href="{href}">新しいページ</a> へ移動しました。</p></body></html>',
+            encoding="utf-8")
+        n += 1
+    if n:
+        print(f"[redirect] 古い URL の案内 {n} 件")
+    return n
+
+
 def build():
     POSTS_DIR.mkdir(parents=True, exist_ok=True)
     # アイコンを同梱コピー
@@ -1044,6 +1073,7 @@ def build():
             cleaned += 1
     if cleaned:
         print(f"[clean] 孤児クリーンアップ合計 {cleaned} 件")
+    write_redirects(live_slugs)
 
     heroes = sum(p.get("hero_count", 0) for p in posts)
     print(f"[build] 記事 {len(posts)} 件 / アイコン {copied} 枚 / "

@@ -76,6 +76,14 @@ def main():
         (sn / "2026-12-01_mv_old.mp4").write_bytes(b"\0" * 100)
         run([str(site), "--jobs", "1"])
         check((sn / "2026-12-01_mv_old.mp4").exists(), "⑫ 引数なしなら何も外さない")
+        # 🖼 出し終えた sns の画像（12/28 1004MB で公開が止まった）
+        for n in ("2026-12-05_a.webp", "2026-12-06_b.webp", "2026-12-12_yoyaku.webp", "2026-12-01_paged.webp", "hiduke_nashi.webp"):
+            noisy(64, 64, 2).save(sn / n, "WEBP")
+        (site / "q.html").write_text('<img src="images/sns/lilia/2026-12-01_paged.webp">', encoding="utf-8")
+        run([str(site), "--jobs", "1", "--sns-img-keep-days", "5", "--today", "2026-12-10"])
+        check(not (sn / "2026-12-05_a.webp").exists(), "⑬ 5日より前の sns の画像は束から外す")
+        check(all((sn / n).exists() for n in ("2026-12-06_b.webp", "2026-12-12_yoyaku.webp", "2026-12-01_paged.webp", "hiduke_nashi.webp")), "⑭ 5日以内・これから出す物・ページが貼っている物・日付の無い物は残す")
+        check((sn / "2026-12-01_mv_old.mp4").exists(), "⑮ 画像の引数だけなら mp4 は外さない")
     print("ALL OK" if not bad else "🚨 NG あり")
     return 1 if bad else 0
 

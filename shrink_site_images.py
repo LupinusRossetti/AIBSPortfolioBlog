@@ -123,9 +123,10 @@ def load_map(path):
 
 
 SNS_MP4_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_.*\.mp4$", re.I)
+SNS_IMG_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})_.*\.(webp|png|jpe?g)$", re.I)   # 🆕12/28＝画像も（1004MB で公開が止まった・決めは DECISIONS 12/07）
 
 
-def drop_posted_sns_mp4(root: Path, keep_days: int, today: dt.date) -> list:
+def drop_posted_sns_mp4(root: Path, keep_days: int, today: dt.date, name_re=SNS_MP4_RE) -> list:
     """🎬 images/sns の漫画動画（mp4）は Threads に渡すためだけの置き場（publish_sns_image.py）。
     Threads は投稿の時に URL から取り込むので、投稿が済めば公開に要らない（2026-12-10 るぴちゃん「出し終えた動画を外す」）。
     ファイル名の日付が today から keep_days 日より前の物を _site の写しから外す（元のリポジトリには残る）。
@@ -136,13 +137,13 @@ def drop_posted_sns_mp4(root: Path, keep_days: int, today: dt.date) -> list:
     if not sns.is_dir():
         return []
     cands = []
-    for f in sns.rglob("*.mp4"):
-        m = SNS_MP4_RE.match(f.name)
+    for f in sns.rglob("*"):
+        m = name_re.match(f.name)
         if m and dt.date.fromisoformat(m.group(1)) < cut:
             cands.append(f)
     if not cands:
         return []
-    pages = "".join(p.read_text(encoding="utf-8", errors="ignore") for p in root.rglob("*.html"))
+    pages = "".join(p.read_text(encoding="utf-8", errors="ignore") for x in ("*.html", "*.js", "*.json") for p in root.rglob(x))
     dropped = []
     for f in cands:
         if f.name in pages:
@@ -157,6 +158,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--sns-mp4-keep-days", type=int, default=0,
                     help="0＝外さない。2＝ファイル名の日付が今日と昨日の sns の mp4 だけ残す")
+    ap.add_argument("--sns-img-keep-days", type=int, default=0,
+                    help="0＝外さない。14＝ファイル名の日付が今日から13日前までの sns の画像だけ残す（遅れて出す枠がある＝12/21 の名前を 12/28 に投稿した）")
     ap.add_argument("--today", help="試験用（YYYY-MM-DD）。既定は日本時間の今日")
     ap.add_argument("root")
     ap.add_argument("--map")
@@ -167,6 +170,11 @@ def main(argv=None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows の cp932 で絵文字が落ちた（12/10）
     root = Path(a.root)
+    if a.sns_img_keep_days > 0:              # 縮める前に外す＝むだに縮めない
+        day = (dt.date.fromisoformat(a.today) if a.today
+               else dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).date())
+        gone = drop_posted_sns_mp4(root, a.sns_img_keep_days, day, SNS_IMG_RE)
+        print(f"🖼 出し終えた sns の画像を束から外した {len(gone)} 枚")
     blobs = load_map(a.map)
     if a.cache:
         Path(a.cache).mkdir(parents=True, exist_ok=True)

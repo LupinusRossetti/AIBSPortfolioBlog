@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:lupinus": 719,
-  "sfw:fiona": 576,
+  "sfw:fiona": 577,
   "sfw:iris": 643,
   "sfw:three": 14
  },
@@ -861,6 +861,19 @@
    "src": "images/gallery-sns/sfw/fiona/6780c9237405.webp",
    "thumb": "images/gallery-sns/sfw/fiona/6780c9237405_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "62ea0f8094b8",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の朝の縁側で、作ったばかりの雪うさぎを",
+   "date": "2026-12-25",
+   "src": "images/gallery-sns/sfw/fiona/62ea0f8094b8.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/62ea0f8094b8_t.webp",
+   "w": 720,
    "h": 1280
   },
   {

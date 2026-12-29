@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 648,
-  "sfw:fiona": 582,
-  "sfw:lupinus": 726,
+  "sfw:iris": 651,
+  "sfw:fiona": 585,
+  "sfw:lupinus": 728,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -110,6 +110,19 @@
    "h": 1280
   },
   {
+   "id": "aeedf24727e2",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "福の日の朝、商店の前の大きな門松の横。赤いコートのアイリスが、ふくらんだ赤い紙袋の福袋を両手で抱えて中をのぞきこみ、顔を",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/iris/aeedf24727e2.webp",
+   "thumb": "images/gallery-sns/sfw/iris/aeedf24727e2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "a80210f327cb",
    "char": "lupinus",
    "nsfw": false,
@@ -133,6 +146,19 @@
    "src": "images/gallery-sns/sfw/lupinus/a676de30e800.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/a676de30e800_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a35b626988b4",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝の理科室。白いシャツに紺のベストのフィオナが、ガラスのプリズムを指先でつまんで日ざしにかざし、顔に落ちた小さな",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/fiona/a35b626988b4.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/a35b626988b4_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -162,6 +188,19 @@
    "h": 1280
   },
   {
+   "id": "832ed9009d0b",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子がお正月の書き初めを見せてくれる",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/lupinus/832ed9009d0b.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/832ed9009d0b_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "7964617b3cc0",
    "char": "lupinus",
    "nsfw": false,
@@ -172,6 +211,58 @@
    "src": "images/gallery-sns/sfw/lupinus/7964617b3cc0.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/7964617b3cc0_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "717d20d29251",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "よく晴れた昼の鳥の公園の、浅い池のほとり。桃色のフラミンゴの群れが一本足ですまして立っているとなりで、一日飼育係のつなぎ",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/iris/717d20d29251.webp",
+   "thumb": "images/gallery-sns/sfw/iris/717d20d29251_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6e4f35429dfc",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の公園ではじめてのスケートボードに乗っ",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/fiona/6e4f35429dfc.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/6e4f35429dfc_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "60a68bb54f52",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のおせちの重箱（三段の料理と飾り",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/iris/60a68bb54f52.webp",
+   "thumb": "images/gallery-sns/sfw/iris/60a68bb54f52_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "5a3d7a059823",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のジグソーパズル（あと1ピースの",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/fiona/5a3d7a059823.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/5a3d7a059823_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
@@ -197,6 +288,19 @@
    "date": "2026-12-29",
    "src": "images/gallery-sns/sfw/fiona/28e063cb28f1.webp",
    "thumb": "images/gallery-sns/sfw/fiona/28e063cb28f1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "052b566b9047",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年の瀬の夜ふけの三人の家のこたつの部屋。こたつに並んだルピナスとフィオナが、湯気の立つココアを前に夜更かし。フィオナは眠",
+   "date": "2026-12-29",
+   "src": "images/gallery-sns/sfw/lupinus/052b566b9047.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/052b566b9047_t.webp",
    "w": 720,
    "h": 1280
   },

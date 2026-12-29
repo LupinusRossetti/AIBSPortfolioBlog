@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "sfw:lupinus": 719,
+  "sfw:lupinus": 720,
   "sfw:fiona": 577,
   "sfw:iris": 643,
   "sfw:three": 14
@@ -496,6 +496,19 @@
    "date": "2026-12-27",
    "src": "images/gallery-sns/sfw/lupinus/9a2be56dd53c.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/9a2be56dd53c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "94a97108d965",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 朝の浜辺でシーグラスを朝日にすかして片目",
+   "date": "2026-12-27",
+   "src": "images/gallery-sns/sfw/lupinus/94a97108d965.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/94a97108d965_t.webp",
    "w": 720,
    "h": 1280
   },

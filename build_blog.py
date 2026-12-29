@@ -712,8 +712,19 @@ def extract_tags(title: str, lines: list[str]) -> list[str]:
     return tags
 
 
+def stale_titles(cc_dir, lp_dir) -> set:
+    """🚨2026-12-29＝レビュー中に題を変えた日は、公開側に**前の題の md** が残り、公開した時に古い版と新しい版が
+    両方ページになった（12/16 の古い版が実際に出た）。元（ClaudeCode 側）に同じ日の md が在るのに、
+    その名前の md が元に無い物＝前の題の写し。ファイルは消さず、ページにしない。元にその日が無い古い記事は今までどおり出す。"""
+    pat = re.compile(r"\d{4}-\d{2}-\d{2}_.+\.md$")
+    cc = {p.name for p in cc_dir.glob("*.md") if pat.match(p.name)} if cc_dir.exists() else set()
+    days = {n[:10] for n in cc}
+    return {p.name for p in lp_dir.glob("*.md") if pat.match(p.name) and p.name[:10] in days and p.name not in cc}
+
+
 def load_posts():
     posts = []
+    stale = stale_titles(CLAUDECODE_DIARY, DIARY_DIR)
     # 🚨2026-08-19：**まだレビューが済んでいない日の記事はサイトに出さない**。
     #   `prepare_daily_review.py` が置く `_pending_review_{日付}.md` が残っている日＝
     #   るぴちゃんがまだ画像を見ていない日。`finalize_daily_review.py --approve` が
@@ -737,6 +748,9 @@ def load_posts():
         if not m:
             continue
         ds = "%s-%s-%s" % (m.group(1), m.group(2), m.group(3))
+        if p.name in stale:
+            print("  [前の題の版なので出さない] %s" % p.name)
+            continue
         if ds in pending:
             print("  [レビュー待ちなので出さない] %s" % p.name)
             continue

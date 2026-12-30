@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
   {
    "id": "ep214_20261223_0205",
@@ -51,6 +51,14 @@
    "title": "駅で消える片方の手袋",
    "date": "2026-12-14",
    "thumb": "images/gallery-videos/20261214_tebukuro.jpg"
+  },
+  {
+   "id": "20261214_crane",
+   "video_id": "lCm_iDF8pHs",
+   "url": "https://youtube.com/shorts/lCm_iDF8pHs",
+   "title": "お姉ちゃんのクレーンゲーム",
+   "date": "2026-12-14",
+   "thumb": "images/gallery-videos/20261214_crane.jpg"
   },
   {
    "id": "20261213_nikuman",

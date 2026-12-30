@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:iris": 651,
-  "sfw:fiona": 585,
-  "sfw:lupinus": 728,
+  "sfw:iris": 652,
+  "sfw:fiona": 586,
+  "sfw:lupinus": 729,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -877,6 +877,19 @@
    "h": 1280
   },
   {
+   "id": "6cd724de04ba",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ふるさとの風景",
+   "date": "2026-12-27",
+   "src": "images/gallery-sns/sfw/lupinus/6cd724de04ba.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/6cd724de04ba_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "6a05648a65db",
    "char": "fiona",
    "nsfw": false,
@@ -1020,6 +1033,19 @@
    "h": 1280
   },
   {
+   "id": "1e45a5ef4d77",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ふるさとの風景 2",
+   "date": "2026-12-27",
+   "src": "images/gallery-sns/sfw/iris/1e45a5ef4d77.webp",
+   "thumb": "images/gallery-sns/sfw/iris/1e45a5ef4d77_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "1b7391f9ec60",
    "char": "iris",
    "nsfw": false,
@@ -1068,6 +1094,19 @@
    "date": "2026-12-27",
    "src": "images/gallery-sns/sfw/lupinus/0d0cd9216c42.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/0d0cd9216c42_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0bbeb1ba2210",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ふるさとの風景 3",
+   "date": "2026-12-27",
+   "src": "images/gallery-sns/sfw/fiona/0bbeb1ba2210.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/0bbeb1ba2210_t.webp",
    "w": 720,
    "h": 1280
   },

@@ -90,3 +90,18 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def test_near_limit_note_warns_only_under_50mb_left():
+    import shrink_site_images as m
+    assert m.near_limit_note(int(960e6), 1000).startswith("::warning")
+    assert "残り 40MB" in m.near_limit_note(int(960e6), 1000)
+    assert m.near_limit_note(int(940e6), 1000) == ""
+    assert m.near_limit_note(int(1010e6), 1000) == ""   # 超えた時は別の門が止める
+
+
+def test_default_profile_quality_is_62():
+    import shrink_site_images as m
+    assert m.profile_for("images/gallery-sns/a.jpg") == (1280, 62)
+    assert m.profile_for("blog/thumbs/a.png") == (640, 75)
+

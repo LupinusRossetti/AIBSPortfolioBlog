@@ -28,7 +28,7 @@ KEEP_RATIO = 0.92         # 新しい方が元の 92% 以上なら元のまま�
 PROFILE = [
     ("blog/thumbs/", 640, 75),     # ブログ一覧のカードのサムネ（PNG）
     ("blog/heroes/", 1200, 75),    # 記事の見出しの絵（本文の幅）
-    ("", 1280, 75),                # ギャラリーの拡大・配布ページの作例など
+    ("", 1280, 62),                # ギャラリーの拡大・配布ページの作例など（🔧2027-01-02 75→62＝るぴちゃん「もう少し軽く」・見比べて見分けがつかない・TASKS 0-613-n-size2）
 ]
 VERSION = "v1"  # 設定を変えたら上げる（キャッシュの鍵に入る）
 
@@ -105,6 +105,17 @@ def shrink(args):
         if tmp.exists():
             tmp.unlink()
         return before, before, f"error:{type(e).__name__}"
+
+
+WARN_LEFT_MB = 50  # 残りがこれを切ったら、公開は通すが知らせる（12/30 に残り18MB で動画4本が止まった）
+
+
+def near_limit_note(total_bytes: int, limit_mb: float, warn_left_mb: float = WARN_LEFT_MB) -> str:
+    """残りが少ない時の知らせの1行（GitHub の画面に黄色で出る形）。余裕がある時は空"""
+    left = limit_mb - total_bytes / 1e6
+    if 0 <= left < warn_left_mb:
+        return f"::warning title=公開サイトの束の残りが少ない::残り {left:.0f}MB（上限 {limit_mb:.0f}MB・{warn_left_mb:.0f}MB を切った）＝古い絵を外すか画質を下げる"
+    return ""
 
 
 def tree_bytes(root: Path) -> int:
@@ -205,6 +216,7 @@ def main(argv=None) -> int:
     if total1 > a.limit_mb * 1e6:
         print("🚨 まだ上限を超えている＝Pages に投げずに止める（PROFILE の長辺か画質を下げる）")
         return 1
+    print(near_limit_note(total1, a.limit_mb) or f"残り {a.limit_mb - total1/1e6:.0f}MB")
     return 0
 
 

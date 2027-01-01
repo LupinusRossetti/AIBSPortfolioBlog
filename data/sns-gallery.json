@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:fiona": 600,
-  "sfw:lupinus": 743,
-  "sfw:iris": 664,
+  "sfw:fiona": 602,
+  "sfw:lupinus": 744,
+  "sfw:iris": 667,
   "sfw:three": 14
  },
  "max_nsfw_level": 0,
@@ -84,6 +84,19 @@
    "h": 1280
   },
   {
+   "id": "d3d7512b0d02",
+   "char": "lupinus",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大晦日の夜ふけの、雪のふる庭に面した縁側。ルピナスが腰をおろして、湯気の立つほうじ茶の湯のみを両手で持ち、目をとじて一年",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/lupinus/d3d7512b0d02.webp",
+   "thumb": "images/gallery-sns/sfw/lupinus/d3d7512b0d02_t.webp",
+   "w": 876,
+   "h": 1280
+  },
+  {
    "id": "c1f73dfb2255",
    "char": "iris",
    "nsfw": false,
@@ -93,6 +106,19 @@
    "date": "2026-12-31",
    "src": "images/gallery-sns/sfw/iris/c1f73dfb2255.webp",
    "thumb": "images/gallery-sns/sfw/iris/c1f73dfb2255_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "af438959f09c",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のフットサルの試合。ゴールキーパーのアイリスが、止めたボールを黒いグローブで腰の横にかかえて、汗を光らせながら歯を",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/iris/af438959f09c.webp",
+   "thumb": "images/gallery-sns/sfw/iris/af438959f09c_t.webp",
    "w": 1280,
    "h": 1280
   },
@@ -110,6 +136,19 @@
    "h": 1280
   },
   {
+   "id": "8eaa9541d691",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 大みそかの台所で黒豆をつまんで得意げなア",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/iris/8eaa9541d691.webp",
+   "thumb": "images/gallery-sns/sfw/iris/8eaa9541d691_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "8de067b70c6a",
    "char": "lupinus",
    "nsfw": false,
@@ -123,6 +162,19 @@
    "h": 1280
   },
   {
+   "id": "7dc90308d0c4",
+   "char": "iris",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大晦日の夜の神社の境内の輪投げの屋台。アイリスが投げた輪っかが、いちばん奥の大きな招き猫の置物の首にすぽっと入り、アイリ",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/iris/7dc90308d0c4.webp",
+   "thumb": "images/gallery-sns/sfw/iris/7dc90308d0c4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "66f3c72c4945",
    "char": "lupinus",
    "nsfw": false,
@@ -133,6 +185,19 @@
    "src": "images/gallery-sns/sfw/lupinus/66f3c72c4945.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/66f3c72c4945_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "65b2d29d831f",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の古い洋館。ずっと止まっていた大きな置き時計が、こち、こち、と動きだした。フィオナが片手を胸にあてて、目をまんまる",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/fiona/65b2d29d831f.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/65b2d29d831f_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -185,6 +250,19 @@
    "src": "images/gallery-sns/sfw/lupinus/43faa762a565.webp",
    "thumb": "images/gallery-sns/sfw/lupinus/43faa762a565_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "300fae831396",
+   "char": "fiona",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子がみかんの代わりに座る鏡餅を作る",
+   "date": "2026-12-31",
+   "src": "images/gallery-sns/sfw/fiona/300fae831396.webp",
+   "thumb": "images/gallery-sns/sfw/fiona/300fae831396_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
